@@ -230,7 +230,7 @@
             "semantic_id": "https://www.w3.org/2019/wot/td#baseURI",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": "mqtt://192.168.0.104:1883/NN/Nybrovej/InnoLab/Capping/",
+            "value": "mqtt://hivemq-broker:1883/NN/Nybrovej/InnoLab/Capping/",
             "value_type": "xs:string",
             "value_id": ""
           },
