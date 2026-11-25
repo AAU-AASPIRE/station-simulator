@@ -3088,303 +3088,48 @@
     "InterfaceTemplateForSNMP": {},
     "InterfaceTemplateForCAN": {}
   },
-  "control_component_instance": {
-    "id_short": "ControlComponentInstance",
-    "description": "A ControlComponentInstance Submodel.",
+  "skills": {
+    "id_short": "Skills",
+    "description": "The Skills submodel (ARSO): a resource's skills with their commands and steps, and the errors they report.",
     "display_name": null,
-    "id": "ControlComponentInstance",
-    "semantic_id": "https://admin-shell.io/idta/ControlComponent/Instance/2/0",
+    "id": "Skills",
+    "semantic_id": "https://smartproductionlab.aau.dk/ARSO/Skills/1/0/Submodel",
     "supplemental_semantic_ids": [],
     "qualifiers": [],
-    "Endpoints": {
-      "id_short": "Endpoints",
-      "description": "Collection of references to control endpoints supported by the instance of the component",
-      "display_name": null,
-      "semantic_id": "https://admin-shell.io/idta/ControlComponent/Instance/Endpoints/2/0",
-      "supplemental_semantic_ids": [],
-      "qualifiers": [],
-      "Endpoint": {
-        "Halt": {
-          "id_short": "Halt",
-          "description": "This skill has this native interface in the AID submodel.",
+    "Skill": {
+      "Halt": {
+        "id_short": "Halt",
+        "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/skill",
+        "supplemental_semantic_ids": [
+          "https://smartproductionlab.aau.dk/skill/ModuleControl"
+        ],
+        "qualifiers": [],
+        "Deployment": null,
+        "SemanticId": {
+          "id_short": "SemanticId",
+          "description": "What the skill does, as the short form of older AASs states it.",
           "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/NativeInterface/1/0",
+          "semantic_id": "",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "first": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/ControlComponentInstance"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Skills"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Halt"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "second": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/AssetInterfacesDescription"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "interface_opcua"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "InteractionMetadata"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "actions"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Halt"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
+          "value": "https://smartproductionlab.aau.dk/skills/Halt",
+          "value_type": "xs:string",
+          "value_id": ""
         },
-        "Occupy": {
-          "id_short": "Occupy",
-          "description": "This skill has this native interface in the AID submodel.",
+        "Start": {
+          "id_short": "Start",
+          "description": "One command of a skill: the action that calls it, its Operation, and what it runs.",
           "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/NativeInterface/1/0",
+          "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "first": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/ControlComponentInstance"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Skills"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Occupy"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "second": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/AssetInterfacesDescription"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "interface_opcua"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "InteractionMetadata"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "actions"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Occupy"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
-        },
-        "Release": {
-          "id_short": "Release",
-          "description": "This skill has this native interface in the AID submodel.",
-          "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/NativeInterface/1/0",
-          "supplemental_semantic_ids": [],
-          "qualifiers": [],
-          "first": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/ControlComponentInstance"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Skills"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Release"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "second": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/AssetInterfacesDescription"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "interface_opcua"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "InteractionMetadata"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "actions"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Release"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
-        },
-        "Dispensing": {
-          "id_short": "Dispensing",
-          "description": "This skill has this native interface in the AID submodel.",
-          "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/NativeInterface/1/0",
-          "supplemental_semantic_ids": [],
-          "qualifiers": [],
-          "first": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/ControlComponentInstance"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Skills"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Dispensing"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "second": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "Submodel",
-                "value": "{aas_id}/submodels/AssetInterfacesDescription"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "interface_opcua"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "InteractionMetadata"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "actions"
-              },
-              {
-                "type_": "SubmodelElementCollection",
-                "value": "Dispensing"
-              }
-            ],
-            "referred_semantic_id": ""
-          },
-          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
-        }
-      }
-    },
-    "Skills": {
-      "id_short": "Skills",
-      "description": "Collection of skills offered by the component instance",
-      "display_name": null,
-      "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skills/2/0",
-      "supplemental_semantic_ids": [],
-      "qualifiers": [],
-      "Skill": {
-        "Halt": {
-          "id_short": "Halt",
-          "description": "Contains the basic information to call (request the execution of) a skill, e.g. its signature",
-          "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/2/0",
-          "supplemental_semantic_ids": [],
-          "qualifiers": [],
-          "Disabled": {
-            "id_short": "Disabled",
-            "description": "Boolean property that defines if the skill is (currently) disabled, e.g. not licensed, tested, suitable.",
+          "InterfaceReference": {
+            "id_short": "InterfaceReference",
+            "description": "The AID action (arso:InterfaceSMC/InteractionMetadata/actions/{action}) that calls the command; in the short form, the action that starts the skill.",
             "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Disabled/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "value": "",
-            "value_type": "xs:boolean",
-            "value_id": ""
-          },
-          "Modes": {
-            "id_short": "Modes",
-            "description": "Collection of operation, operating, operational or execution modes (depending on the standard), in which the skill is available/allowed to execute.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Modes/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Mode": {}
-          },
-          "Parameters": {
-            "id_short": "Parameters",
-            "description": "Collection of parameters used for the configuration of the skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Parameters/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Parameter": {}
-          },
-          "Errors": {
-            "id_short": "Errors",
-            "description": "Collection of references to the error codes of the component that may be raised by this skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Errors/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "ErrorReference": {}
-          },
-          "Uses": {
-            "id_short": "Uses",
-            "description": "Collection of references to other skills, that this skill uses.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Uses/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "SkillReference": {}
-          },
-          "interface_reference": {
-            "id_short": "interface_reference",
-            "description": "Reference to the AID action that natively implements this skill.",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/1/0",
+            "semantic_id": "",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "value": {
@@ -3414,100 +3159,87 @@
               "referred_semantic_id": ""
             }
           },
-          "operation": {
-            "id_short": "operation",
-            "description": "Operation to invoke this skill (delegated via operation delegation).",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/Operation/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [
-              {
-                "type_": "invocationDelegation",
-                "value": "http://dmp:8080{operation_path}",
-                "value_type": "xs:string",
-                "value_id": "",
-                "semantic_id": "",
-                "kind": "ConceptQualifier"
-              }
-            ],
-            "input_variable": [
-              {
-                "id_short": "Uuid",
-                "description": "The UUID of the command",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": "",
-                "value_type": "xs:string",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              }
-            ],
-            "output_variable": [],
-            "in_output_variable": []
+          "SkillOperation": {
+            "Start": {
+              "id_short": "Start",
+              "description": "Operation to invoke this skill (delegated via operation delegation).",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [
+                {
+                  "type_": "invocationDelegation",
+                  "value": "http://dmp:8080{operation_path}",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "semantic_id": "",
+                  "kind": "ConceptQualifier"
+                }
+              ],
+              "input_variable": [
+                {
+                  "id_short": "Uuid",
+                  "description": "The UUID of the command",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "output_variable": [],
+              "in_output_variable": [],
+              "modelType": "aas_model.submodel_templates.arso.skills:SkillOperation"
+            }
           },
-          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
+          "Steps": null
         },
-        "Occupy": {
-          "id_short": "Occupy",
-          "description": "Contains the basic information to call (request the execution of) a skill, e.g. its signature",
+        "Stop": null,
+        "Abort": null,
+        "Reset": null,
+        "InterfaceReference": null,
+        "SkillOperation": {},
+        "Conditions": null,
+        "Completion": null,
+        "StateMachine": null,
+        "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
+      },
+      "Occupy": {
+        "id_short": "Occupy",
+        "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/skill",
+        "supplemental_semantic_ids": [
+          "https://smartproductionlab.aau.dk/skill/ModuleControl"
+        ],
+        "qualifiers": [],
+        "Deployment": null,
+        "SemanticId": {
+          "id_short": "SemanticId",
+          "description": "What the skill does, as the short form of older AASs states it.",
           "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/2/0",
+          "semantic_id": "",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "Disabled": {
-            "id_short": "Disabled",
-            "description": "Boolean property that defines if the skill is (currently) disabled, e.g. not licensed, tested, suitable.",
+          "value": "https://smartproductionlab.aau.dk/skills/Occupy",
+          "value_type": "xs:string",
+          "value_id": ""
+        },
+        "Start": {
+          "id_short": "Start",
+          "description": "One command of a skill: the action that calls it, its Operation, and what it runs.",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "InterfaceReference": {
+            "id_short": "InterfaceReference",
+            "description": "The AID action (arso:InterfaceSMC/InteractionMetadata/actions/{action}) that calls the command; in the short form, the action that starts the skill.",
             "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Disabled/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "value": "",
-            "value_type": "xs:boolean",
-            "value_id": ""
-          },
-          "Modes": {
-            "id_short": "Modes",
-            "description": "Collection of operation, operating, operational or execution modes (depending on the standard), in which the skill is available/allowed to execute.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Modes/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Mode": {}
-          },
-          "Parameters": {
-            "id_short": "Parameters",
-            "description": "Collection of parameters used for the configuration of the skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Parameters/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Parameter": {}
-          },
-          "Errors": {
-            "id_short": "Errors",
-            "description": "Collection of references to the error codes of the component that may be raised by this skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Errors/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "ErrorReference": {}
-          },
-          "Uses": {
-            "id_short": "Uses",
-            "description": "Collection of references to other skills, that this skill uses.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Uses/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "SkillReference": {}
-          },
-          "interface_reference": {
-            "id_short": "interface_reference",
-            "description": "Reference to the AID action that natively implements this skill.",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/1/0",
+            "semantic_id": "",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "value": {
@@ -3537,113 +3269,100 @@
               "referred_semantic_id": ""
             }
           },
-          "operation": {
-            "id_short": "operation",
-            "description": "Operation to invoke this skill (delegated via operation delegation).",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/Operation/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [
-              {
-                "type_": "invocationDelegation",
-                "value": "http://dmp:8080{operation_path}",
-                "value_type": "xs:string",
-                "value_id": "",
-                "semantic_id": "",
-                "kind": "ConceptQualifier"
-              }
-            ],
-            "input_variable": [],
-            "output_variable": [
-              {
-                "id_short": "State",
-                "description": "The state of the command being executed",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": "",
-                "value_type": "xs:string",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              }
-            ],
-            "in_output_variable": [
-              {
-                "id_short": "Uuid",
-                "description": "The UUID of the command",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": "",
-                "value_type": "xs:string",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              }
-            ]
+          "SkillOperation": {
+            "Start": {
+              "id_short": "Start",
+              "description": "Operation to invoke this skill (delegated via operation delegation).",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [
+                {
+                  "type_": "invocationDelegation",
+                  "value": "http://dmp:8080{operation_path}",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "semantic_id": "",
+                  "kind": "ConceptQualifier"
+                }
+              ],
+              "input_variable": [],
+              "output_variable": [
+                {
+                  "id_short": "State",
+                  "description": "The state of the command being executed",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "in_output_variable": [
+                {
+                  "id_short": "Uuid",
+                  "description": "The UUID of the command",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "modelType": "aas_model.submodel_templates.arso.skills:SkillOperation"
+            }
           },
-          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
+          "Steps": null
         },
-        "Release": {
-          "id_short": "Release",
-          "description": "Contains the basic information to call (request the execution of) a skill, e.g. its signature",
+        "Stop": null,
+        "Abort": null,
+        "Reset": null,
+        "InterfaceReference": null,
+        "SkillOperation": {},
+        "Conditions": null,
+        "Completion": null,
+        "StateMachine": null,
+        "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
+      },
+      "Release": {
+        "id_short": "Release",
+        "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/skill",
+        "supplemental_semantic_ids": [
+          "https://smartproductionlab.aau.dk/skill/ModuleControl"
+        ],
+        "qualifiers": [],
+        "Deployment": null,
+        "SemanticId": {
+          "id_short": "SemanticId",
+          "description": "What the skill does, as the short form of older AASs states it.",
           "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/2/0",
+          "semantic_id": "",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "Disabled": {
-            "id_short": "Disabled",
-            "description": "Boolean property that defines if the skill is (currently) disabled, e.g. not licensed, tested, suitable.",
+          "value": "https://smartproductionlab.aau.dk/skills/Release",
+          "value_type": "xs:string",
+          "value_id": ""
+        },
+        "Start": {
+          "id_short": "Start",
+          "description": "One command of a skill: the action that calls it, its Operation, and what it runs.",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "InterfaceReference": {
+            "id_short": "InterfaceReference",
+            "description": "The AID action (arso:InterfaceSMC/InteractionMetadata/actions/{action}) that calls the command; in the short form, the action that starts the skill.",
             "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Disabled/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "value": "",
-            "value_type": "xs:boolean",
-            "value_id": ""
-          },
-          "Modes": {
-            "id_short": "Modes",
-            "description": "Collection of operation, operating, operational or execution modes (depending on the standard), in which the skill is available/allowed to execute.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Modes/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Mode": {}
-          },
-          "Parameters": {
-            "id_short": "Parameters",
-            "description": "Collection of parameters used for the configuration of the skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Parameters/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Parameter": {}
-          },
-          "Errors": {
-            "id_short": "Errors",
-            "description": "Collection of references to the error codes of the component that may be raised by this skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Errors/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "ErrorReference": {}
-          },
-          "Uses": {
-            "id_short": "Uses",
-            "description": "Collection of references to other skills, that this skill uses.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Uses/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "SkillReference": {}
-          },
-          "interface_reference": {
-            "id_short": "interface_reference",
-            "description": "Reference to the AID action that natively implements this skill.",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/1/0",
+            "semantic_id": "",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "value": {
@@ -3673,113 +3392,100 @@
               "referred_semantic_id": ""
             }
           },
-          "operation": {
-            "id_short": "operation",
-            "description": "Operation to invoke this skill (delegated via operation delegation).",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/Operation/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [
-              {
-                "type_": "invocationDelegation",
-                "value": "http://dmp:8080{operation_path}",
-                "value_type": "xs:string",
-                "value_id": "",
-                "semantic_id": "",
-                "kind": "ConceptQualifier"
-              }
-            ],
-            "input_variable": [],
-            "output_variable": [
-              {
-                "id_short": "State",
-                "description": "The state of the command being executed",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": "",
-                "value_type": "xs:string",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              }
-            ],
-            "in_output_variable": [
-              {
-                "id_short": "Uuid",
-                "description": "The UUID of the command",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": "",
-                "value_type": "xs:string",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              }
-            ]
+          "SkillOperation": {
+            "Start": {
+              "id_short": "Start",
+              "description": "Operation to invoke this skill (delegated via operation delegation).",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [
+                {
+                  "type_": "invocationDelegation",
+                  "value": "http://dmp:8080{operation_path}",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "semantic_id": "",
+                  "kind": "ConceptQualifier"
+                }
+              ],
+              "input_variable": [],
+              "output_variable": [
+                {
+                  "id_short": "State",
+                  "description": "The state of the command being executed",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "in_output_variable": [
+                {
+                  "id_short": "Uuid",
+                  "description": "The UUID of the command",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "modelType": "aas_model.submodel_templates.arso.skills:SkillOperation"
+            }
           },
-          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
+          "Steps": null
         },
-        "Dispensing": {
-          "id_short": "Dispensing",
-          "description": "Contains the basic information to call (request the execution of) a skill, e.g. its signature",
+        "Stop": null,
+        "Abort": null,
+        "Reset": null,
+        "InterfaceReference": null,
+        "SkillOperation": {},
+        "Conditions": null,
+        "Completion": null,
+        "StateMachine": null,
+        "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
+      },
+      "Dispensing": {
+        "id_short": "Dispensing",
+        "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/skill",
+        "supplemental_semantic_ids": [
+          "https://smartproductionlab.aau.dk/skill/Primitive"
+        ],
+        "qualifiers": [],
+        "Deployment": null,
+        "SemanticId": {
+          "id_short": "SemanticId",
+          "description": "What the skill does, as the short form of older AASs states it.",
           "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/2/0",
+          "semantic_id": "",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "Disabled": {
-            "id_short": "Disabled",
-            "description": "Boolean property that defines if the skill is (currently) disabled, e.g. not licensed, tested, suitable.",
+          "value": "https://smartproductionlab.aau.dk/skills/Dispensing",
+          "value_type": "xs:string",
+          "value_id": ""
+        },
+        "Start": {
+          "id_short": "Start",
+          "description": "One command of a skill: the action that calls it, its Operation, and what it runs.",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "InterfaceReference": {
+            "id_short": "InterfaceReference",
+            "description": "The AID action (arso:InterfaceSMC/InteractionMetadata/actions/{action}) that calls the command; in the short form, the action that starts the skill.",
             "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Disabled/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "value": "",
-            "value_type": "xs:boolean",
-            "value_id": ""
-          },
-          "Modes": {
-            "id_short": "Modes",
-            "description": "Collection of operation, operating, operational or execution modes (depending on the standard), in which the skill is available/allowed to execute.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Modes/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Mode": {}
-          },
-          "Parameters": {
-            "id_short": "Parameters",
-            "description": "Collection of parameters used for the configuration of the skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Parameters/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "Parameter": {}
-          },
-          "Errors": {
-            "id_short": "Errors",
-            "description": "Collection of references to the error codes of the component that may be raised by this skill.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Errors/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "ErrorReference": {}
-          },
-          "Uses": {
-            "id_short": "Uses",
-            "description": "Collection of references to other skills, that this skill uses.",
-            "display_name": null,
-            "semantic_id": "https://admin-shell.io/idta/ControlComponent/Skill/Uses/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [],
-            "SkillReference": {}
-          },
-          "interface_reference": {
-            "id_short": "interface_reference",
-            "description": "Reference to the AID action that natively implements this skill.",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/1/0",
+            "semantic_id": "",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "value": {
@@ -3809,118 +3515,122 @@
               "referred_semantic_id": ""
             }
           },
-          "operation": {
-            "id_short": "operation",
-            "description": "Operation to invoke this skill (delegated via operation delegation).",
-            "display_name": null,
-            "semantic_id": "https://smartproductionlab.aau.dk/ControlComponent/Skill/Operation/2/0",
-            "supplemental_semantic_ids": [],
-            "qualifiers": [
-              {
-                "type_": "invocationDelegation",
-                "value": "http://dmp:8080{operation_path}",
-                "value_type": "xs:string",
-                "value_id": "",
-                "semantic_id": "",
-                "kind": "ConceptQualifier"
-              }
-            ],
-            "input_variable": [
-              {
-                "id_short": "Volume",
-                "description": "The volume to dispense in ml",
-                "display_name": null,
-                "semantic_id": "https://smartproductionlab.aau.dk/aas/OperationVariable/Parameter/1/0",
-                "supplemental_semantic_ids": [
-                  "https://smartproductionlab.aau.dk/semantics/Volume"
-                ],
-                "qualifiers": [
-                  {
-                    "type_": "AcceptsReference",
-                    "value": "true",
-                    "value_type": "xs:boolean",
-                    "value_id": "",
-                    "semantic_id": "https://smartproductionlab.aau.dk/aas/OperationVariable/AcceptsReference/1/0",
-                    "kind": "ConceptQualifier"
-                  }
-                ],
-                "value": "1.0",
-                "value_type": "xs:double",
-                "value_id": "",
-                "modelType": "aas_model.submodel_templates.control_component_instance:ParameterVariable"
-              }
-            ],
-            "output_variable": [
-              {
-                "id_short": "State",
-                "description": "The state of the command being executed",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": "",
-                "value_type": "xs:string",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              },
-              {
-                "id_short": "Outcome",
-                "description": "",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [
-                  {
-                    "type_": "Optional",
-                    "value": "true",
-                    "value_type": "xs:boolean",
-                    "value_id": "",
-                    "semantic_id": "https://smartproductionlab.aau.dk/aas/OperationVariable/Optional/1/0",
-                    "kind": "ConceptQualifier"
-                  }
-                ],
-                "value": "0",
-                "value_type": "xs:integer",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              }
-            ],
-            "in_output_variable": [
-              {
-                "id_short": "Uuid",
-                "description": "The UUID of the command",
-                "display_name": null,
-                "semantic_id": "",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": "",
-                "value_type": "xs:string",
-                "value_id": "",
-                "modelType": "aas_pydantic.aas_model:Property"
-              }
-            ]
+          "SkillOperation": {
+            "Start": {
+              "id_short": "Start",
+              "description": "Operation to invoke this skill (delegated via operation delegation).",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [
+                {
+                  "type_": "invocationDelegation",
+                  "value": "http://dmp:8080{operation_path}",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "semantic_id": "",
+                  "kind": "ConceptQualifier"
+                }
+              ],
+              "input_variable": [
+                {
+                  "id_short": "Volume",
+                  "description": "The volume to dispense in ml",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aas/OperationVariable/Parameter/1/0",
+                  "supplemental_semantic_ids": [
+                    "https://smartproductionlab.aau.dk/semantics/Volume"
+                  ],
+                  "qualifiers": [
+                    {
+                      "type_": "AcceptsReference",
+                      "value": "true",
+                      "value_type": "xs:boolean",
+                      "value_id": "",
+                      "semantic_id": "https://smartproductionlab.aau.dk/aas/OperationVariable/AcceptsReference/1/0",
+                      "kind": "ConceptQualifier"
+                    }
+                  ],
+                  "value": "1.0",
+                  "value_type": "xs:double",
+                  "value_id": "",
+                  "modelType": "aas_model.submodel_templates.control_component_instance:ParameterVariable"
+                }
+              ],
+              "output_variable": [
+                {
+                  "id_short": "State",
+                  "description": "The state of the command being executed",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                },
+                {
+                  "id_short": "Outcome",
+                  "description": "",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [
+                    {
+                      "type_": "Optional",
+                      "value": "true",
+                      "value_type": "xs:boolean",
+                      "value_id": "",
+                      "semantic_id": "https://smartproductionlab.aau.dk/aas/OperationVariable/Optional/1/0",
+                      "kind": "ConceptQualifier"
+                    }
+                  ],
+                  "value": "0",
+                  "value_type": "xs:integer",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "in_output_variable": [
+                {
+                  "id_short": "Uuid",
+                  "description": "The UUID of the command",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "modelType": "aas_model.submodel_templates.arso.skills:SkillOperation"
+            }
           },
-          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
-        }
+          "Steps": null
+        },
+        "Stop": null,
+        "Abort": null,
+        "Reset": null,
+        "InterfaceReference": null,
+        "SkillOperation": {},
+        "Conditions": null,
+        "Completion": null,
+        "StateMachine": null,
+        "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       }
     },
-    "Type": {
-      "id_short": "Type",
-      "description": "Reference between the component instance and its respective ControlComponentType Submodel.",
+    "RuleSet": null,
+    "Errors": {
+      "id_short": "Errors",
+      "description": "What the ErrorID in the answer of an Operation can be: one property per error.",
       "display_name": null,
-      "semantic_id": "https://admin-shell.io/idta/ControlComponent/Instance/Type/2/0",
+      "semantic_id": "",
       "supplemental_semantic_ids": [],
       "qualifiers": [],
-      "value": {
-        "type_": "ModelReference",
-        "key": [
-          {
-            "type_": "Submodel",
-            "value": "{aas_id}/submodels/ControlComponentType"
-          }
-        ],
-        "referred_semantic_id": ""
-      }
+      "SkillError": {}
     }
   },
   "capability_description": {
@@ -4001,11 +3711,7 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -4285,19 +3991,19 @@
                           "key": [
                             {
                               "type_": "Submodel",
-                              "value": "{aas_id}/submodels/ControlComponentInstance"
-                            },
-                            {
-                              "type_": "SubmodelElementCollection",
-                              "value": "Skills"
+                              "value": "{aas_id}/submodels/Skills"
                             },
                             {
                               "type_": "SubmodelElementCollection",
                               "value": "Dispensing"
                             },
                             {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Start"
+                            },
+                            {
                               "type_": "Operation",
-                              "value": "operation"
+                              "value": "Start"
                             },
                             {
                               "type_": "Property",
@@ -4419,11 +4125,7 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -5103,11 +4805,7 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -6297,19 +5995,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Occupy"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       }
                     ],
                     "referred_semantic_id": ""
@@ -6521,19 +6219,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Release"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       }
                     ],
                     "referred_semantic_id": ""
@@ -7187,19 +6885,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Halt"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -7363,19 +7061,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Occupy"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -7587,19 +7285,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Occupy"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -7641,19 +7339,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Occupy"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -7794,19 +7492,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Release"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -8018,19 +7716,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Release"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -8072,19 +7770,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Release"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -8225,19 +7923,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Dispensing"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -8281,19 +7979,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Dispensing"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -8719,19 +8417,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Dispensing"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -8773,19 +8471,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Dispensing"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
@@ -8827,19 +8525,19 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/ControlComponentInstance"
-                      },
-                      {
-                        "type_": "SubmodelElementCollection",
-                        "value": "Skills"
+                        "value": "{aas_id}/submodels/Skills"
                       },
                       {
                         "type_": "SubmodelElementCollection",
                         "value": "Dispensing"
                       },
                       {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
                         "type_": "Operation",
-                        "value": "operation"
+                        "value": "Start"
                       },
                       {
                         "type_": "Property",
