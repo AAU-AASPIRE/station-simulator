@@ -6305,7 +6305,7 @@
   },
   "variables": {
     "id_short": "Variables",
-    "description": "An asset's runtime data: time series of its state, measurements and logs.",
+    "description": "An asset's runtime data: time series of its state, measurements and logs, and its state as the knowledge graph keeps it.",
     "display_name": null,
     "id": "Variables",
     "semantic_id": "https://smartproductionlab.aau.dk/submodels/Variables/1/0",
@@ -7194,6 +7194,98 @@
           "modelType": "aas_model.submodel_templates.time_series:TimeSeriesCollection"
         }
       }
+    },
+    "Knowledge": {
+      "id_short": "Knowledge",
+      "description": "The state kept about this asset in the knowledge graph: its variables, and the store they are kept in.",
+      "display_name": null,
+      "semantic_id": "https://smartproductionlab.aau.dk/variables/Knowledge/1/0",
+      "supplemental_semantic_ids": [],
+      "qualifiers": [],
+      "variable": {
+        "OccupiedBy": {
+          "id_short": "OccupiedBy",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/1/0",
+          "supplemental_semantic_ids": [
+            "https://smartproductionlab.aau.dk/semantics/OccupiedBy"
+          ],
+          "qualifiers": [],
+          "Subject": {
+            "id_short": "Subject",
+            "description": "Who the variable is about: the resource's own AAS, or an element of it (a place). A product type's variables are about each of its units and have none.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Subject/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": {
+              "type_": "ModelReference",
+              "key": [
+                {
+                  "type_": "AssetAdministrationShell",
+                  "value": "{aas_id}"
+                }
+              ],
+              "referred_semantic_id": ""
+            }
+          },
+          "ValueType": {
+            "id_short": "ValueType",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/ValueType/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "reference",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Cardinality": {
+            "id_short": "Cardinality",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Cardinality/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "single",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Initial": null,
+          "modelType": "aas_model.submodel_templates.knowledge:StateVariable"
+        }
+      },
+      "Target": {
+        "id_short": "Target",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/1/0",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "Endpoint": {
+          "id_short": "Endpoint",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/Endpoint/1/0",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "value": "http://state-store:7878",
+          "value_type": "xs:string",
+          "value_id": ""
+        },
+        "Graph": {
+          "id_short": "Graph",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/Graph/1/0",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "value": "https://smartproductionlab.aau.dk/state",
+          "value_type": "xs:string",
+          "value_id": ""
+        }
+      }
     }
   },
   "parameters": {
@@ -7477,7 +7569,11 @@
                     "key": [
                       {
                         "type_": "Submodel",
-                        "value": "{aas_id}/submodels/StateDeclaration"
+                        "value": "{aas_id}/submodels/Variables"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Knowledge"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -9457,99 +9553,6 @@
       "value": "OneUp",
       "value_type": "xs:string",
       "value_id": ""
-    }
-  },
-  "state_declaration": {
-    "id_short": "StateDeclaration",
-    "description": "The state variables of this subject, of which kind each is, and the store they are kept in.",
-    "display_name": null,
-    "id": "StateDeclaration",
-    "semantic_id": "https://smartproductionlab.aau.dk/submodels/StateDeclaration/1/0",
-    "supplemental_semantic_ids": [],
-    "qualifiers": [],
-    "variable": {
-      "OccupiedBy": {
-        "id_short": "OccupiedBy",
-        "description": "",
-        "display_name": null,
-        "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/1/0",
-        "supplemental_semantic_ids": [
-          "https://smartproductionlab.aau.dk/semantics/OccupiedBy"
-        ],
-        "qualifiers": [],
-        "Subject": {
-          "id_short": "Subject",
-          "description": "Who the variable is about: the resource's own AAS, or an element of it (a place). A product type's variables are about each of its units and have none.",
-          "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Subject/1/0",
-          "supplemental_semantic_ids": [],
-          "qualifiers": [],
-          "value": {
-            "type_": "ModelReference",
-            "key": [
-              {
-                "type_": "AssetAdministrationShell",
-                "value": "{aas_id}"
-              }
-            ],
-            "referred_semantic_id": ""
-          }
-        },
-        "ValueType": {
-          "id_short": "ValueType",
-          "description": "",
-          "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/ValueType/1/0",
-          "supplemental_semantic_ids": [],
-          "qualifiers": [],
-          "value": "reference",
-          "value_type": "xs:string",
-          "value_id": ""
-        },
-        "Cardinality": {
-          "id_short": "Cardinality",
-          "description": "",
-          "display_name": null,
-          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Cardinality/1/0",
-          "supplemental_semantic_ids": [],
-          "qualifiers": [],
-          "value": "single",
-          "value_type": "xs:string",
-          "value_id": ""
-        },
-        "Initial": null,
-        "modelType": "aas_model.submodel_templates.state_declaration:StateVariable"
-      }
-    },
-    "Target": {
-      "id_short": "Target",
-      "description": "",
-      "display_name": null,
-      "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/1/0",
-      "supplemental_semantic_ids": [],
-      "qualifiers": [],
-      "Endpoint": {
-        "id_short": "Endpoint",
-        "description": "",
-        "display_name": null,
-        "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/Endpoint/1/0",
-        "supplemental_semantic_ids": [],
-        "qualifiers": [],
-        "value": "http://state-store:7878",
-        "value_type": "xs:string",
-        "value_id": ""
-      },
-      "Graph": {
-        "id_short": "Graph",
-        "description": "",
-        "display_name": null,
-        "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/Graph/1/0",
-        "supplemental_semantic_ids": [],
-        "qualifiers": [],
-        "value": "https://smartproductionlab.aau.dk/state",
-        "value_type": "xs:string",
-        "value_id": ""
-      }
     }
   }
 }

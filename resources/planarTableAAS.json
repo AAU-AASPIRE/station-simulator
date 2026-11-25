@@ -786,7 +786,7 @@
   },
   "variables": {
     "id_short": "Variables",
-    "description": "An asset's runtime data: time series of its state, measurements and logs.",
+    "description": "An asset's runtime data: time series of its state, measurements and logs, and its state as the knowledge graph keeps it.",
     "display_name": null,
     "id": "Variables",
     "semantic_id": "https://smartproductionlab.aau.dk/submodels/Variables/1/0",
@@ -794,7 +794,8 @@
     "qualifiers": [],
     "State": null,
     "Measurements": null,
-    "Log": null
+    "Log": null,
+    "Knowledge": null
   },
   "parameters": {
     "id_short": "Parameters",
@@ -1337,6 +1338,5 @@
       "value_type": "xs:string",
       "value_id": ""
     }
-  },
-  "state_declaration": null
+  }
 }
