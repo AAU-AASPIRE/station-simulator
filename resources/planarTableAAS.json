@@ -382,7 +382,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -488,7 +488,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -535,14 +535,14 @@
                   "response": null,
                   "mqv_responseTopic": null
                 },
-                "modelType": "MqttAction"
+                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               }
             }
           },
           "events": null
         },
         "ExternalDescriptor": null,
-        "modelType": "MqttInterface"
+        "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttInterface"
       }
     },
     "InterfaceTemplateForOPCUA": {},
@@ -618,7 +618,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "SkillInterfaceRelationship"
+          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
         }
       }
     },
@@ -745,13 +745,13 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ],
             "output_variable": [],
             "in_output_variable": []
           },
-          "modelType": "ExtendedSkill"
+          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
         }
       }
     },
@@ -912,7 +912,7 @@
                   "value_id": ""
                 },
                 "Evaluation": null,
-                "modelType": "DmpSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -984,7 +984,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -996,7 +996,7 @@
           "ResponseSources": null,
           "ResponseSinks": null,
           "InvocationTimeout": null,
-          "modelType": "DmpMappingConfiguration"
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         }
       ],
       "type_value_list_element": "SubmodelElementCollection",
@@ -1025,7 +1025,7 @@
       "Node": {
         "planarTableShuttle1AAS": {
           "id_short": "planarTableShuttle1AAS",
-          "description": "Base entry point for the Entity tree in this Submodel, this must be a Self-managed Entity reflecting the Assets administrated in the Asset Administration Shell this Submodel is part of. The idShort of the EntryNode can be picked freely and may reflect a name of the asset.",
+          "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
@@ -1073,17 +1073,17 @@
                 ],
                 "referred_semantic_id": ""
               },
-              "modelType": "SameAs"
+              "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:SameAs"
             }
           },
           "IsPartOf": {},
           "HasPart": {},
           "BulkCount": null,
-          "modelType": "Node"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         },
         "planarTableShuttle2AAS": {
           "id_short": "planarTableShuttle2AAS",
-          "description": "Base entry point for the Entity tree in this Submodel, this must be a Self-managed Entity reflecting the Assets administrated in the Asset Administration Shell this Submodel is part of. The idShort of the EntryNode can be picked freely and may reflect a name of the asset.",
+          "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
@@ -1131,17 +1131,17 @@
                 ],
                 "referred_semantic_id": ""
               },
-              "modelType": "SameAs"
+              "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:SameAs"
             }
           },
           "IsPartOf": {},
           "HasPart": {},
           "BulkCount": null,
-          "modelType": "Node"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         },
         "planarTableShuttle3AAS": {
           "id_short": "planarTableShuttle3AAS",
-          "description": "Base entry point for the Entity tree in this Submodel, this must be a Self-managed Entity reflecting the Assets administrated in the Asset Administration Shell this Submodel is part of. The idShort of the EntryNode can be picked freely and may reflect a name of the asset.",
+          "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
@@ -1189,13 +1189,13 @@
                 ],
                 "referred_semantic_id": ""
               },
-              "modelType": "SameAs"
+              "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:SameAs"
             }
           },
           "IsPartOf": {},
           "HasPart": {},
           "BulkCount": null,
-          "modelType": "Node"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         }
       },
       "SameAs": {},
@@ -1240,7 +1240,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "HasPart"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:HasPart"
         },
         "HasPart_planarTableShuttle2AAS": {
           "id_short": "HasPart_planarTableShuttle2AAS",
@@ -1281,7 +1281,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "HasPart"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:HasPart"
         },
         "HasPart_planarTableShuttle3AAS": {
           "id_short": "HasPart_planarTableShuttle3AAS",
@@ -1322,7 +1322,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "HasPart"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:HasPart"
         }
       }
     },
@@ -1337,5 +1337,6 @@
       "value_type": "xs:string",
       "value_id": ""
     }
-  }
+  },
+  "state_declaration": null
 }

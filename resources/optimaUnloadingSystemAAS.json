@@ -350,7 +350,7 @@
                       "value": "TimeStamp",
                       "value_type": "xs:string",
                       "value_id": "",
-                      "modelType": "Property"
+                      "modelType": "aas_pydantic.aas_model:Property"
                     },
                     {
                       "id_short": "State",
@@ -364,7 +364,7 @@
                       "value": "State",
                       "value_type": "xs:string",
                       "value_id": "",
-                      "modelType": "Property"
+                      "modelType": "aas_pydantic.aas_model:Property"
                     },
                     {
                       "id_short": "ProcessQueue",
@@ -378,7 +378,7 @@
                       "value": "ProcessQueue",
                       "value_type": "xs:string",
                       "value_id": "",
-                      "modelType": "Property"
+                      "modelType": "aas_pydantic.aas_model:Property"
                     }
                   ],
                   "type_value_list_element": "Property",
@@ -517,7 +517,7 @@
                       "itemsRange": null,
                       "properties": null,
                       "valueSemantics": null,
-                      "modelType": "DmpDataSchema"
+                      "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                     },
                     "State": {
                       "id_short": "State",
@@ -578,7 +578,7 @@
                             "value": "IDLE",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "STARTING",
@@ -590,7 +590,7 @@
                             "value": "STARTING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "EXECUTE",
@@ -602,7 +602,7 @@
                             "value": "EXECUTE",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "COMPLETING",
@@ -614,7 +614,7 @@
                             "value": "COMPLETING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "COMPLETE",
@@ -626,7 +626,7 @@
                             "value": "COMPLETE",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "RESETTING",
@@ -638,7 +638,7 @@
                             "value": "RESETTING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "HOLDING",
@@ -650,7 +650,7 @@
                             "value": "HOLDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "HELD",
@@ -662,7 +662,7 @@
                             "value": "HELD",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "UNHOLDING",
@@ -674,7 +674,7 @@
                             "value": "UNHOLDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "SUSPENDING",
@@ -686,7 +686,7 @@
                             "value": "SUSPENDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "SUSPENDED",
@@ -698,7 +698,7 @@
                             "value": "SUSPENDED",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "UNSUSPENDING",
@@ -710,7 +710,7 @@
                             "value": "UNSUSPENDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "ABORTING",
@@ -722,7 +722,7 @@
                             "value": "ABORTING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "ABORTED",
@@ -734,7 +734,7 @@
                             "value": "ABORTED",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "CLEARING",
@@ -746,7 +746,7 @@
                             "value": "CLEARING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "STOPPING",
@@ -758,7 +758,7 @@
                             "value": "STOPPING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           },
                           {
                             "id_short": "STOPPED",
@@ -770,7 +770,7 @@
                             "value": "STOPPED",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "enumItem"
+                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                           }
                         ],
                         "type_value_list_element": "Property",
@@ -787,7 +787,7 @@
                       "itemsRange": null,
                       "properties": null,
                       "valueSemantics": null,
-                      "modelType": "DmpDataSchema"
+                      "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                     },
                     "ProcessQueue": {
                       "id_short": "ProcessQueue",
@@ -881,7 +881,7 @@
                       "itemsRange": null,
                       "properties": null,
                       "valueSemantics": null,
-                      "modelType": "DmpDataSchema"
+                      "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                     }
                   }
                 },
@@ -932,9 +932,9 @@
                   },
                   "op": null,
                   "additionalResponses": null,
-                  "modelType": "MqttForm"
+                  "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttForm"
                 },
-                "modelType": "DmpProperty"
+                "modelType": "aas_model.submodel_templates.aid.affordances:DmpProperty"
               }
             }
           },
@@ -1011,7 +1011,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -1117,7 +1117,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -1164,7 +1164,7 @@
                   "response": null,
                   "mqv_responseTopic": null
                 },
-                "modelType": "MqttAction"
+                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               },
               "Occupy": {
                 "id_short": "Occupy",
@@ -1230,7 +1230,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -1336,7 +1336,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -1373,7 +1373,7 @@
                         "value": "TimeStamp",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "Uuid",
@@ -1387,7 +1387,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "State",
@@ -1401,7 +1401,7 @@
                         "value": "State",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -1517,7 +1517,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Uuid": {
                         "id_short": "Uuid",
@@ -1570,7 +1570,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "State": {
                         "id_short": "State",
@@ -1631,7 +1631,7 @@
                               "value": "RUNNING",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "SUCCESS",
@@ -1643,7 +1643,7 @@
                               "value": "SUCCESS",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "FAILURE",
@@ -1655,7 +1655,7 @@
                               "value": "FAILURE",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             }
                           ],
                           "type_value_list_element": "Property",
@@ -1672,7 +1672,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Outcome": {
                         "id_short": "Outcome",
@@ -1738,7 +1738,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -1794,7 +1794,7 @@
                     "value_id": ""
                   }
                 },
-                "modelType": "MqttAction"
+                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               },
               "Release": {
                 "id_short": "Release",
@@ -1860,7 +1860,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -1966,7 +1966,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -2003,7 +2003,7 @@
                         "value": "TimeStamp",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "Uuid",
@@ -2017,7 +2017,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "State",
@@ -2031,7 +2031,7 @@
                         "value": "State",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -2147,7 +2147,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Uuid": {
                         "id_short": "Uuid",
@@ -2200,7 +2200,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "State": {
                         "id_short": "State",
@@ -2261,7 +2261,7 @@
                               "value": "RUNNING",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "SUCCESS",
@@ -2273,7 +2273,7 @@
                               "value": "SUCCESS",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "FAILURE",
@@ -2285,7 +2285,7 @@
                               "value": "FAILURE",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             }
                           ],
                           "type_value_list_element": "Property",
@@ -2302,7 +2302,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Outcome": {
                         "id_short": "Outcome",
@@ -2368,7 +2368,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -2424,7 +2424,7 @@
                     "value_id": ""
                   }
                 },
-                "modelType": "MqttAction"
+                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               },
               "Unloading": {
                 "id_short": "Unloading",
@@ -2490,7 +2490,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -2596,7 +2596,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -2633,7 +2633,7 @@
                         "value": "TimeStamp",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "Uuid",
@@ -2647,7 +2647,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "State",
@@ -2661,7 +2661,7 @@
                         "value": "State",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -2777,7 +2777,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Uuid": {
                         "id_short": "Uuid",
@@ -2830,7 +2830,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "State": {
                         "id_short": "State",
@@ -2891,7 +2891,7 @@
                               "value": "RUNNING",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "SUCCESS",
@@ -2903,7 +2903,7 @@
                               "value": "SUCCESS",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "FAILURE",
@@ -2915,7 +2915,7 @@
                               "value": "FAILURE",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             }
                           ],
                           "type_value_list_element": "Property",
@@ -2932,7 +2932,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Outcome": {
                         "id_short": "Outcome",
@@ -2998,7 +2998,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -3054,7 +3054,7 @@
                     "value_id": ""
                   }
                 },
-                "modelType": "MqttAction"
+                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               },
               "Scrap": {
                 "id_short": "Scrap",
@@ -3120,7 +3120,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -3226,7 +3226,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -3263,7 +3263,7 @@
                         "value": "TimeStamp",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "Uuid",
@@ -3277,7 +3277,7 @@
                         "value": "Uuid",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       },
                       {
                         "id_short": "State",
@@ -3291,7 +3291,7 @@
                         "value": "State",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Property"
+                        "modelType": "aas_pydantic.aas_model:Property"
                       }
                     ],
                     "type_value_list_element": "Property",
@@ -3407,7 +3407,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Uuid": {
                         "id_short": "Uuid",
@@ -3460,7 +3460,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "State": {
                         "id_short": "State",
@@ -3521,7 +3521,7 @@
                               "value": "RUNNING",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "SUCCESS",
@@ -3533,7 +3533,7 @@
                               "value": "SUCCESS",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             },
                             {
                               "id_short": "FAILURE",
@@ -3545,7 +3545,7 @@
                               "value": "FAILURE",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "enumItem"
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
                             }
                           ],
                           "type_value_list_element": "Property",
@@ -3562,7 +3562,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       },
                       "Outcome": {
                         "id_short": "Outcome",
@@ -3628,7 +3628,7 @@
                         "itemsRange": null,
                         "properties": null,
                         "valueSemantics": null,
-                        "modelType": "DmpDataSchema"
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
@@ -3684,14 +3684,14 @@
                     "value_id": ""
                   }
                 },
-                "modelType": "MqttAction"
+                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               }
             }
           },
           "events": null
         },
         "ExternalDescriptor": null,
-        "modelType": "MqttInterface"
+        "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttInterface"
       }
     },
     "InterfaceTemplateForOPCUA": {},
@@ -3767,7 +3767,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "SkillInterfaceRelationship"
+          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
         },
         "Occupy": {
           "id_short": "Occupy",
@@ -3820,7 +3820,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "SkillInterfaceRelationship"
+          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
         },
         "Release": {
           "id_short": "Release",
@@ -3873,7 +3873,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "SkillInterfaceRelationship"
+          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
         },
         "Unloading": {
           "id_short": "Unloading",
@@ -3926,7 +3926,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "SkillInterfaceRelationship"
+          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
         },
         "Scrap": {
           "id_short": "Scrap",
@@ -3979,7 +3979,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "SkillInterfaceRelationship"
+          "modelType": "aas_model.submodel_templates.control_component_instance:SkillInterfaceRelationship"
         }
       }
     },
@@ -4106,13 +4106,13 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ],
             "output_variable": [],
             "in_output_variable": []
           },
-          "modelType": "ExtendedSkill"
+          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
         },
         "Occupy": {
           "id_short": "Occupy",
@@ -4230,7 +4230,7 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ],
             "in_output_variable": [
@@ -4244,11 +4244,11 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ]
           },
-          "modelType": "ExtendedSkill"
+          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
         },
         "Release": {
           "id_short": "Release",
@@ -4366,7 +4366,7 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ],
             "in_output_variable": [
@@ -4380,11 +4380,11 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ]
           },
-          "modelType": "ExtendedSkill"
+          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
         },
         "Unloading": {
           "id_short": "Unloading",
@@ -4502,7 +4502,7 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               },
               {
                 "id_short": "Outcome",
@@ -4523,7 +4523,7 @@
                 "value": "0",
                 "value_type": "xs:integer",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ],
             "in_output_variable": [
@@ -4537,11 +4537,11 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ]
           },
-          "modelType": "ExtendedSkill"
+          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
         },
         "Scrap": {
           "id_short": "Scrap",
@@ -4659,7 +4659,7 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               },
               {
                 "id_short": "Outcome",
@@ -4680,7 +4680,7 @@
                 "value": "0",
                 "value_type": "xs:integer",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ],
             "in_output_variable": [
@@ -4694,11 +4694,11 @@
                 "value": "",
                 "value_type": "xs:string",
                 "value_id": "",
-                "modelType": "Property"
+                "modelType": "aas_pydantic.aas_model:Property"
               }
             ]
           },
-          "modelType": "ExtendedSkill"
+          "modelType": "aas_model.submodel_templates.control_component_instance:ExtendedSkill"
         }
       }
     },
@@ -4750,7 +4750,9 @@
               "description": "",
               "display_name": null,
               "semantic_id": "http://www.w3id.org/aau-ra/cssx#Unloading",
-              "supplemental_semantic_ids": [],
+              "supplemental_semantic_ids": [
+                "https://smartproductionlab.aau.dk/semantics/Unloading"
+              ],
               "qualifiers": []
             },
             "CapabilityComment": null,
@@ -4810,14 +4812,19 @@
                     ],
                     "referred_semantic_id": ""
                   },
-                  "modelType": "CapabilityRealizedBy"
+                  "modelType": "aas_model.submodel_templates.capability_description:RealizedBySkill"
                 }
               },
               "ComposedOfSet": null,
               "GeneralizedBySet": {},
-              "ConstraintSet": {}
+              "ConstraintSet": {},
+              "Subjects": null,
+              "ConditionSet": null,
+              "EffectSet": null,
+              "Duration": null,
+              "Translation": null
             },
-            "modelType": "CapabilityContainer"
+            "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
           },
           "Scrap": {
             "id_short": "Scrap",
@@ -4891,17 +4898,1467 @@
                     ],
                     "referred_semantic_id": ""
                   },
-                  "modelType": "CapabilityRealizedBy"
+                  "modelType": "aas_model.submodel_templates.capability_description:RealizedBySkill"
                 }
               },
               "ComposedOfSet": null,
               "GeneralizedBySet": {},
-              "ConstraintSet": {}
+              "ConstraintSet": {},
+              "Subjects": null,
+              "ConditionSet": null,
+              "EffectSet": null,
+              "Duration": null,
+              "Translation": null
             },
-            "modelType": "CapabilityContainer"
+            "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
           }
         },
-        "modelType": "CapabilitySet"
+        "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilitySet"
+      },
+      "ModuleControl": {
+        "id_short": "ModuleControl",
+        "description": "A Set of CapabilityContainer for a Use Case for the asset.",
+        "display_name": null,
+        "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilitySet/1/0",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "CapabilityContainer": {
+          "Occupying": {
+            "id_short": "Occupying",
+            "description": "A Container for one capability and all its additional descriptive elements.",
+            "display_name": null,
+            "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityContainer/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "Capability": {
+              "id_short": "Capability",
+              "description": "",
+              "display_name": null,
+              "semantic_id": "",
+              "supplemental_semantic_ids": [
+                "https://smartproductionlab.aau.dk/semantics/Occupying"
+              ],
+              "qualifiers": []
+            },
+            "CapabilityComment": null,
+            "PropertySet": {},
+            "CapabilityRelations": {
+              "id_short": "CapabilityRelations",
+              "description": "Collection of relationships for the capability, if existing.",
+              "display_name": null,
+              "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRelations/1/0",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [],
+              "CapabilityRealizedBy": {
+                "RealizedBy_Occupy": {
+                  "id_short": "RealizedBy_Occupy",
+                  "description": "Relationship between the Capability element in the CapabilityContainer as first element and a Skill implementation, not defined in this Submodel template, as second element.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRealizedBy/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "first": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/CapabilityDescription"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "ModuleControl"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Occupying"
+                      },
+                      {
+                        "type_": "Capability",
+                        "value": "Capability"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  },
+                  "second": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/ControlComponentInstance"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Skills"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Occupy"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  },
+                  "modelType": "aas_model.submodel_templates.capability_description:RealizedBySkill"
+                }
+              },
+              "ComposedOfSet": null,
+              "GeneralizedBySet": {},
+              "ConstraintSet": {},
+              "Subjects": {
+                "id_short": "Subjects",
+                "description": "Who takes part, in order.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/Subjects/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "value": [
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "The resource offering the capability.",
+                    "display_name": {
+                      "en": "This device"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ModelReference",
+                      "key": [
+                        {
+                          "type_": "AssetAdministrationShell",
+                          "value": "{aas_id}"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:SelfSubject"
+                  },
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "A transfer point.",
+                    "display_name": {
+                      "en": "Transfer point"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/semantics/TransferPoint"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:PlaceSubject"
+                  },
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "A carrier.",
+                    "display_name": {
+                      "en": "Delivering shuttle"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:CarrierSubject"
+                  },
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "A unit of a product.",
+                    "display_name": {
+                      "en": "Unit received"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/Product"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:UnitSubject"
+                  }
+                ],
+                "type_value_list_element": "ReferenceElement",
+                "value_type_list_element": null,
+                "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                "order_relevant": true
+              },
+              "ConditionSet": {
+                "id_short": "ConditionSet",
+                "description": "What must hold of the subjects: at the start, throughout, at the end.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/ConditionSet/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Pre": {
+                  "id_short": "Pre",
+                  "description": "What holds when the action starts.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/ConditionSet/Pre/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "term": {
+                    "Term_00": {
+                      "id_short": "Term_00",
+                      "description": "",
+                      "display_name": {
+                        "en": "Shuttle at the transfer point"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/Location"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "2"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "equal",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "1"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateCondition"
+                    },
+                    "Term_01": {
+                      "id_short": "Term_01",
+                      "description": "",
+                      "display_name": {
+                        "en": "Unit on the shuttle"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/HeldBy"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "3"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "equal",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "2"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateCondition"
+                    }
+                  }
+                },
+                "Invariant": null,
+                "Post": null
+              },
+              "EffectSet": {
+                "id_short": "EffectSet",
+                "description": "What the action changes: as it starts, while it runs, as it ends.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/EffectSet/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Start": null,
+                "During": null,
+                "End": {
+                  "id_short": "End",
+                  "description": "What changes when the action ends.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/EffectSet/End/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "term": {
+                    "Term_00": {
+                      "id_short": "Term_00",
+                      "description": "",
+                      "display_name": {
+                        "en": "Unit held here"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/HeldBy"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "3"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "assign",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "0"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "Rate": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateEffect"
+                    },
+                    "Term_01": {
+                      "id_short": "Term_01",
+                      "description": "",
+                      "display_name": {
+                        "en": "Serves the unit"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/OccupiedBy"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "0"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "assign",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Occupying"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "3"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "Rate": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateEffect"
+                    }
+                  }
+                }
+              },
+              "Duration": {
+                "id_short": "Duration",
+                "description": "How long the action takes, in seconds.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/Duration/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Value": {
+                  "id_short": "Value",
+                  "description": "",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Value/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "2.0",
+                  "value_type": "xs:double",
+                  "value_id": ""
+                },
+                "Formula": null,
+                "Uses": null
+              },
+              "Translation": {
+                "id_short": "Translation",
+                "description": "How the behaviour tree calls the realizing skill and reads its answer.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/Translation/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Call": {
+                  "id_short": "Call",
+                  "description": "How the behaviour tree builds the inputs of the realizing Operation from the subjects and the capability's properties. Must contain a \"call(subjects, properties)\" function in Lua.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Translation/Call/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "content_type": "text/plain",
+                  "value": "local function unit_uuid(subject)\n  local uuid = string.match(subject.id, \"^urn:uuid:(.+)$\")\n  if uuid == nil then error(\"not a unit IRI: \" .. tostring(subject.id)) end\n  return uuid\nend\nfunction call(subjects, properties)\n  return { Uuid = unit_uuid(subjects[4]) }\nend\n"
+                },
+                "Reply": {
+                  "id_short": "Reply",
+                  "description": "How the behaviour tree reads the realizing Operation's outputs: whether the action succeeded, which of its outcomes happened, or which of the skill's errors it failed with. Must contain a \"reply(outputs, subjects, properties)\" function in Lua.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Translation/Reply/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "content_type": "text/plain",
+                  "value": "function reply(outputs, subjects, properties)\n  return { ok = outputs.State == \"SUCCESS\" }\nend\n"
+                }
+              }
+            },
+            "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
+          },
+          "Releasing": {
+            "id_short": "Releasing",
+            "description": "A Container for one capability and all its additional descriptive elements.",
+            "display_name": null,
+            "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityContainer/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "Capability": {
+              "id_short": "Capability",
+              "description": "",
+              "display_name": null,
+              "semantic_id": "",
+              "supplemental_semantic_ids": [
+                "https://smartproductionlab.aau.dk/semantics/Releasing"
+              ],
+              "qualifiers": []
+            },
+            "CapabilityComment": null,
+            "PropertySet": {},
+            "CapabilityRelations": {
+              "id_short": "CapabilityRelations",
+              "description": "Collection of relationships for the capability, if existing.",
+              "display_name": null,
+              "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRelations/1/0",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [],
+              "CapabilityRealizedBy": {
+                "RealizedBy_Release": {
+                  "id_short": "RealizedBy_Release",
+                  "description": "Relationship between the Capability element in the CapabilityContainer as first element and a Skill implementation, not defined in this Submodel template, as second element.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRealizedBy/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "first": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/CapabilityDescription"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "ModuleControl"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Releasing"
+                      },
+                      {
+                        "type_": "Capability",
+                        "value": "Capability"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  },
+                  "second": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/ControlComponentInstance"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Skills"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Release"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  },
+                  "modelType": "aas_model.submodel_templates.capability_description:RealizedBySkill"
+                }
+              },
+              "ComposedOfSet": null,
+              "GeneralizedBySet": {},
+              "ConstraintSet": {},
+              "Subjects": {
+                "id_short": "Subjects",
+                "description": "Who takes part, in order.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/Subjects/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "value": [
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "The resource offering the capability.",
+                    "display_name": {
+                      "en": "This device"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ModelReference",
+                      "key": [
+                        {
+                          "type_": "AssetAdministrationShell",
+                          "value": "{aas_id}"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:SelfSubject"
+                  },
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "A transfer point.",
+                    "display_name": {
+                      "en": "Transfer point"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/semantics/TransferPoint"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:PlaceSubject"
+                  },
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "A carrier.",
+                    "display_name": {
+                      "en": "Collecting shuttle"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:CarrierSubject"
+                  },
+                  {
+                    "id_short": "ReferenceElement",
+                    "description": "A unit of a product.",
+                    "display_name": {
+                      "en": "Unit released"
+                    },
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/Product"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    },
+                    "modelType": "aas_model.submodel_templates.execution:UnitSubject"
+                  }
+                ],
+                "type_value_list_element": "ReferenceElement",
+                "value_type_list_element": null,
+                "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                "order_relevant": true
+              },
+              "ConditionSet": {
+                "id_short": "ConditionSet",
+                "description": "What must hold of the subjects: at the start, throughout, at the end.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/ConditionSet/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Pre": {
+                  "id_short": "Pre",
+                  "description": "What holds when the action starts.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/ConditionSet/Pre/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "term": {
+                    "Term_00": {
+                      "id_short": "Term_00",
+                      "description": "",
+                      "display_name": {
+                        "en": "Shuttle at the transfer point"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/Location"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "2"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "equal",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "1"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateCondition"
+                    },
+                    "Term_01": {
+                      "id_short": "Term_01",
+                      "description": "",
+                      "display_name": {
+                        "en": "Unit held here"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/HeldBy"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "3"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "equal",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "0"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateCondition"
+                    },
+                    "Term_02": {
+                      "id_short": "Term_02",
+                      "description": "",
+                      "display_name": {
+                        "en": "Serves the unit"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/OccupiedBy"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "0"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Condition/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "equal",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "3"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateCondition"
+                    }
+                  }
+                },
+                "Invariant": null,
+                "Post": null
+              },
+              "EffectSet": {
+                "id_short": "EffectSet",
+                "description": "What the action changes: as it starts, while it runs, as it ends.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/EffectSet/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Start": null,
+                "During": null,
+                "End": {
+                  "id_short": "End",
+                  "description": "What changes when the action ends.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/EffectSet/End/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "term": {
+                    "Term_00": {
+                      "id_short": "Term_00",
+                      "description": "",
+                      "display_name": {
+                        "en": "Unit on the shuttle"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/HeldBy"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "3"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "assign",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": {
+                        "id_short": "ValueReference",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "2"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Formula": null,
+                      "Uses": null,
+                      "Rate": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateEffect"
+                    },
+                    "Term_01": {
+                      "id_short": "Term_01",
+                      "description": "",
+                      "display_name": {
+                        "en": "Free again"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/1/0",
+                      "supplemental_semantic_ids": [
+                        "https://smartproductionlab.aau.dk/semantics/OccupiedBy"
+                      ],
+                      "qualifiers": [],
+                      "Subject": {
+                        "id_short": "Subject",
+                        "description": "The subject whose property the term is about: an item of Subjects.",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ModelReference",
+                          "key": [
+                            {
+                              "type_": "Submodel",
+                              "value": "{aas_id}/submodels/CapabilityDescription"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "ModuleControl"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "Releasing"
+                            },
+                            {
+                              "type_": "SubmodelElementCollection",
+                              "value": "CapabilityRelations"
+                            },
+                            {
+                              "type_": "SubmodelElementList",
+                              "value": "Subjects"
+                            },
+                            {
+                              "type_": "ReferenceElement",
+                              "value": "0"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "Operator": {
+                        "id_short": "Operator",
+                        "description": "",
+                        "display_name": null,
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Effect/Operator/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "clear",
+                        "value_type": "xs:string",
+                        "value_id": ""
+                      },
+                      "Value": null,
+                      "ValueReference": null,
+                      "Formula": null,
+                      "Uses": null,
+                      "Rate": null,
+                      "modelType": "aas_model.submodel_templates.execution:StateEffect"
+                    }
+                  }
+                }
+              },
+              "Duration": {
+                "id_short": "Duration",
+                "description": "How long the action takes, in seconds.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/Duration/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Value": {
+                  "id_short": "Value",
+                  "description": "",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Value/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "2.0",
+                  "value_type": "xs:double",
+                  "value_id": ""
+                },
+                "Formula": null,
+                "Uses": null
+              },
+              "Translation": {
+                "id_short": "Translation",
+                "description": "How the behaviour tree calls the realizing skill and reads its answer.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/Translation/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Call": {
+                  "id_short": "Call",
+                  "description": "How the behaviour tree builds the inputs of the realizing Operation from the subjects and the capability's properties. Must contain a \"call(subjects, properties)\" function in Lua.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Translation/Call/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "content_type": "text/plain",
+                  "value": "local function unit_uuid(subject)\n  local uuid = string.match(subject.id, \"^urn:uuid:(.+)$\")\n  if uuid == nil then error(\"not a unit IRI: \" .. tostring(subject.id)) end\n  return uuid\nend\nfunction call(subjects, properties)\n  return { Uuid = unit_uuid(subjects[4]) }\nend\n"
+                },
+                "Reply": {
+                  "id_short": "Reply",
+                  "description": "How the behaviour tree reads the realizing Operation's outputs: whether the action succeeded, which of its outcomes happened, or which of the skill's errors it failed with. Must contain a \"reply(outputs, subjects, properties)\" function in Lua.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Translation/Reply/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "content_type": "text/plain",
+                  "value": "function reply(outputs, subjects, properties)\n  return { ok = outputs.State == \"SUCCESS\" }\nend\n"
+                }
+              }
+            },
+            "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
+          }
+        },
+        "modelType": "aas_model.resource_template.operational:ModuleControlCapabilities"
       }
     }
   },
@@ -4981,7 +6438,7 @@
                   "value": "",
                   "value_type": "xs:string",
                   "value_id": "",
-                  "modelType": "RecordField"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordField"
                 },
                 "OccupationState": {
                   "id_short": "OccupationState",
@@ -4995,7 +6452,7 @@
                   "value": "",
                   "value_type": "xs:string",
                   "value_id": "",
-                  "modelType": "RecordField"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordField"
                 }
               }
             }
@@ -5105,18 +6562,18 @@
                         "value": "{aas_id_short}",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Tag"
+                        "modelType": "aas_model.submodel_templates.time_series:Tag"
                       }
                     }
                   },
                   "WriteMode": null
                 },
-                "modelType": "DmpLinkedSegment"
+                "modelType": "aas_model.submodel_templates.time_series:DmpLinkedSegment"
               }
             },
             "InternalSegment": {}
           },
-          "modelType": "TimeSeriesCollection"
+          "modelType": "aas_model.submodel_templates.time_series:TimeSeriesCollection"
         }
       }
     },
@@ -5187,7 +6644,7 @@
                   "value": "",
                   "value_type": "xs:string",
                   "value_id": "",
-                  "modelType": "RecordField"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordField"
                 },
                 "DurationMs": {
                   "id_short": "DurationMs",
@@ -5199,7 +6656,7 @@
                   "value": "",
                   "value_type": "xs:long",
                   "value_id": "",
-                  "modelType": "RecordField"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordField"
                 },
                 "Operation": {
                   "id_short": "Operation",
@@ -5230,7 +6687,7 @@
                     ],
                     "referred_semantic_id": ""
                   },
-                  "modelType": "RecordReference"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordReference"
                 }
               }
             }
@@ -5340,18 +6797,18 @@
                         "value": "{aas_id_short}",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Tag"
+                        "modelType": "aas_model.submodel_templates.time_series:Tag"
                       }
                     }
                   },
                   "WriteMode": null
                 },
-                "modelType": "DmpLinkedSegment"
+                "modelType": "aas_model.submodel_templates.time_series:DmpLinkedSegment"
               }
             },
             "InternalSegment": {}
           },
-          "modelType": "TimeSeriesCollection"
+          "modelType": "aas_model.submodel_templates.time_series:TimeSeriesCollection"
         },
         "Release": {
           "id_short": "Release",
@@ -5411,7 +6868,7 @@
                   "value": "",
                   "value_type": "xs:string",
                   "value_id": "",
-                  "modelType": "RecordField"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordField"
                 },
                 "DurationMs": {
                   "id_short": "DurationMs",
@@ -5423,7 +6880,7 @@
                   "value": "",
                   "value_type": "xs:long",
                   "value_id": "",
-                  "modelType": "RecordField"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordField"
                 },
                 "Operation": {
                   "id_short": "Operation",
@@ -5454,7 +6911,7 @@
                     ],
                     "referred_semantic_id": ""
                   },
-                  "modelType": "RecordReference"
+                  "modelType": "aas_model.submodel_templates.time_series:RecordReference"
                 }
               }
             }
@@ -5564,18 +7021,18 @@
                         "value": "{aas_id_short}",
                         "value_type": "xs:string",
                         "value_id": "",
-                        "modelType": "Tag"
+                        "modelType": "aas_model.submodel_templates.time_series:Tag"
                       }
                     }
                   },
                   "WriteMode": null
                 },
-                "modelType": "DmpLinkedSegment"
+                "modelType": "aas_model.submodel_templates.time_series:DmpLinkedSegment"
               }
             },
             "InternalSegment": {}
           },
-          "modelType": "TimeSeriesCollection"
+          "modelType": "aas_model.submodel_templates.time_series:TimeSeriesCollection"
         }
       }
     }
@@ -5662,7 +7119,7 @@
           "interface_reference": null,
           "value": {}
         },
-        "modelType": "Position"
+        "modelType": "aas_model.submodel_templates.parameters:Position"
       }
     }
   },
@@ -5708,7 +7165,7 @@
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "content_type": "text/plain",
-            "value": "function aimc_main(sources)\n    local queue = sources.StationState.ProcessQueue or {}\n    return { Live = {\n        PackMLState = sources.StationState.State,\n        OccupationState = (#queue == 0) and \"[]\" or json.encode(queue),\n    } }\nend\n"
+            "value": "function aimc_main(sources)\n    local queue = sources.StationState.ProcessQueue or {}\n    return {\n        Live = {\n            PackMLState = sources.StationState.State,\n            OccupationState = (#queue == 0) and \"[]\" or json.encode(queue),\n        },\n        OccupiedBy = queue[1] and (\"urn:uuid:\" .. queue[1]) or nil,\n    }\nend\n"
           },
           "Sources": {
             "id_short": "Sources",
@@ -5772,7 +7229,7 @@
                   "value_id": ""
                 },
                 "Evaluation": null,
-                "modelType": "DmpSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -5840,7 +7297,49 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
+              },
+              {
+                "id_short": "OccupiedBy",
+                "description": "A data sink is defined by a Sink reference and SinkId.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "This holds a reference to the respective SubmodelElement used as data sink for live-data.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/Sink",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/StateDeclaration"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "OccupiedBy"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "OccupiedBy",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -5852,7 +7351,7 @@
           "ResponseSources": null,
           "ResponseSinks": null,
           "InvocationTimeout": null,
-          "modelType": "DmpMappingConfiguration"
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
           "id_short": "Halt",
@@ -5944,7 +7443,7 @@
                   "value_id": ""
                 },
                 "Evaluation": null,
-                "modelType": "DmpSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -6016,7 +7515,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -6028,7 +7527,7 @@
           "ResponseSources": null,
           "ResponseSinks": null,
           "InvocationTimeout": null,
-          "modelType": "DmpMappingConfiguration"
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
           "id_short": "Occupy",
@@ -6120,7 +7619,7 @@
                   "value_id": ""
                 },
                 "Evaluation": null,
-                "modelType": "DmpSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -6192,7 +7691,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -6274,7 +7773,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSource"
               }
             ],
             "type_value_list_element": null,
@@ -6342,7 +7841,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "State",
@@ -6396,7 +7895,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "Log",
@@ -6450,7 +7949,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               }
             ],
             "type_value_list_element": null,
@@ -6459,7 +7958,7 @@
             "order_relevant": true
           },
           "InvocationTimeout": null,
-          "modelType": "DmpMappingConfiguration"
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
           "id_short": "Release",
@@ -6551,7 +8050,7 @@
                   "value_id": ""
                 },
                 "Evaluation": null,
-                "modelType": "DmpSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -6623,7 +8122,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -6705,7 +8204,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSource"
               }
             ],
             "type_value_list_element": null,
@@ -6773,7 +8272,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "State",
@@ -6827,7 +8326,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "Log",
@@ -6881,7 +8380,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               }
             ],
             "type_value_list_element": null,
@@ -6890,7 +8389,7 @@
             "order_relevant": true
           },
           "InvocationTimeout": null,
-          "modelType": "DmpMappingConfiguration"
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
           "id_short": "Unloading",
@@ -6982,7 +8481,7 @@
                   "value_id": ""
                 },
                 "Evaluation": null,
-                "modelType": "DmpSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -7054,7 +8553,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -7136,7 +8635,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSource"
               }
             ],
             "type_value_list_element": null,
@@ -7204,7 +8703,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "State",
@@ -7258,7 +8757,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "Outcome",
@@ -7312,7 +8811,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               }
             ],
             "type_value_list_element": null,
@@ -7321,7 +8820,7 @@
             "order_relevant": true
           },
           "InvocationTimeout": null,
-          "modelType": "DmpMappingConfiguration"
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
           "id_short": "Scrap",
@@ -7413,7 +8912,7 @@
                   "value_id": ""
                 },
                 "Evaluation": null,
-                "modelType": "DmpSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -7485,7 +8984,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
               }
             ],
             "type_value_list_element": "SubmodelElementCollection",
@@ -7567,7 +9066,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSource"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSource"
               }
             ],
             "type_value_list_element": null,
@@ -7635,7 +9134,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "State",
@@ -7689,7 +9188,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               },
               {
                 "id_short": "Outcome",
@@ -7743,7 +9242,7 @@
                   "value_type": "xs:string",
                   "value_id": ""
                 },
-                "modelType": "DmpResponseSink"
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
               }
             ],
             "type_value_list_element": null,
@@ -7752,7 +9251,7 @@
             "order_relevant": true
           },
           "InvocationTimeout": null,
-          "modelType": "DmpMappingConfiguration"
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         }
       ],
       "type_value_list_element": "SubmodelElementCollection",
@@ -7781,7 +9280,7 @@
       "Node": {
         "aauFillingLineAAS": {
           "id_short": "aauFillingLineAAS",
-          "description": "Base entry point for the Entity tree in this Submodel, this must be a Self-managed Entity reflecting the Assets administrated in the Asset Administration Shell this Submodel is part of. The idShort of the EntryNode can be picked freely and may reflect a name of the asset.",
+          "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
@@ -7829,13 +9328,13 @@
                 ],
                 "referred_semantic_id": ""
               },
-              "modelType": "SameAs"
+              "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:SameAs"
             }
           },
           "IsPartOf": {},
           "HasPart": {},
           "BulkCount": null,
-          "modelType": "Node"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         }
       },
       "SameAs": {},
@@ -7879,7 +9378,7 @@
             ],
             "referred_semantic_id": ""
           },
-          "modelType": "IsPartOf_hierarchical_structures"
+          "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:IsPartOf_hierarchical_structures"
         }
       },
       "HasPart": {}
@@ -7894,6 +9393,99 @@
       "value": "OneUp",
       "value_type": "xs:string",
       "value_id": ""
+    }
+  },
+  "state_declaration": {
+    "id_short": "StateDeclaration",
+    "description": "The state variables of this subject, of which kind each is, and the store they are kept in.",
+    "display_name": null,
+    "id": "StateDeclaration",
+    "semantic_id": "https://smartproductionlab.aau.dk/submodels/StateDeclaration/1/0",
+    "supplemental_semantic_ids": [],
+    "qualifiers": [],
+    "variable": {
+      "OccupiedBy": {
+        "id_short": "OccupiedBy",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/1/0",
+        "supplemental_semantic_ids": [
+          "https://smartproductionlab.aau.dk/semantics/OccupiedBy"
+        ],
+        "qualifiers": [],
+        "Subject": {
+          "id_short": "Subject",
+          "description": "Who the variable is about: the resource's own AAS, or an element of it (a place). A product type's variables are about each of its units and have none.",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Subject/1/0",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "value": {
+            "type_": "ModelReference",
+            "key": [
+              {
+                "type_": "AssetAdministrationShell",
+                "value": "{aas_id}"
+              }
+            ],
+            "referred_semantic_id": ""
+          }
+        },
+        "ValueType": {
+          "id_short": "ValueType",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/ValueType/1/0",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "value": "reference",
+          "value_type": "xs:string",
+          "value_id": ""
+        },
+        "Cardinality": {
+          "id_short": "Cardinality",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Cardinality/1/0",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "value": "single",
+          "value_type": "xs:string",
+          "value_id": ""
+        },
+        "Initial": null,
+        "modelType": "aas_model.submodel_templates.state_declaration:StateVariable"
+      }
+    },
+    "Target": {
+      "id_short": "Target",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/1/0",
+      "supplemental_semantic_ids": [],
+      "qualifiers": [],
+      "Endpoint": {
+        "id_short": "Endpoint",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/Endpoint/1/0",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": "http://state-store:7878",
+        "value_type": "xs:string",
+        "value_id": ""
+      },
+      "Graph": {
+        "id_short": "Graph",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/state/SparqlTarget/Graph/1/0",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": "https://smartproductionlab.aau.dk/state",
+        "value_type": "xs:string",
+        "value_id": ""
+      }
     }
   }
 }
