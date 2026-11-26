@@ -52,7 +52,7 @@ def capture_process(duration=0.5):
 
     # Sample the FOND outcome ONCE and reuse it for both the
     # /DATA/QualityResult publication and the /DATA/Capture SUCCESS payload.
-    # ExecuteAction::applyEffects evaluates the omronCamera.yaml
+    # ExecuteAction::applyEffects evaluates the inspectionStation.yaml
     # `when: 'data.Result = "Ok"'` / `data.Result != "Ok"` gates against
     # the Capture response, so this Result field is what selects which
     # FOND effect branch (QualityOk vs not QualityOk) gets applied to
@@ -132,7 +132,7 @@ cameraProxy = Proxy(
 )
 
 state_machine = PackMLStateMachine(
-    BASE_TOPIC, cameraProxy, None, mqtt_resource("omronCameraSystemAAS", BASE_TOPIC))
+    BASE_TOPIC, cameraProxy, None, mqtt_resource("InspectionStationAAS", BASE_TOPIC))
 state_machine.failureChance = 0
 
 # Register asset after MQTT connection is established

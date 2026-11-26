@@ -62,7 +62,7 @@ def main():
         BASE_TOPIC,
         proxy,
         None,
-        mqtt_resource("optimaUnloadingSystemAAS", BASE_TOPIC),
+        mqtt_resource("UnloadingStationAAS", BASE_TOPIC),
     )
 
     proxy.on_ready(state_machine.register_asset)

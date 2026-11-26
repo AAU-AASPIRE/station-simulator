@@ -1,9 +1,9 @@
 {
-  "id_short": "cytivaCappingSystemAAS",
+  "id_short": "LoadingStationAAS",
   "description": "",
   "display_name": null,
-  "id": "https://smartproductionlab.aau.dk/aas/cytivaCappingSystemAAS",
-  "asset_type": "http://www.w3id.org/aau-ra/cssx#CappingSystem",
+  "id": "https://smartproductionlab.aau.dk/aas/LoadingStationAAS",
+  "asset_type": "https://smartproductionlab.aau.dk/Resource/Module/LoadingStation",
   "derived_from": "https://smartproductionlab.aau.dk/aas/templates/resource",
   "specific_asset_ids": {},
   "nameplate": {
@@ -23,7 +23,7 @@
         "0173-1#02-ABH173#003"
       ],
       "qualifiers": [],
-      "value": "https://smartproductionlab.aau.dk/product/1",
+      "value": "{aas_id}",
       "value_type": "xs:anyURI",
       "value_id": ""
     },
@@ -37,7 +37,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "AAU Smart Production Lab"
+        "en": "AP2030 Project"
       },
       "value_id": ""
     },
@@ -51,7 +51,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "Capping station"
+        "en": "Loading station of the AP2030 filling line"
       },
       "value_id": ""
     },
@@ -114,11 +114,74 @@
         },
         "value_id": ""
       },
-      "AddressOfAdditionalLink": null
+      "AddressOfAdditionalLink": null,
+      "Company": {
+        "id_short": "Company",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "0173-1#02-AAW001#001",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": {
+          "en": "Aalborg University"
+        },
+        "value_id": ""
+      },
+      "Department": {
+        "id_short": "Department",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "0173-1#02-AAO127#003",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": {
+          "en": "Department of Materials and Production, Robotics & Automation Group"
+        },
+        "value_id": ""
+      },
+      "modelType": "aas_model.resource_template.modules.submodels:LabAddressInformation"
     },
-    "ManufacturerProductRoot": null,
-    "ManufacturerProductFamily": null,
-    "ManufacturerProductType": null,
+    "ManufacturerProductRoot": {
+      "id_short": "ManufacturerProductRoot",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61360_7#AAS011#001",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAU732#003"
+      ],
+      "qualifiers": [],
+      "value": {
+        "en": "Resource"
+      },
+      "value_id": ""
+    },
+    "ManufacturerProductFamily": {
+      "id_short": "ManufacturerProductFamily",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABP464#002",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAU731#003"
+      ],
+      "qualifiers": [],
+      "value": {
+        "en": "Module"
+      },
+      "value_id": ""
+    },
+    "ManufacturerProductType": {
+      "id_short": "ManufacturerProductType",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABA300#008",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAO057#004"
+      ],
+      "qualifiers": [],
+      "value": "LoadingStation",
+      "value_type": "xs:string",
+      "value_id": ""
+    },
     "OrderCodeOfManufacturer": {
       "id_short": "OrderCodeOfManufacturer",
       "description": "",
@@ -165,7 +228,18 @@
       "value_id": ""
     },
     "UniqueFacilityIdentifier": null,
-    "CompanyLogo": null,
+    "CompanyLogo": {
+      "id_short": "CompanyLogo",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABP463#001",
+      "supplemental_semantic_ids": [
+        "0173-1#02-ABI776#002"
+      ],
+      "qualifiers": [],
+      "content_type": "image/png",
+      "value": "AP2030-logo.png"
+    },
     "Markings": null,
     "AssetSpecificProperties": null
   },
@@ -197,7 +271,7 @@
           "semantic_id": "https://www.w3.org/2019/wot/td#title",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "value": "Capping station",
+          "value": "Loading station",
           "value_type": "xs:string",
           "value_id": ""
         },
@@ -218,7 +292,7 @@
             "semantic_id": "https://www.w3.org/2019/wot/td#baseURI",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": "mqtt://hivemq-broker:1883/NN/Nybrovej/InnoLab/Capping/",
+            "value": "mqtt://hivemq-broker:1883/NN/Nybrovej/InnoLab/Loading/",
             "value_type": "xs:string",
             "value_id": ""
           },
@@ -2400,8 +2474,8 @@
                 },
                 "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               },
-              "Capping": {
-                "id_short": "Capping",
+              "Loading": {
+                "id_short": "Loading",
                 "description": "An invokable function of the asset (WoT ActionAffordance).",
                 "display_name": null,
                 "semantic_id": "https://smartproductionlab.aau.dk/aid/ActionDefinition/1/0",
@@ -2416,7 +2490,7 @@
                   "semantic_id": "https://www.w3.org/2019/wot/td#title",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "Capping",
+                  "value": "Loading",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -2429,7 +2503,7 @@
                   "semantic_id": "https://www.w3.org/2019/wot/td#isSynchronous",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "true",
+                  "value": "false",
                   "value_type": "xs:boolean",
                   "value_id": ""
                 },
@@ -2993,7 +3067,7 @@
                     "semantic_id": "https://www.w3.org/2019/wot/hypermedia#hasTarget",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "CMD/Capping",
+                    "value": "CMD/Loading",
                     "value_type": "xs:string",
                     "value_id": ""
                   },
@@ -3023,7 +3097,7 @@
                     "semantic_id": "https://smartproductionlab.aau.dk/aid/MqttResponseTopic/1/0",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "DATA/Capping",
+                    "value": "DATA/Loading",
                     "value_type": "xs:string",
                     "value_id": ""
                   }
@@ -3409,8 +3483,8 @@
         "StateMachine": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       },
-      "Capping": {
-        "id_short": "Capping",
+      "Loading": {
+        "id_short": "Loading",
         "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
         "display_name": null,
         "semantic_id": "https://smartproductionlab.aau.dk/skill",
@@ -3426,7 +3500,7 @@
           "semantic_id": "",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "value": "https://smartproductionlab.aau.dk/skills/Capping",
+          "value": "https://smartproductionlab.aau.dk/skills/Loading",
           "value_type": "xs:string",
           "value_id": ""
         },
@@ -3465,7 +3539,7 @@
                 },
                 {
                   "type_": "SubmodelElementCollection",
-                  "value": "Capping"
+                  "value": "Loading"
                 }
               ],
               "referred_semantic_id": ""
@@ -3574,16 +3648,16 @@
     "supplemental_semantic_ids": [],
     "qualifiers": [],
     "CapabilitySet": {
-      "OfferedCapabilities": {
-        "id_short": "OfferedCapabilities",
+      "AuxiliaryCapabilities": {
+        "id_short": "AuxiliaryCapabilities",
         "description": "A Set of CapabilityContainer for a Use Case for the asset.",
         "display_name": null,
         "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilitySet/1/0",
         "supplemental_semantic_ids": [],
         "qualifiers": [],
         "CapabilityContainer": {
-          "Capping": {
-            "id_short": "Capping",
+          "Loading": {
+            "id_short": "Loading",
             "description": "A Container for one capability and all its additional descriptive elements.",
             "display_name": null,
             "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityContainer/1/0",
@@ -3593,9 +3667,9 @@
               "id_short": "Capability",
               "description": "",
               "display_name": null,
-              "semantic_id": "http://www.w3id.org/aau-ra/cssx#Capping",
+              "semantic_id": "http://www.w3id.org/aau-ra/cssx#Loading",
               "supplemental_semantic_ids": [
-                "https://smartproductionlab.aau.dk/semantics/Capping"
+                "https://smartproductionlab.aau.dk/semantics/Loading"
               ],
               "qualifiers": []
             },
@@ -3609,8 +3683,8 @@
               "supplemental_semantic_ids": [],
               "qualifiers": [],
               "CapabilityRealizedBy": {
-                "RealizedBy_Capping": {
-                  "id_short": "RealizedBy_Capping",
+                "RealizedBy_Loading": {
+                  "id_short": "RealizedBy_Loading",
                   "description": "Relationship between the Capability element in the CapabilityContainer as first element and a Skill implementation, not defined in this Submodel template, as second element.",
                   "display_name": null,
                   "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRealizedBy/1/0",
@@ -3625,11 +3699,11 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "OfferedCapabilities"
+                        "value": "AuxiliaryCapabilities"
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       },
                       {
                         "type_": "Capability",
@@ -3647,7 +3721,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       }
                     ],
                     "referred_semantic_id": ""
@@ -3817,7 +3891,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""
@@ -4497,7 +4571,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""
@@ -5908,7 +5982,7 @@
             "semantic_id": "https://smartproductionlab.aau.dk/parameters/Position/Coordinate/1/0",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": 240.0,
+            "value": 360.0,
             "value_type": "xs:float",
             "value_id": ""
           },
@@ -5929,7 +6003,7 @@
             "semantic_id": "https://smartproductionlab.aau.dk/parameters/Position/Coordinate/1/0",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": 240.0,
+            "value": 840.0,
             "value_type": "xs:float",
             "value_id": ""
           },
@@ -5950,7 +6024,7 @@
             "semantic_id": "https://smartproductionlab.aau.dk/parameters/Position/Coordinate/1/0",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": 0.0,
+            "value": 270.0,
             "value_type": "xs:float",
             "value_id": ""
           },
@@ -7234,7 +7308,7 @@
           "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
-          "id_short": "Capping",
+          "id_short": "Loading",
           "description": "A MappingConfiguration defines one logical unit of sources (inputs) and sinks (outputs) that are in relation to one another. The relation can be expressed via a transformation.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration",
@@ -7259,7 +7333,7 @@
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "content_type": "text/plain",
-            "value": "function aimc_main(sources) return { Capping = { Uuid = sources.Uuid } } end"
+            "value": "function aimc_main(sources) return { Loading = { Uuid = sources.Uuid } } end"
           },
           "Sources": {
             "id_short": "Sources",
@@ -7292,7 +7366,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7340,7 +7414,7 @@
             "qualifiers": [],
             "value": [
               {
-                "id_short": "Capping",
+                "id_short": "Loading",
                 "description": "A data sink is defined by a Sink reference and SinkId.",
                 "display_name": null,
                 "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
@@ -7374,7 +7448,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7391,7 +7465,7 @@
                   "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "Capping",
+                  "value": "Loading",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -7456,7 +7530,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7516,7 +7590,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7570,7 +7644,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7624,7 +7698,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Capping"
+                        "value": "Loading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7687,7 +7761,7 @@
       "supplemental_semantic_ids": [],
       "qualifiers": [],
       "entity_type": "SelfManagedEntity",
-      "global_asset_id": "https://smartproductionlab.aau.dk/aas/cytivaCappingSystemAAS",
+      "global_asset_id": "https://smartproductionlab.aau.dk/aas/LoadingStationAAS",
       "Node": {
         "aauFillingLineAAS": {
           "id_short": "aauFillingLineAAS",

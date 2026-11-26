@@ -3,7 +3,7 @@
   "description": "",
   "display_name": null,
   "id": "https://smartproductionlab.aau.dk/aas/planarTableShuttle1AAS",
-  "asset_type": "http://www.w3id.org/aau-ra/cssx#PlanarTableShuttle",
+  "asset_type": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle/PlanarShuttle",
   "derived_from": "https://smartproductionlab.aau.dk/aas/templates/resource",
   "specific_asset_ids": {},
   "nameplate": {
@@ -4587,7 +4587,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""
@@ -5267,7 +5267,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""

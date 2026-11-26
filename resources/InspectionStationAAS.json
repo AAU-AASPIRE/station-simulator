@@ -1,9 +1,9 @@
 {
-  "id_short": "omronCameraSystemAAS",
+  "id_short": "InspectionStationAAS",
   "description": "",
   "display_name": null,
-  "id": "https://smartproductionlab.aau.dk/aas/omronCameraSystemAAS",
-  "asset_type": "http://www.w3id.org/aau-ra/cssx#QualityControlSystem",
+  "id": "https://smartproductionlab.aau.dk/aas/InspectionStationAAS",
+  "asset_type": "https://smartproductionlab.aau.dk/Resource/Module/InspectionStation",
   "derived_from": "https://smartproductionlab.aau.dk/aas/templates/resource",
   "specific_asset_ids": {},
   "nameplate": {
@@ -23,7 +23,7 @@
         "0173-1#02-ABH173#003"
       ],
       "qualifiers": [],
-      "value": "https://smartproductionlab.aau.dk/product/1",
+      "value": "{aas_id}",
       "value_type": "xs:anyURI",
       "value_id": ""
     },
@@ -37,7 +37,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "AAU Smart Production Lab"
+        "en": "AP2030 Project"
       },
       "value_id": ""
     },
@@ -51,7 +51,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "Inspection station"
+        "en": "Inspection station of the AP2030 filling line"
       },
       "value_id": ""
     },
@@ -114,11 +114,74 @@
         },
         "value_id": ""
       },
-      "AddressOfAdditionalLink": null
+      "AddressOfAdditionalLink": null,
+      "Company": {
+        "id_short": "Company",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "0173-1#02-AAW001#001",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": {
+          "en": "Aalborg University"
+        },
+        "value_id": ""
+      },
+      "Department": {
+        "id_short": "Department",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "0173-1#02-AAO127#003",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": {
+          "en": "Department of Materials and Production, Robotics & Automation Group"
+        },
+        "value_id": ""
+      },
+      "modelType": "aas_model.resource_template.modules.submodels:LabAddressInformation"
     },
-    "ManufacturerProductRoot": null,
-    "ManufacturerProductFamily": null,
-    "ManufacturerProductType": null,
+    "ManufacturerProductRoot": {
+      "id_short": "ManufacturerProductRoot",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61360_7#AAS011#001",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAU732#003"
+      ],
+      "qualifiers": [],
+      "value": {
+        "en": "Resource"
+      },
+      "value_id": ""
+    },
+    "ManufacturerProductFamily": {
+      "id_short": "ManufacturerProductFamily",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABP464#002",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAU731#003"
+      ],
+      "qualifiers": [],
+      "value": {
+        "en": "Module"
+      },
+      "value_id": ""
+    },
+    "ManufacturerProductType": {
+      "id_short": "ManufacturerProductType",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABA300#008",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAO057#004"
+      ],
+      "qualifiers": [],
+      "value": "InspectionStation",
+      "value_type": "xs:string",
+      "value_id": ""
+    },
     "OrderCodeOfManufacturer": {
       "id_short": "OrderCodeOfManufacturer",
       "description": "",
@@ -165,7 +228,18 @@
       "value_id": ""
     },
     "UniqueFacilityIdentifier": null,
-    "CompanyLogo": null,
+    "CompanyLogo": {
+      "id_short": "CompanyLogo",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABP463#001",
+      "supplemental_semantic_ids": [
+        "0173-1#02-ABI776#002"
+      ],
+      "qualifiers": [],
+      "content_type": "image/png",
+      "value": "AP2030-logo.png"
+    },
     "Markings": null,
     "AssetSpecificProperties": null
   },
@@ -4684,7 +4758,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""
@@ -5364,7 +5438,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""
@@ -9108,7 +9182,7 @@
       "supplemental_semantic_ids": [],
       "qualifiers": [],
       "entity_type": "SelfManagedEntity",
-      "global_asset_id": "https://smartproductionlab.aau.dk/aas/omronCameraSystemAAS",
+      "global_asset_id": "https://smartproductionlab.aau.dk/aas/InspectionStationAAS",
       "Node": {
         "aauFillingLineAAS": {
           "id_short": "aauFillingLineAAS",

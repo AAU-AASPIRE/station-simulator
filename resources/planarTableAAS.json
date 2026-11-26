@@ -3,7 +3,7 @@
   "description": "",
   "display_name": null,
   "id": "https://smartproductionlab.aau.dk/aas/planarTableAAS",
-  "asset_type": "http://www.w3id.org/aau-ra/cssx#PlanarTable",
+  "asset_type": "https://smartproductionlab.aau.dk/Resource/System/PlanarTable",
   "derived_from": "https://smartproductionlab.aau.dk/aas/templates/resource",
   "specific_asset_ids": {
     "serialNumber": "PM-S1-2024-001"

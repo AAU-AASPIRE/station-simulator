@@ -16,7 +16,7 @@ def main():
         base_topic=BASE_TOPIC,
         station_name="Capping",
         command_label="Capping",
-        resource="cytivaCappingSystemAAS",
+        resource="CappingStationAAS",
         process_function=cap_process,
     )
 

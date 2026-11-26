@@ -15,8 +15,8 @@ from aas_model import Resource
 from aas_model.resource_instances import RESOURCE_FACTORIES
 
 STATIONS = (
-    "syntegonStoppering", "imaDispensing", "imaLoadingSystem", "cytivaCapping",
-    "optimaUnloading", "omronCamera", "planarTable",
+    "stopperingStation", "dispensingStation", "loadingStation", "cappingStation",
+    "unloadingStation", "inspectionStation", "planarTable",
     "planarShuttle1", "planarShuttle2", "planarShuttle3",
 )
 

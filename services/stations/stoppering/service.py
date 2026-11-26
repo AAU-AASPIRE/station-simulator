@@ -1,7 +1,7 @@
 """Simulated Syntegon stoppering station — MQTT only.
 
 Its native interface is the MQTT surface that aas-model's
-``syntegon_stoppering`` AID describes (base
+``stoppering_station`` AID describes (base
 ``NN/Nybrovej/InnoLab/Stoppering``). Every action but Halt is an MQTT 5
 request/reply: the terminal reply echoes the request's Correlation Data,
 progress acks (State RUNNING) do not. Halt only invokes and is not answered.
@@ -17,7 +17,7 @@ PackML state      ``CMD/State``            ``DATA/State`` (retained)
 ================  =======================  ===========================
 
 Halt, Occupy, Release and the PackML state are the shared runtime's.
-Registration publishes the ``syntegon_stoppering`` Resource with the AID base
+Registration publishes the ``stoppering_station`` Resource with the AID base
 set to the broker this station is connected to.
 """
 
@@ -67,7 +67,7 @@ def main():
         [stoppering_topic],
     )
 
-    state_machine = PackMLStateMachine(BASE_TOPIC, proxy, None, mqtt_resource("syntegonStopperingSystemAAS", BASE_TOPIC))
+    state_machine = PackMLStateMachine(BASE_TOPIC, proxy, None, mqtt_resource("StopperingStationAAS", BASE_TOPIC))
 
     proxy.on_ready(state_machine.register_asset)
     proxy.loop_forever()

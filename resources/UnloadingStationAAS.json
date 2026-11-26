@@ -1,9 +1,9 @@
 {
-  "id_short": "syntegonStopperingSystemAAS",
+  "id_short": "UnloadingStationAAS",
   "description": "",
   "display_name": null,
-  "id": "https://smartproductionlab.aau.dk/aas/syntegonStopperingSystemAAS",
-  "asset_type": "http://www.w3id.org/aau-ra/cssx#StopperingSystem",
+  "id": "https://smartproductionlab.aau.dk/aas/UnloadingStationAAS",
+  "asset_type": "https://smartproductionlab.aau.dk/Resource/Module/UnloadingStation",
   "derived_from": "https://smartproductionlab.aau.dk/aas/templates/resource",
   "specific_asset_ids": {},
   "nameplate": {
@@ -23,7 +23,7 @@
         "0173-1#02-ABH173#003"
       ],
       "qualifiers": [],
-      "value": "https://smartproductionlab.aau.dk/product/1",
+      "value": "{aas_id}",
       "value_type": "xs:anyURI",
       "value_id": ""
     },
@@ -37,7 +37,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "AAU Smart Production Lab"
+        "en": "AP2030 Project"
       },
       "value_id": ""
     },
@@ -51,7 +51,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "Stoppering station"
+        "en": "Unloading station of the AP2030 filling line"
       },
       "value_id": ""
     },
@@ -114,11 +114,74 @@
         },
         "value_id": ""
       },
-      "AddressOfAdditionalLink": null
+      "AddressOfAdditionalLink": null,
+      "Company": {
+        "id_short": "Company",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "0173-1#02-AAW001#001",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": {
+          "en": "Aalborg University"
+        },
+        "value_id": ""
+      },
+      "Department": {
+        "id_short": "Department",
+        "description": "",
+        "display_name": null,
+        "semantic_id": "0173-1#02-AAO127#003",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": {
+          "en": "Department of Materials and Production, Robotics & Automation Group"
+        },
+        "value_id": ""
+      },
+      "modelType": "aas_model.resource_template.modules.submodels:LabAddressInformation"
     },
-    "ManufacturerProductRoot": null,
-    "ManufacturerProductFamily": null,
-    "ManufacturerProductType": null,
+    "ManufacturerProductRoot": {
+      "id_short": "ManufacturerProductRoot",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61360_7#AAS011#001",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAU732#003"
+      ],
+      "qualifiers": [],
+      "value": {
+        "en": "Resource"
+      },
+      "value_id": ""
+    },
+    "ManufacturerProductFamily": {
+      "id_short": "ManufacturerProductFamily",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABP464#002",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAU731#003"
+      ],
+      "qualifiers": [],
+      "value": {
+        "en": "Module"
+      },
+      "value_id": ""
+    },
+    "ManufacturerProductType": {
+      "id_short": "ManufacturerProductType",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABA300#008",
+      "supplemental_semantic_ids": [
+        "0173-1#02-AAO057#004"
+      ],
+      "qualifiers": [],
+      "value": "UnloadingStation",
+      "value_type": "xs:string",
+      "value_id": ""
+    },
     "OrderCodeOfManufacturer": {
       "id_short": "OrderCodeOfManufacturer",
       "description": "",
@@ -165,7 +228,18 @@
       "value_id": ""
     },
     "UniqueFacilityIdentifier": null,
-    "CompanyLogo": null,
+    "CompanyLogo": {
+      "id_short": "CompanyLogo",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "0112/2///61987#ABP463#001",
+      "supplemental_semantic_ids": [
+        "0173-1#02-ABI776#002"
+      ],
+      "qualifiers": [],
+      "content_type": "image/png",
+      "value": "AP2030-logo.png"
+    },
     "Markings": null,
     "AssetSpecificProperties": null
   },
@@ -197,7 +271,7 @@
           "semantic_id": "https://www.w3.org/2019/wot/td#title",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "value": "Stoppering station",
+          "value": "Unloading station",
           "value_type": "xs:string",
           "value_id": ""
         },
@@ -218,7 +292,7 @@
             "semantic_id": "https://www.w3.org/2019/wot/td#baseURI",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": "mqtt://hivemq-broker:1883/NN/Nybrovej/InnoLab/Stoppering/",
+            "value": "mqtt://hivemq-broker:1883/NN/Nybrovej/InnoLab/Unloading/",
             "value_type": "xs:string",
             "value_id": ""
           },
@@ -2400,8 +2474,8 @@
                 },
                 "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               },
-              "Stoppering": {
-                "id_short": "Stoppering",
+              "Unloading": {
+                "id_short": "Unloading",
                 "description": "An invokable function of the asset (WoT ActionAffordance).",
                 "display_name": null,
                 "semantic_id": "https://smartproductionlab.aau.dk/aid/ActionDefinition/1/0",
@@ -2416,7 +2490,7 @@
                   "semantic_id": "https://www.w3.org/2019/wot/td#title",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "Stoppering",
+                  "value": "Unloading",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -2429,7 +2503,7 @@
                   "semantic_id": "https://www.w3.org/2019/wot/td#isSynchronous",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "false",
+                  "value": "true",
                   "value_type": "xs:boolean",
                   "value_id": ""
                 },
@@ -2993,7 +3067,7 @@
                     "semantic_id": "https://www.w3.org/2019/wot/hypermedia#hasTarget",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "CMD/Stoppering",
+                    "value": "CMD/Unloading",
                     "value_type": "xs:string",
                     "value_id": ""
                   },
@@ -3023,7 +3097,637 @@
                     "semantic_id": "https://smartproductionlab.aau.dk/aid/MqttResponseTopic/1/0",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "DATA/Stoppering",
+                    "value": "DATA/Unloading",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  }
+                },
+                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
+              },
+              "Scrap": {
+                "id_short": "Scrap",
+                "description": "An invokable function of the asset (WoT ActionAffordance).",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/aid/ActionDefinition/1/0",
+                "supplemental_semantic_ids": [
+                  "https://www.w3.org/2019/wot/td#name"
+                ],
+                "qualifiers": [],
+                "title": {
+                  "id_short": "title",
+                  "description": "Provides a human-readable title to give a human-readable context of the interface.",
+                  "display_name": null,
+                  "semantic_id": "https://www.w3.org/2019/wot/td#title",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "Scrap",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "safe": null,
+                "idempotent": null,
+                "synchronous": {
+                  "id_short": "synchronous",
+                  "description": "The result of the action arrives in the reply to the invocation. Absent: unknown.",
+                  "display_name": null,
+                  "semantic_id": "https://www.w3.org/2019/wot/td#isSynchronous",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "true",
+                  "value_type": "xs:boolean",
+                  "value_id": ""
+                },
+                "input": {
+                  "id_short": "input",
+                  "description": "An arbitrary command",
+                  "display_name": null,
+                  "semantic_id": "https://www.w3.org/2019/wot/td#hasInputSchema",
+                  "supplemental_semantic_ids": [
+                    "https://aausmartproductionlab.github.io/AP2030-UNS/MQTTSchemas/command.schema.json"
+                  ],
+                  "qualifiers": [],
+                  "readOnly": null,
+                  "writeOnly": null,
+                  "required": {
+                    "id_short": "required",
+                    "description": "Names of the members of this object that must be present.",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/json-schema#required",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": [
+                      {
+                        "id_short": "Uuid",
+                        "description": "",
+                        "display_name": {
+                          "en": "Uuid"
+                        },
+                        "semantic_id": "",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "Uuid",
+                        "value_type": "xs:string",
+                        "value_id": "",
+                        "modelType": "aas_pydantic.aas_model:Property"
+                      }
+                    ],
+                    "type_value_list_element": "Property",
+                    "value_type_list_element": "xs:string",
+                    "semantic_id_list_element": "",
+                    "order_relevant": true
+                  },
+                  "oneOf": null,
+                  "exclusiveMinimum": null,
+                  "exclusiveMaximum": null,
+                  "multipleOf": null,
+                  "pattern": null,
+                  "format": null,
+                  "contentEncoding": null,
+                  "contentMediaType": null,
+                  "key": null,
+                  "type": {
+                    "id_short": "type",
+                    "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "object",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  },
+                  "title": {
+                    "id_short": "title",
+                    "description": "Provides a human-readable title of this interaction (e.g., display a text for UI representation)",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/td#title",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "Command Schema",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  },
+                  "enum": null,
+                  "const": null,
+                  "default": null,
+                  "unit": null,
+                  "min_max": null,
+                  "lengthRange": null,
+                  "items": null,
+                  "itemsRange": null,
+                  "properties": {
+                    "id_short": "properties",
+                    "description": "Nested definitions of a datapoint. Only applicable if type=object.",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/json-schema#properties",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "property_name": {
+                      "Uuid": {
+                        "id_short": "Uuid",
+                        "description": "Defines a data element within an object-based datapoint.  ",
+                        "display_name": null,
+                        "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "readOnly": null,
+                        "writeOnly": null,
+                        "required": null,
+                        "oneOf": null,
+                        "exclusiveMinimum": null,
+                        "exclusiveMaximum": null,
+                        "multipleOf": null,
+                        "pattern": null,
+                        "format": null,
+                        "contentEncoding": null,
+                        "contentMediaType": null,
+                        "key": {
+                          "id_short": "key",
+                          "description": "Optional element when the idShort of {property_name} cannot be used to reflect the desired property name due to the idShort restrictions (e.g., payload message uses “temperature-value” as key term).",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "Uuid",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "type": {
+                          "id_short": "type",
+                          "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "string",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "title": null,
+                        "enum": null,
+                        "const": null,
+                        "default": null,
+                        "unit": null,
+                        "min_max": null,
+                        "lengthRange": null,
+                        "items": null,
+                        "itemsRange": null,
+                        "properties": null,
+                        "valueSemantics": null,
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
+                      }
+                    }
+                  },
+                  "valueSemantics": null
+                },
+                "output": {
+                  "id_short": "output",
+                  "description": "An arbitrary command response",
+                  "display_name": null,
+                  "semantic_id": "https://www.w3.org/2019/wot/td#hasOutputSchema",
+                  "supplemental_semantic_ids": [
+                    "https://aausmartproductionlab.github.io/AP2030-UNS/MQTTSchemas/commandResponse.schema.json"
+                  ],
+                  "qualifiers": [],
+                  "readOnly": null,
+                  "writeOnly": null,
+                  "required": {
+                    "id_short": "required",
+                    "description": "Names of the members of this object that must be present.",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/json-schema#required",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": [
+                      {
+                        "id_short": "TimeStamp",
+                        "description": "",
+                        "display_name": {
+                          "en": "TimeStamp"
+                        },
+                        "semantic_id": "",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "TimeStamp",
+                        "value_type": "xs:string",
+                        "value_id": "",
+                        "modelType": "aas_pydantic.aas_model:Property"
+                      },
+                      {
+                        "id_short": "Uuid",
+                        "description": "",
+                        "display_name": {
+                          "en": "Uuid"
+                        },
+                        "semantic_id": "",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "Uuid",
+                        "value_type": "xs:string",
+                        "value_id": "",
+                        "modelType": "aas_pydantic.aas_model:Property"
+                      },
+                      {
+                        "id_short": "State",
+                        "description": "",
+                        "display_name": {
+                          "en": "State"
+                        },
+                        "semantic_id": "",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "State",
+                        "value_type": "xs:string",
+                        "value_id": "",
+                        "modelType": "aas_pydantic.aas_model:Property"
+                      }
+                    ],
+                    "type_value_list_element": "Property",
+                    "value_type_list_element": "xs:string",
+                    "semantic_id_list_element": "",
+                    "order_relevant": true
+                  },
+                  "oneOf": null,
+                  "exclusiveMinimum": null,
+                  "exclusiveMaximum": null,
+                  "multipleOf": null,
+                  "pattern": null,
+                  "format": null,
+                  "contentEncoding": null,
+                  "contentMediaType": null,
+                  "key": null,
+                  "type": {
+                    "id_short": "type",
+                    "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "object",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  },
+                  "title": {
+                    "id_short": "title",
+                    "description": "Provides a human-readable title of this interaction (e.g., display a text for UI representation)",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/td#title",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "Command Response Schema",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  },
+                  "enum": null,
+                  "const": null,
+                  "default": null,
+                  "unit": null,
+                  "min_max": null,
+                  "lengthRange": null,
+                  "items": null,
+                  "itemsRange": null,
+                  "properties": {
+                    "id_short": "properties",
+                    "description": "Nested definitions of a datapoint. Only applicable if type=object.",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/json-schema#properties",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "property_name": {
+                      "TimeStamp": {
+                        "id_short": "TimeStamp",
+                        "description": "The time stamp of the message in ISO 8601 format (xs:dateTime)",
+                        "display_name": null,
+                        "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "readOnly": null,
+                        "writeOnly": null,
+                        "required": null,
+                        "oneOf": null,
+                        "exclusiveMinimum": null,
+                        "exclusiveMaximum": null,
+                        "multipleOf": null,
+                        "pattern": null,
+                        "format": {
+                          "id_short": "format",
+                          "description": "Format of a string value (JSON Schema format, e.g. date-time, uuid).",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/2019/wot/json-schema#format",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "date-time",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "contentEncoding": null,
+                        "contentMediaType": null,
+                        "key": {
+                          "id_short": "key",
+                          "description": "Optional element when the idShort of {property_name} cannot be used to reflect the desired property name due to the idShort restrictions (e.g., payload message uses “temperature-value” as key term).",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "TimeStamp",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "type": {
+                          "id_short": "type",
+                          "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "string",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "title": null,
+                        "enum": null,
+                        "const": null,
+                        "default": null,
+                        "unit": null,
+                        "min_max": null,
+                        "lengthRange": null,
+                        "items": null,
+                        "itemsRange": null,
+                        "properties": null,
+                        "valueSemantics": null,
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
+                      },
+                      "Uuid": {
+                        "id_short": "Uuid",
+                        "description": "The UUID of the command",
+                        "display_name": null,
+                        "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "readOnly": null,
+                        "writeOnly": null,
+                        "required": null,
+                        "oneOf": null,
+                        "exclusiveMinimum": null,
+                        "exclusiveMaximum": null,
+                        "multipleOf": null,
+                        "pattern": null,
+                        "format": null,
+                        "contentEncoding": null,
+                        "contentMediaType": null,
+                        "key": {
+                          "id_short": "key",
+                          "description": "Optional element when the idShort of {property_name} cannot be used to reflect the desired property name due to the idShort restrictions (e.g., payload message uses “temperature-value” as key term).",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "Uuid",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "type": {
+                          "id_short": "type",
+                          "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "string",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "title": null,
+                        "enum": null,
+                        "const": null,
+                        "default": null,
+                        "unit": null,
+                        "min_max": null,
+                        "lengthRange": null,
+                        "items": null,
+                        "itemsRange": null,
+                        "properties": null,
+                        "valueSemantics": null,
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
+                      },
+                      "State": {
+                        "id_short": "State",
+                        "description": "The state of the command being executed",
+                        "display_name": null,
+                        "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "readOnly": null,
+                        "writeOnly": null,
+                        "required": null,
+                        "oneOf": null,
+                        "exclusiveMinimum": null,
+                        "exclusiveMaximum": null,
+                        "multipleOf": null,
+                        "pattern": null,
+                        "format": null,
+                        "contentEncoding": null,
+                        "contentMediaType": null,
+                        "key": {
+                          "id_short": "key",
+                          "description": "Optional element when the idShort of {property_name} cannot be used to reflect the desired property name due to the idShort restrictions (e.g., payload message uses “temperature-value” as key term).",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "State",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "type": {
+                          "id_short": "type",
+                          "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "string",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "title": null,
+                        "enum": {
+                          "id_short": "enum",
+                          "description": "Provides a list of restricted set of values that the asset can provide as datapoint value.",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/2019/wot/json-schema#enum",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": [
+                            {
+                              "id_short": "RUNNING",
+                              "description": "",
+                              "display_name": null,
+                              "semantic_id": "",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": "RUNNING",
+                              "value_type": "xs:string",
+                              "value_id": "",
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            },
+                            {
+                              "id_short": "SUCCESS",
+                              "description": "",
+                              "display_name": null,
+                              "semantic_id": "",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": "SUCCESS",
+                              "value_type": "xs:string",
+                              "value_id": "",
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            },
+                            {
+                              "id_short": "FAILURE",
+                              "description": "",
+                              "display_name": null,
+                              "semantic_id": "",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": "FAILURE",
+                              "value_type": "xs:string",
+                              "value_id": "",
+                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            }
+                          ],
+                          "type_value_list_element": "Property",
+                          "value_type_list_element": "xs:string",
+                          "semantic_id_list_element": "",
+                          "order_relevant": true
+                        },
+                        "const": null,
+                        "default": null,
+                        "unit": null,
+                        "min_max": null,
+                        "lengthRange": null,
+                        "items": null,
+                        "itemsRange": null,
+                        "properties": null,
+                        "valueSemantics": null,
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
+                      },
+                      "Outcome": {
+                        "id_short": "Outcome",
+                        "description": "Optional FOND outcome discriminator. For actions whose PDDL effects are encoded as a oneOf, the responding station selects which branch occurred by setting Outcome to the 0-based index of the chosen child (in declaration order). Omitting the field — or setting Outcome=0 — is equivalent to selecting the first/only branch and is the correct contract for non-FOND actions.",
+                        "display_name": null,
+                        "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "readOnly": null,
+                        "writeOnly": null,
+                        "required": null,
+                        "oneOf": null,
+                        "exclusiveMinimum": null,
+                        "exclusiveMaximum": null,
+                        "multipleOf": null,
+                        "pattern": null,
+                        "format": null,
+                        "contentEncoding": null,
+                        "contentMediaType": null,
+                        "key": {
+                          "id_short": "key",
+                          "description": "Optional element when the idShort of {property_name} cannot be used to reflect the desired property name due to the idShort restrictions (e.g., payload message uses “temperature-value” as key term).",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "Outcome",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "type": {
+                          "id_short": "type",
+                          "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "integer",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "title": null,
+                        "enum": null,
+                        "const": null,
+                        "default": null,
+                        "unit": null,
+                        "min_max": {
+                          "id_short": "min_max",
+                          "description": "Specifies a minimum and/or maximum numeric value for the datapoint. This term is only used when type element is number or integer. When it is number, the range data type has to be float and when it is integer, the range data type has to be integer ",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/minMaxRange",
+                          "supplemental_semantic_ids": [
+                            "https://www.w3.org/2019/wot/json-schema#minimum",
+                            "https://www.w3.org/2019/wot/json-schema#maximum"
+                          ],
+                          "qualifiers": [],
+                          "min": 0,
+                          "max": null,
+                          "value_type": "xs:string"
+                        },
+                        "lengthRange": null,
+                        "items": null,
+                        "itemsRange": null,
+                        "properties": null,
+                        "valueSemantics": null,
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
+                      }
+                    }
+                  },
+                  "valueSemantics": null
+                },
+                "uriVariables": null,
+                "forms": {
+                  "id_short": "forms",
+                  "description": "Contains information about datapoint resource location. ",
+                  "display_name": null,
+                  "semantic_id": "https://www.w3.org/2019/wot/td#hasForm",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "href": {
+                    "id_short": "href",
+                    "description": "Target IRI relative path or full IRI of asset’s datapoint. The relative endpoint definition in href is always relative to base defined in EndpointMetadata",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/hypermedia#hasTarget",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "CMD/Scrap",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  },
+                  "contentType": null,
+                  "subprotocol": null,
+                  "security": null,
+                  "mqv_retain": null,
+                  "mqv_controlPacket": null,
+                  "mqv_qos": {
+                    "id_short": "mqv_qos",
+                    "description": "Defined the level of guarantee for message delivery between clients.",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/mqtt#hasQoSFlag",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "2",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  },
+                  "op": null,
+                  "additionalResponses": null,
+                  "response": null,
+                  "mqv_responseTopic": {
+                    "id_short": "mqv_responseTopic",
+                    "description": "Topic the action's result is published to (MQTT 5 Response Topic); the reply echoes the request's Correlation Data.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/aid/MqttResponseTopic/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "DATA/Scrap",
                     "value_type": "xs:string",
                     "value_id": ""
                   }
@@ -3409,8 +4113,8 @@
         "StateMachine": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       },
-      "Stoppering": {
-        "id_short": "Stoppering",
+      "Unloading": {
+        "id_short": "Unloading",
         "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
         "display_name": null,
         "semantic_id": "https://smartproductionlab.aau.dk/skill",
@@ -3426,7 +4130,7 @@
           "semantic_id": "",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "value": "https://smartproductionlab.aau.dk/skills/Stoppering",
+          "value": "https://smartproductionlab.aau.dk/skills/Unloading",
           "value_type": "xs:string",
           "value_id": ""
         },
@@ -3465,7 +4169,151 @@
                 },
                 {
                   "type_": "SubmodelElementCollection",
-                  "value": "Stoppering"
+                  "value": "Unloading"
+                }
+              ],
+              "referred_semantic_id": ""
+            }
+          },
+          "SkillOperation": {
+            "Start": {
+              "id_short": "Start",
+              "description": "Operation to invoke this skill (delegated via operation delegation).",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [
+                {
+                  "type_": "invocationDelegation",
+                  "value": "http://dmp:8080{operation_path}",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "semantic_id": "",
+                  "kind": "ConceptQualifier"
+                }
+              ],
+              "input_variable": [],
+              "output_variable": [
+                {
+                  "id_short": "State",
+                  "description": "The state of the command being executed",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                },
+                {
+                  "id_short": "Outcome",
+                  "description": "",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [
+                    {
+                      "type_": "Optional",
+                      "value": "true",
+                      "value_type": "xs:boolean",
+                      "value_id": "",
+                      "semantic_id": "https://smartproductionlab.aau.dk/aas/OperationVariable/Optional/1/0",
+                      "kind": "ConceptQualifier"
+                    }
+                  ],
+                  "value": "0",
+                  "value_type": "xs:integer",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "in_output_variable": [
+                {
+                  "id_short": "Uuid",
+                  "description": "The UUID of the command",
+                  "display_name": null,
+                  "semantic_id": "",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "",
+                  "value_type": "xs:string",
+                  "value_id": "",
+                  "modelType": "aas_pydantic.aas_model:Property"
+                }
+              ],
+              "modelType": "aas_model.submodel_templates.arso.skills:SkillOperation"
+            }
+          },
+          "Steps": null
+        },
+        "Stop": null,
+        "Abort": null,
+        "Reset": null,
+        "InterfaceReference": null,
+        "SkillOperation": {},
+        "Conditions": null,
+        "Completion": null,
+        "StateMachine": null,
+        "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
+      },
+      "Scrap": {
+        "id_short": "Scrap",
+        "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
+        "display_name": null,
+        "semantic_id": "https://smartproductionlab.aau.dk/skill",
+        "supplemental_semantic_ids": [
+          "https://smartproductionlab.aau.dk/skill/Primitive"
+        ],
+        "qualifiers": [],
+        "Deployment": null,
+        "SemanticId": {
+          "id_short": "SemanticId",
+          "description": "What the skill does, as the short form of older AASs states it.",
+          "display_name": null,
+          "semantic_id": "",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "value": "https://smartproductionlab.aau.dk/skills/Scrap",
+          "value_type": "xs:string",
+          "value_id": ""
+        },
+        "Start": {
+          "id_short": "Start",
+          "description": "One command of a skill: the action that calls it, its Operation, and what it runs.",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/skill/Start",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "InterfaceReference": {
+            "id_short": "InterfaceReference",
+            "description": "The AID action (arso:InterfaceSMC/InteractionMetadata/actions/{action}) that calls the command; in the short form, the action that starts the skill.",
+            "display_name": null,
+            "semantic_id": "",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": {
+              "type_": "ModelReference",
+              "key": [
+                {
+                  "type_": "Submodel",
+                  "value": "{aas_id}/submodels/AssetInterfacesDescription"
+                },
+                {
+                  "type_": "SubmodelElementCollection",
+                  "value": "interface_mqtt"
+                },
+                {
+                  "type_": "SubmodelElementCollection",
+                  "value": "InteractionMetadata"
+                },
+                {
+                  "type_": "SubmodelElementCollection",
+                  "value": "actions"
+                },
+                {
+                  "type_": "SubmodelElementCollection",
+                  "value": "Scrap"
                 }
               ],
               "referred_semantic_id": ""
@@ -3574,16 +4422,16 @@
     "supplemental_semantic_ids": [],
     "qualifiers": [],
     "CapabilitySet": {
-      "OfferedCapabilities": {
-        "id_short": "OfferedCapabilities",
+      "AuxiliaryCapabilities": {
+        "id_short": "AuxiliaryCapabilities",
         "description": "A Set of CapabilityContainer for a Use Case for the asset.",
         "display_name": null,
         "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilitySet/1/0",
         "supplemental_semantic_ids": [],
         "qualifiers": [],
         "CapabilityContainer": {
-          "Stoppering": {
-            "id_short": "Stoppering",
+          "Unloading": {
+            "id_short": "Unloading",
             "description": "A Container for one capability and all its additional descriptive elements.",
             "display_name": null,
             "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityContainer/1/0",
@@ -3593,9 +4441,9 @@
               "id_short": "Capability",
               "description": "",
               "display_name": null,
-              "semantic_id": "http://www.w3id.org/aau-ra/cssx#Stoppering",
+              "semantic_id": "http://www.w3id.org/aau-ra/cssx#Unloading",
               "supplemental_semantic_ids": [
-                "https://smartproductionlab.aau.dk/semantics/Stoppering"
+                "https://smartproductionlab.aau.dk/semantics/Unloading"
               ],
               "qualifiers": []
             },
@@ -3609,8 +4457,8 @@
               "supplemental_semantic_ids": [],
               "qualifiers": [],
               "CapabilityRealizedBy": {
-                "RealizedBy_Stoppering": {
-                  "id_short": "RealizedBy_Stoppering",
+                "RealizedBy_Unloading": {
+                  "id_short": "RealizedBy_Unloading",
                   "description": "Relationship between the Capability element in the CapabilityContainer as first element and a Skill implementation, not defined in this Submodel template, as second element.",
                   "display_name": null,
                   "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRealizedBy/1/0",
@@ -3625,11 +4473,11 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "OfferedCapabilities"
+                        "value": "AuxiliaryCapabilities"
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
                       },
                       {
                         "type_": "Capability",
@@ -3647,7 +4495,89 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  },
+                  "modelType": "aas_model.submodel_templates.capability_description:RealizedBySkill"
+                }
+              },
+              "ComposedOfSet": null,
+              "GeneralizedBySet": {},
+              "ConstraintSet": {},
+              "Subjects": null,
+              "ConditionSet": null,
+              "EffectSet": null,
+              "Duration": null,
+              "Translation": null
+            },
+            "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
+          },
+          "Scrap": {
+            "id_short": "Scrap",
+            "description": "A Container for one capability and all its additional descriptive elements.",
+            "display_name": null,
+            "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityContainer/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "Capability": {
+              "id_short": "Capability",
+              "description": "",
+              "display_name": null,
+              "semantic_id": "http://www.w3id.org/aau-ra/cssx#Scrap",
+              "supplemental_semantic_ids": [],
+              "qualifiers": []
+            },
+            "CapabilityComment": null,
+            "PropertySet": {},
+            "CapabilityRelations": {
+              "id_short": "CapabilityRelations",
+              "description": "Collection of relationships for the capability, if existing.",
+              "display_name": null,
+              "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRelations/1/0",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [],
+              "CapabilityRealizedBy": {
+                "RealizedBy_Scrap": {
+                  "id_short": "RealizedBy_Scrap",
+                  "description": "Relationship between the Capability element in the CapabilityContainer as first element and a Skill implementation, not defined in this Submodel template, as second element.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRealizedBy/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "first": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/CapabilityDescription"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "AuxiliaryCapabilities"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
+                      },
+                      {
+                        "type_": "Capability",
+                        "value": "Capability"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  },
+                  "second": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Skills"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
                       }
                     ],
                     "referred_semantic_id": ""
@@ -3817,7 +4747,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""
@@ -4497,7 +5427,7 @@
                       "key": [
                         {
                           "type_": "GlobalReference",
-                          "value": "http://www.w3id.org/aau-ra/cssx#Shuttle"
+                          "value": "https://smartproductionlab.aau.dk/Resource/Component/Shuttle"
                         }
                       ],
                       "referred_semantic_id": ""
@@ -5929,7 +6859,7 @@
             "semantic_id": "https://smartproductionlab.aau.dk/parameters/Position/Coordinate/1/0",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": 120.0,
+            "value": 240.0,
             "value_type": "xs:float",
             "value_id": ""
           },
@@ -7234,7 +8164,7 @@
           "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
-          "id_short": "Stoppering",
+          "id_short": "Unloading",
           "description": "A MappingConfiguration defines one logical unit of sources (inputs) and sinks (outputs) that are in relation to one another. The relation can be expressed via a transformation.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration",
@@ -7259,7 +8189,7 @@
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "content_type": "text/plain",
-            "value": "function aimc_main(sources) return { Stoppering = { Uuid = sources.Uuid } } end"
+            "value": "function aimc_main(sources) return { Unloading = { Uuid = sources.Uuid } } end"
           },
           "Sources": {
             "id_short": "Sources",
@@ -7292,7 +8222,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7340,7 +8270,7 @@
             "qualifiers": [],
             "value": [
               {
-                "id_short": "Stoppering",
+                "id_short": "Unloading",
                 "description": "A data sink is defined by a Sink reference and SinkId.",
                 "display_name": null,
                 "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
@@ -7374,7 +8304,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7391,7 +8321,7 @@
                   "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "Stoppering",
+                  "value": "Unloading",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -7456,7 +8386,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7516,7 +8446,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7570,7 +8500,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7624,7 +8554,438 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Unloading"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Operation",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Property",
+                        "value": "Outcome"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/SinkId/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "Outcome",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
+              }
+            ],
+            "type_value_list_element": null,
+            "value_type_list_element": null,
+            "semantic_id_list_element": "",
+            "order_relevant": true
+          },
+          "InvocationTimeout": null,
+          "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
+        },
+        {
+          "id_short": "Scrap",
+          "description": "A MappingConfiguration defines one logical unit of sources (inputs) and sinks (outputs) that are in relation to one another. The relation can be expressed via a transformation.",
+          "display_name": null,
+          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "DefaultPollingInterval": {
+            "id_short": "DefaultPollingInterval",
+            "description": "The DefaultPollingInterval defines the default time interval in seconds for fetching new data from the synchronous data sources defined in this MappingConfiguration. It must be greater than zero for synchronous protocols (e.g. HTTP) that need polling and is ignored for asynchronous protocols (e.g. MQTT).",
+            "display_name": null,
+            "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/DefaultPollingInterval",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "0.0",
+            "value_type": "xs:double",
+            "value_id": ""
+          },
+          "Transformation": {
+            "id_short": "Transformation",
+            "description": "The transformation allows for transforming incoming data before writing it to the sinks. The transformation must contain an \"aimc_main(sources)\" entrypoint function in Lua.",
+            "display_name": null,
+            "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Transformation",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "content_type": "text/plain",
+            "value": "function aimc_main(sources) return { Scrap = { Uuid = sources.Uuid } } end"
+          },
+          "Sources": {
+            "id_short": "Sources",
+            "description": "This list includes all data sources that are used in this MappingConfiguration.",
+            "display_name": null,
+            "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sources",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": [
+              {
+                "id_short": "Uuid",
+                "description": "A data source is defined by a Source reference, PollingInterval and SourceId.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Source": {
+                  "id_short": "Source",
+                  "description": "This holds a reference to the respective SubmodelElement used as data source. A data source can be any SubmodelElement including those defined in the InteractionMetadata of AID Submodels for fetching live-data from assets.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/Source",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Skills"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Operation",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Property",
+                        "value": "Uuid"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "PollingInterval": null,
+                "SourceId": {
+                  "id_short": "SourceId",
+                  "description": "This is a unique and non-empty identifier that facilitates data access in the Lua transformation or establishes a relationship to a corresponding sink when no transformation is given. It must only be unique with respect to the Sources-list of the parent MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/SourceId",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "Uuid",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "Evaluation": null,
+                "modelType": "aas_model.submodel_templates.aimc:DmpSource"
+              }
+            ],
+            "type_value_list_element": "SubmodelElementCollection",
+            "value_type_list_element": null,
+            "semantic_id_list_element": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source",
+            "order_relevant": false
+          },
+          "Sinks": {
+            "id_short": "Sinks",
+            "description": "This list includes all data sinks that are used in this MappingConfiguration.",
+            "display_name": null,
+            "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sinks",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": [
+              {
+                "id_short": "Scrap",
+                "description": "A data sink is defined by a Sink reference and SinkId.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "This holds a reference to the respective SubmodelElement used as data sink for live-data.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/Sink",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/AssetInterfacesDescription"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "interface_mqtt"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "InteractionMetadata"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "actions"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "input"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "Scrap",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
+              }
+            ],
+            "type_value_list_element": "SubmodelElementCollection",
+            "value_type_list_element": null,
+            "semantic_id_list_element": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
+            "order_relevant": true
+          },
+          "ResponseTransformation": {
+            "id_short": "ResponseTransformation",
+            "description": "The response-direction transformation of an operation mapping: the action's reply, projected by the response sources, is transformed into the response sink values; the response sink selecting the Operation receives the caller's outputs. Must contain an \"aimc_main(sources)\" entrypoint function in Lua. Authored together with the response sources and sinks; without them the Operation answers with no outputs.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseTransformation/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "content_type": "text/plain",
+            "value": "function aimc_main(sources) local reply = sources.Reply return { Uuid = reply.Uuid, State = reply.State, Outcome = reply.Outcome } end"
+          },
+          "ResponseSources": {
+            "id_short": "ResponseSources",
+            "description": "Response sources selected for the correlated response transformation.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSources/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": [
+              {
+                "id_short": "Reply",
+                "description": "A response source: the output of the invoked action, or a member of it.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSource/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Source": {
+                  "id_short": "Source",
+                  "description": "Reference to a SubmodelElement used as a correlated response source.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSource/Source/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/AssetInterfacesDescription"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "interface_mqtt"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "InteractionMetadata"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "actions"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "output"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SourceId": {
+                  "id_short": "SourceId",
+                  "description": "This is a unique and non-empty identifier that facilitates data access in the Lua transformation or establishes a relationship to a corresponding sink when no transformation is given. It must only be unique with respect to the Sources-list of the parent MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSource/SourceId/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "Reply",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSource"
+              }
+            ],
+            "type_value_list_element": null,
+            "value_type_list_element": null,
+            "semantic_id_list_element": "",
+            "order_relevant": true
+          },
+          "ResponseSinks": {
+            "id_short": "ResponseSinks",
+            "description": "Response sinks written from the correlated response transformation.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSinks/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": [
+              {
+                "id_short": "Uuid",
+                "description": "A correlated response sink reference and its transformation identifier.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "Reference to a SubmodelElement used as a correlated response sink.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/Sink/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Skills"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Operation",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Property",
+                        "value": "Uuid"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/SinkId/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "Uuid",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
+              },
+              {
+                "id_short": "State",
+                "description": "A correlated response sink reference and its transformation identifier.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "Reference to a SubmodelElement used as a correlated response sink.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/Sink/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Skills"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Operation",
+                        "value": "Start"
+                      },
+                      {
+                        "type_": "Property",
+                        "value": "State"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/SinkId/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "State",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpResponseSink"
+              },
+              {
+                "id_short": "Outcome",
+                "description": "A correlated response sink reference and its transformation identifier.",
+                "display_name": null,
+                "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "Reference to a SubmodelElement used as a correlated response sink.",
+                  "display_name": null,
+                  "semantic_id": "https://smartproductionlab.aau.dk/aimc/ResponseSink/Sink/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Skills"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Scrap"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -7687,7 +9048,7 @@
       "supplemental_semantic_ids": [],
       "qualifiers": [],
       "entity_type": "SelfManagedEntity",
-      "global_asset_id": "https://smartproductionlab.aau.dk/aas/syntegonStopperingSystemAAS",
+      "global_asset_id": "https://smartproductionlab.aau.dk/aas/UnloadingStationAAS",
       "Node": {
         "aauFillingLineAAS": {
           "id_short": "aauFillingLineAAS",
