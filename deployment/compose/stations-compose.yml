@@ -1,0 +1,124 @@
+name: PlanarMotorsExperiment
+
+x-simulated-station-env: &simulated-station-env
+  MQTT_BROKER: ${MQTT_BROKER:-hivemq-broker}
+  MQTT_PORT: ${MQTT_PORT:-1883}
+  PYTHONPATH: /app
+  # each station writes the Resource JSON it registers here (AASDescriptions mount)
+  RESOURCE_EXPORT_DIR: /app/AASDescriptions/Resource/exports
+
+x-simulated-station-common: &simulated-station-common
+  networks:
+    - hivemq-network
+  restart: always
+  build:
+    context: ../..
+    dockerfile: deployment/docker/stations.dockerfile
+  environment: *simulated-station-env
+  volumes:
+    - ../../:/app  # Mount simulated_stations root
+    - ../../../packml_runtime:/app/packml_runtime  # Mount shared PackML runtime
+    - ../../../aas-model/MQTTSchemas:/app/MQTTSchemas  # Overlay schemas (current set lives in the aas-model submodule)
+    - ../../../AASDescriptions:/app/AASDescriptions  # Mount AAS configs for registration
+
+services:
+  # MQTT only
+  stoppering_station:
+    <<: *simulated-station-common
+    container_name: stoppering_station
+    command: ["-m", "services.stations.stoppering.service"]
+
+  # OPC UA only (MQTT just for registration)
+  filling_station:
+    <<: *simulated-station-common
+    container_name: filling_station
+    environment:
+      <<: *simulated-station-env
+      OPCUA_ENDPOINT: opc.tcp://0.0.0.0:4840/dispensing/
+      # the AID base the DMP connects to
+      OPCUA_ADVERTISED_ENDPOINT: opc.tcp://dispensing-station:4840/dispensing/
+    ports:
+      - "4840:4840"  # OPC UA clients on the host (UaExpert, stationctl device)
+    # DNS-safe alias for the AID base: the container_name carries an
+    # underscore, which java.net.URI/milo reject in OPC UA endpoint URLs
+    networks:
+      hivemq-network:
+        aliases:
+          - dispensing-station
+    command: ["-m", "services.stations.filling.service"]
+
+  load_station:
+    <<: *simulated-station-common
+    container_name: load_station
+    environment:
+      <<: *simulated-station-env
+      LOADING_FAILURE_RATE: ${LOADING_FAILURE_RATE:-0.3}
+    command: ["-m", "services.stations.loading.service"]
+
+  unload_station:
+    <<: *simulated-station-common
+    container_name: unload_station
+    command: ["-m", "services.stations.unloading.service"]
+
+  camera_station:
+    <<: *simulated-station-common
+    container_name: camera_station
+    environment:
+      <<: *simulated-station-env
+      QC_OK_RATE: ${QC_OK_RATE:-0.8}
+    devices:
+      - /dev/video0:/dev/video0
+    command: ["-m", "services.stations.camera.service"]
+
+  capping_station:
+    <<: *simulated-station-common
+    container_name: capping_station
+    command: ["-m", "services.stations.capping.service"]
+
+  planar_table:
+    <<: *simulated-station-common
+    container_name: planar_table
+    command: ["-m", "services.stations.planar_table.service"]
+
+  planar_shuttle1:
+    <<: *simulated-station-common
+    container_name: planar_shuttle1
+    environment:
+      <<: *simulated-station-env
+      PLANAR_SHUTTLE_BASE_TOPIC: NN/Nybrovej/InnoLab/Planar/Xbot1
+      PLANAR_SHUTTLE_NAME: planarShuttle1
+      PLANAR_SHUTTLE_RESOURCE: planarTableShuttle1AAS
+      PLANAR_SHUTTLE_INITIAL_X: "0.0"
+      PLANAR_SHUTTLE_INITIAL_Y: "0.0"
+      PLANAR_SHUTTLE_INITIAL_YAW: "0.0"
+    command: ["-m", "services.stations.planar_shuttle.service"]
+
+  planar_shuttle2:
+    <<: *simulated-station-common
+    container_name: planar_shuttle2
+    environment:
+      <<: *simulated-station-env
+      PLANAR_SHUTTLE_BASE_TOPIC: NN/Nybrovej/InnoLab/Planar/Xbot2
+      PLANAR_SHUTTLE_NAME: planarShuttle2
+      PLANAR_SHUTTLE_RESOURCE: planarTableShuttle2AAS
+      PLANAR_SHUTTLE_INITIAL_X: "240.0"
+      PLANAR_SHUTTLE_INITIAL_Y: "0.0"
+      PLANAR_SHUTTLE_INITIAL_YAW: "0.0"
+    command: ["-m", "services.stations.planar_shuttle.service"]
+
+  planar_shuttle3:
+    <<: *simulated-station-common
+    container_name: planar_shuttle3
+    environment:
+      <<: *simulated-station-env
+      PLANAR_SHUTTLE_BASE_TOPIC: NN/Nybrovej/InnoLab/Planar/Xbot3
+      PLANAR_SHUTTLE_NAME: planarShuttle3
+      PLANAR_SHUTTLE_RESOURCE: planarTableShuttle3AAS
+      PLANAR_SHUTTLE_INITIAL_X: "480.0"
+      PLANAR_SHUTTLE_INITIAL_Y: "0.0"
+      PLANAR_SHUTTLE_INITIAL_YAW: "0.0"
+    command: ["-m", "services.stations.planar_shuttle.service"]
+
+networks:
+  hivemq-network:
+    driver: bridge
