@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+deployment/compose/.env
+exports/
+# The planar table simulator's installers (planarTable.dockerfile); not ours to publish.
+deployment/docker/Simulation Installer.msi
+deployment/docker/setup.exe
