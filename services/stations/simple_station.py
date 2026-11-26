@@ -6,7 +6,7 @@ from packml_runtime.mqtt import Proxy, ResponseAsync
 from packml_runtime.simulator import PackMLStateMachine
 
 
-BROKER_ADDRESS = os.getenv("MQTT_BROKER", "hivemq-broker")
+BROKER_ADDRESS = os.getenv("MQTT_BROKER", "mosquitto")
 BROKER_PORT = int(os.getenv("MQTT_PORT", "1883"))
 
 # The Resources aas-model authors for the stations (resources/export.py).

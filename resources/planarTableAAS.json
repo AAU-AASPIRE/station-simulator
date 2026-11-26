@@ -244,7 +244,7 @@
             "semantic_id": "https://www.w3.org/2019/wot/td#baseURI",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": "mqtt://hivemq-broker:1883/NN/Nybrovej/InnoLab/Planar/",
+            "value": "mqtt://mosquitto:1883/NN/Nybrovej/InnoLab/Planar/",
             "value_type": "xs:string",
             "value_id": ""
           },
@@ -357,7 +357,7 @@
                   "display_name": null,
                   "semantic_id": "https://www.w3.org/2019/wot/td#hasInputSchema",
                   "supplemental_semantic_ids": [
-                    "https://aausmartproductionlab.github.io/AP2030-UNS/MQTTSchemas/command.schema.json"
+                    "https://aau-aaspire.github.io/mqtt_schemas/command.schema.json"
                   ],
                   "qualifiers": [],
                   "readOnly": null,

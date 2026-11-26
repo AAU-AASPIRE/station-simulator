@@ -18,7 +18,7 @@ docker compose -f deployment/compose/stations-compose.yml up -d   # --profile ca
 ```
 
 In a line's stack they are included by deploy (`aas.py up --stations`) and join its network; the broker is
-`hivemq-broker` there, as the stations' AASs name it.
+`mosquitto` there, as the stations' AASs name it.
 
 `deployment/docker/planarTable.dockerfile` builds the Planar Motors simulator under Wine; it needs its installers
 (`Simulation Installer.msi`, `setup.exe`) in `deployment/docker/`, which are not in this repository.
