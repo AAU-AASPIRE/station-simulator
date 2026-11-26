@@ -5,9 +5,7 @@
   "id": "https://smartproductionlab.aau.dk/aas/optimaUnloadingSystemAAS",
   "asset_type": "http://www.w3id.org/aau-ra/cssx#UnloadingSystem",
   "derived_from": "https://smartproductionlab.aau.dk/aas/templates/resource",
-  "specific_asset_ids": {
-    "serialNumber": "OPTIMA-ULS-2024-001"
-  },
+  "specific_asset_ids": {},
   "nameplate": {
     "id_short": "Nameplate",
     "description": "Contains the nameplate information attached to the product",
@@ -25,7 +23,7 @@
         "0173-1#02-ABH173#003"
       ],
       "qualifiers": [],
-      "value": "https://smartproductionlab.aau.dk/aas/optimaUnloadingSystemAAS",
+      "value": "https://smartproductionlab.aau.dk/product/1",
       "value_type": "xs:anyURI",
       "value_id": ""
     },
@@ -39,7 +37,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "Optima"
+        "en": "AAU Smart Production Lab"
       },
       "value_id": ""
     },
@@ -53,7 +51,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "Optima Unloading System"
+        "en": "Unloading station"
       },
       "value_id": ""
     },
@@ -120,19 +118,7 @@
     },
     "ManufacturerProductRoot": null,
     "ManufacturerProductFamily": null,
-    "ManufacturerProductType": {
-      "id_short": "ManufacturerProductType",
-      "description": "",
-      "display_name": null,
-      "semantic_id": "0112/2///61987#ABA300#008",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAO057#004"
-      ],
-      "qualifiers": [],
-      "value": "Optima Unloading System",
-      "value_type": "xs:string",
-      "value_id": ""
-    },
+    "ManufacturerProductType": null,
     "OrderCodeOfManufacturer": {
       "id_short": "OrderCodeOfManufacturer",
       "description": "",
@@ -142,24 +128,12 @@
         "0173-1#02-AAO227#004"
       ],
       "qualifiers": [],
-      "value": "OPTIMA-ULS-2024-001",
+      "value": "",
       "value_type": "xs:string",
       "value_id": ""
     },
     "ProductArticleNumberOfManufacturer": null,
-    "SerialNumber": {
-      "id_short": "SerialNumber",
-      "description": "",
-      "display_name": null,
-      "semantic_id": "0112/2///61987#ABA951#009",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAM556#004"
-      ],
-      "qualifiers": [],
-      "value": "OPTIMA-ULS-2024-001",
-      "value_type": "xs:string",
-      "value_id": ""
-    },
+    "SerialNumber": null,
     "YearOfConstruction": {
       "id_short": "YearOfConstruction",
       "description": "",
@@ -169,7 +143,7 @@
         "0173-1#02-AAP906#003"
       ],
       "qualifiers": [],
-      "value": "2024",
+      "value": "2026",
       "value_type": "xs:string",
       "value_id": ""
     },
@@ -186,7 +160,7 @@
         "0173-1#02-AAO259#007"
       ],
       "qualifiers": [],
-      "value": "DE",
+      "value": "DK",
       "value_type": "xs:string",
       "value_id": ""
     },
@@ -223,7 +197,7 @@
           "semantic_id": "https://www.w3.org/2019/wot/td#title",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "value": "Optima Unloading System",
+          "value": "Unloading station",
           "value_type": "xs:string",
           "value_id": ""
         },
@@ -4374,8 +4348,8 @@
     "supplemental_semantic_ids": [],
     "qualifiers": [],
     "CapabilitySet": {
-      "Handling": {
-        "id_short": "Handling",
+      "AuxiliaryCapabilities": {
+        "id_short": "AuxiliaryCapabilities",
         "description": "A Set of CapabilityContainer for a Use Case for the asset.",
         "display_name": null,
         "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilitySet/1/0",
@@ -4425,7 +4399,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Handling"
+                        "value": "AuxiliaryCapabilities"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -4507,7 +4481,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Handling"
+                        "value": "AuxiliaryCapabilities"
                       },
                       {
                         "type_": "SubmodelElementCollection",
