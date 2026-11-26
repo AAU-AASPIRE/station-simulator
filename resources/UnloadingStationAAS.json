@@ -4422,8 +4422,8 @@
     "supplemental_semantic_ids": [],
     "qualifiers": [],
     "CapabilitySet": {
-      "AuxiliaryCapabilities": {
-        "id_short": "AuxiliaryCapabilities",
+      "OfferedCapabilities": {
+        "id_short": "OfferedCapabilities",
         "description": "A Set of CapabilityContainer for a Use Case for the asset.",
         "display_name": null,
         "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilitySet/1/0",
@@ -4473,7 +4473,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "AuxiliaryCapabilities"
+                        "value": "OfferedCapabilities"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -4555,7 +4555,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "AuxiliaryCapabilities"
+                        "value": "OfferedCapabilities"
                       },
                       {
                         "type_": "SubmodelElementCollection",

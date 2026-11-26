@@ -5,7 +5,7 @@ The stations publish these files as they are (with the AID base set to the
 stack's broker or endpoint), so they do not import aas-model. Run after
 changing a station's resource in aas-model::
 
-    PYTHONPATH=../aas-model/src python resources/export.py    # from simulated_stations
+    PYTHONPATH=../aas-model/src python resources/export.py    # from station-simulator, aas-model beside it
 """
 
 import json
