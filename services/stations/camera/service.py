@@ -51,10 +51,10 @@ def capture_process(duration=0.5):
     time.sleep(duration)
 
     # Sample the FOND outcome ONCE and reuse it for both the
-    # /DATA/QualityResult publication and the /DATA/Capture SUCCESS payload.
+    # /DATA/QualityResult publication and the /DATA/Inspection SUCCESS payload.
     # ExecuteAction::applyEffects evaluates the inspectionStation.yaml
     # `when: 'data.Result = "Ok"'` / `data.Result != "Ok"` gates against
-    # the Capture response, so this Result field is what selects which
+    # the Inspection response, so this Result field is what selects which
     # FOND effect branch (QualityOk vs not QualityOk) gets applied to
     # SymbolicState. Without it, both gates evaluate false and the
     # controller silently falls back to branch 0 (QualityOk always
@@ -95,7 +95,7 @@ def capture_process(duration=0.5):
         # QualityOk(Product) against.
         publish_quality_result(result, confidence)
 
-    # Returned dict is merged into the SUCCESS response on /DATA/Capture
+    # Returned dict is merged into the SUCCESS response on /DATA/Inspection
     # by packml_runtime.simulator.execute_command. The Result field is
     # what BT.CPP's ExecuteAction reads to pick the FOND branch.
     return {
@@ -116,8 +116,8 @@ def capture_callback(topic, client, message, properties):
 
 
 capture = ResponseAsync(
-    BASE_TOPIC+"/DATA/Capture",
-    BASE_TOPIC+"/CMD/Capture",
+    BASE_TOPIC+"/DATA/Inspection",
+    BASE_TOPIC+"/CMD/Inspection",
     "./MQTTSchemas/commandResponse.schema.json",
     "./MQTTSchemas/command.schema.json",
     2,

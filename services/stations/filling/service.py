@@ -9,13 +9,13 @@ Method              InputArguments     OutputArguments
 Station.Occupy      Uuid               Uuid, State, Outcome, TimeStamp
 Station.Release     Uuid               Uuid, State, Outcome, TimeStamp
 Station.Halt        Uuid               (none: Halt only invokes)
-Station.Dispensing  Uuid, Volume (ml)  Uuid, State, Outcome, TimeStamp
+Station.Filling  Uuid, Volume (ml)  Uuid, State, Outcome, TimeStamp
 ==================  =================  ================================
 
 Variables: ``Station.State`` (PackML), ``Station.ProcessQueue`` (occupation
 queue) and ``Station.Weight`` (g), which follows the fill at 10 Hz while
-Dispensing runs. A Method returns when its skill has finished. As over MQTT,
-Dispensing runs for the Uuid that occupies the station.
+Filling runs. A Method returns when its skill has finished. As over MQTT,
+Filling runs for the Uuid that occupies the station.
 
 MQTT is used only to publish the station's description to the registration
 service: the ``dispensing_station`` Resource, with the AID base set to where this
@@ -83,11 +83,11 @@ def main():
             "Halt": COMMAND_ARGUMENTS,
             "Occupy": COMMAND_ARGUMENTS,
             "Release": COMMAND_ARGUMENTS,
-            "Dispensing": COMMAND_ARGUMENTS + (("Volume", ua.VariantType.Double),),
+            "Filling": COMMAND_ARGUMENTS + (("Volume", ua.VariantType.Double),),
         },
         skill_handler=lambda skill, arguments: handler(skill, arguments),
         variables={"Weight": (0.0, ua.VariantType.Double)},
-        namespace_uri="https://aausmartproductionlab.github.io/AP2030-UNS/Dispensing",
+        namespace_uri="https://aausmartproductionlab.github.io/AP2030-UNS/Dispensing"   # an identifier: kept,
         invoke_only=INVOKE_ONLY_SKILLS,
     )
     server.start()
@@ -97,7 +97,7 @@ def main():
 
     proxy = Proxy(BROKER_ADDRESS, BROKER_PORT, "DispensingProxy", [])
     machine = PackMLStateMachine(None, proxy, None, state_sink=server, resource=resource)
-    handler = packml_skill_handler(machine, {"Dispensing": dispensing})
+    handler = packml_skill_handler(machine, {"Filling": dispensing})
 
     proxy.on_ready(machine.register_asset)
     proxy.loop_forever()
