@@ -1,8 +1,8 @@
 {
-  "id_short": "planarTableAAS",
+  "id_short": "PlanarTable",
   "description": "",
   "display_name": null,
-  "id": "https://smartproductionlab.aau.dk/aas/planarTableAAS",
+  "id": "https://smartproductionlab.aau.dk/aas/PlanarTable",
   "asset_type": "https://smartproductionlab.aau.dk/Resource/System/PlanarTable",
   "derived_from": "https://smartproductionlab.aau.dk/aas/types/PlanarTable",
   "specific_asset_ids": {
@@ -25,7 +25,7 @@
         "0173-1#02-ABH173#003"
       ],
       "qualifiers": [],
-      "value": "https://smartproductionlab.aau.dk/aas/planarTableAAS",
+      "value": "https://smartproductionlab.aau.dk/aas/PlanarTable",
       "value_type": "xs:anyURI",
       "value_id": ""
     },
@@ -1254,17 +1254,17 @@
       "supplemental_semantic_ids": [],
       "qualifiers": [],
       "entity_type": "SelfManagedEntity",
-      "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableAAS",
+      "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarTable",
       "Node": {
-        "planarTableShuttle1AAS": {
-          "id_short": "planarTableShuttle1AAS",
+        "PlanarShuttle1": {
+          "id_short": "PlanarShuttle1",
           "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
           "entity_type": "SelfManagedEntity",
-          "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableShuttle1AAS",
+          "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarShuttle1",
           "Node": {},
           "SameAs": {
             "SameAs": {
@@ -1287,7 +1287,7 @@
                   },
                   {
                     "type_": "Entity",
-                    "value": "planarTableShuttle1AAS"
+                    "value": "PlanarShuttle1"
                   }
                 ],
                 "referred_semantic_id": ""
@@ -1297,7 +1297,7 @@
                 "key": [
                   {
                     "type_": "Submodel",
-                    "value": "https://smartproductionlab.aau.dk/aas/planarTableShuttle1AAS/submodels/HierarchicalStructures"
+                    "value": "https://smartproductionlab.aau.dk/aas/PlanarShuttle1/submodels/HierarchicalStructures"
                   },
                   {
                     "type_": "Entity",
@@ -1314,15 +1314,15 @@
           "BulkCount": null,
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         },
-        "planarTableShuttle2AAS": {
-          "id_short": "planarTableShuttle2AAS",
+        "PlanarShuttle2": {
+          "id_short": "PlanarShuttle2",
           "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
           "entity_type": "SelfManagedEntity",
-          "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableShuttle2AAS",
+          "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarShuttle2",
           "Node": {},
           "SameAs": {
             "SameAs": {
@@ -1345,7 +1345,7 @@
                   },
                   {
                     "type_": "Entity",
-                    "value": "planarTableShuttle2AAS"
+                    "value": "PlanarShuttle2"
                   }
                 ],
                 "referred_semantic_id": ""
@@ -1355,7 +1355,7 @@
                 "key": [
                   {
                     "type_": "Submodel",
-                    "value": "https://smartproductionlab.aau.dk/aas/planarTableShuttle2AAS/submodels/HierarchicalStructures"
+                    "value": "https://smartproductionlab.aau.dk/aas/PlanarShuttle2/submodels/HierarchicalStructures"
                   },
                   {
                     "type_": "Entity",
@@ -1372,15 +1372,15 @@
           "BulkCount": null,
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         },
-        "planarTableShuttle3AAS": {
-          "id_short": "planarTableShuttle3AAS",
+        "PlanarShuttle3": {
+          "id_short": "PlanarShuttle3",
           "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
           "entity_type": "SelfManagedEntity",
-          "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableShuttle3AAS",
+          "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarShuttle3",
           "Node": {},
           "SameAs": {
             "SameAs": {
@@ -1403,7 +1403,7 @@
                   },
                   {
                     "type_": "Entity",
-                    "value": "planarTableShuttle3AAS"
+                    "value": "PlanarShuttle3"
                   }
                 ],
                 "referred_semantic_id": ""
@@ -1413,7 +1413,7 @@
                 "key": [
                   {
                     "type_": "Submodel",
-                    "value": "https://smartproductionlab.aau.dk/aas/planarTableShuttle3AAS/submodels/HierarchicalStructures"
+                    "value": "https://smartproductionlab.aau.dk/aas/PlanarShuttle3/submodels/HierarchicalStructures"
                   },
                   {
                     "type_": "Entity",
@@ -1434,8 +1434,8 @@
       "SameAs": {},
       "IsPartOf": {},
       "HasPart": {
-        "HasPart_planarTableShuttle1AAS": {
-          "id_short": "HasPart_planarTableShuttle1AAS",
+        "HasPart_PlanarShuttle1": {
+          "id_short": "HasPart_PlanarShuttle1",
           "description": "Modeling of logical connections between components and sub-components. Either this or \"IsPartOf\" must be used, not both.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/HasPart/1/0",
@@ -1468,15 +1468,15 @@
               },
               {
                 "type_": "Entity",
-                "value": "planarTableShuttle1AAS"
+                "value": "PlanarShuttle1"
               }
             ],
             "referred_semantic_id": ""
           },
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:HasPart"
         },
-        "HasPart_planarTableShuttle2AAS": {
-          "id_short": "HasPart_planarTableShuttle2AAS",
+        "HasPart_PlanarShuttle2": {
+          "id_short": "HasPart_PlanarShuttle2",
           "description": "Modeling of logical connections between components and sub-components. Either this or \"IsPartOf\" must be used, not both.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/HasPart/1/0",
@@ -1509,15 +1509,15 @@
               },
               {
                 "type_": "Entity",
-                "value": "planarTableShuttle2AAS"
+                "value": "PlanarShuttle2"
               }
             ],
             "referred_semantic_id": ""
           },
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:HasPart"
         },
-        "HasPart_planarTableShuttle3AAS": {
-          "id_short": "HasPart_planarTableShuttle3AAS",
+        "HasPart_PlanarShuttle3": {
+          "id_short": "HasPart_PlanarShuttle3",
           "description": "Modeling of logical connections between components and sub-components. Either this or \"IsPartOf\" must be used, not both.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/HasPart/1/0",
@@ -1550,7 +1550,7 @@
               },
               {
                 "type_": "Entity",
-                "value": "planarTableShuttle3AAS"
+                "value": "PlanarShuttle3"
               }
             ],
             "referred_semantic_id": ""

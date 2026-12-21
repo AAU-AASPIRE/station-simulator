@@ -12,8 +12,8 @@ distance, so no symbolic label mapping is needed here.
 
 Configuration env vars:
   PLANAR_SHUTTLE_BASE_TOPIC   default ``NN/Nybrovej/InnoLab/Planar/Xbot1``
-  PLANAR_SHUTTLE_NAME         default ``planarShuttle1``
-  PLANAR_SHUTTLE_RESOURCE     default ``planarTableShuttle1AAS`` (resources/<it>.json)
+  PLANAR_SHUTTLE_NAME         default ``PlanarShuttle1``
+  PLANAR_SHUTTLE_RESOURCE     default ``PlanarShuttle1`` (resources/<it>.json)
   PLANAR_SHUTTLE_INITIAL_X    default ``0.0``
   PLANAR_SHUTTLE_INITIAL_Y    default ``0.0``
   PLANAR_SHUTTLE_INITIAL_YAW  default ``0.0``
@@ -39,8 +39,8 @@ def _now_iso():
 
 def main():
     base_topic = os.getenv("PLANAR_SHUTTLE_BASE_TOPIC", "NN/Nybrovej/InnoLab/Planar/Xbot1")
-    station_name = os.getenv("PLANAR_SHUTTLE_NAME", "planarShuttle1")
-    resource = os.getenv("PLANAR_SHUTTLE_RESOURCE", "planarTableShuttle1AAS")
+    station_name = os.getenv("PLANAR_SHUTTLE_NAME", "PlanarShuttle1")
+    resource = os.getenv("PLANAR_SHUTTLE_RESOURCE", "PlanarShuttle1")
     move_duration = float(os.getenv("PLANAR_SHUTTLE_MOVE_DURATION", "2.0"))
 
     state = {

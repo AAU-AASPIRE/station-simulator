@@ -15,9 +15,9 @@ from aas_model import Resource
 from aas_model.resource_instances import RESOURCE_FACTORIES
 
 STATIONS = (
-    "stopperingStation", "dispensingStation", "loadingStation", "cappingStation",
-    "unloadingStation", "inspectionStation", "planarTable",
-    "planarShuttle1", "planarShuttle2", "planarShuttle3",
+    "stopperingStation", "loadingStation", "cappingStation",
+    "unloadingStation", "inspectionStation", "PlanarTable",
+    "PlanarShuttle1", "PlanarShuttle2", "PlanarShuttle3",
 )
 
 

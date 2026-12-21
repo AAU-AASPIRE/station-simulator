@@ -43,7 +43,7 @@ def main():
         base_topic=BASE_TOPIC,
         station_name="Loading",
         command_label="Loading",
-        resource="LoadingStationAAS",
+        resource="LoadingModule",
         process_function=load_process,
     )
 

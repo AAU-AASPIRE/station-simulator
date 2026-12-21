@@ -132,7 +132,7 @@ cameraProxy = Proxy(
 )
 
 state_machine = PackMLStateMachine(
-    BASE_TOPIC, cameraProxy, None, mqtt_resource("InspectionStationAAS", BASE_TOPIC))
+    BASE_TOPIC, cameraProxy, None, mqtt_resource("InspectionModule", BASE_TOPIC))
 state_machine.failureChance = 0
 
 # Register asset after MQTT connection is established

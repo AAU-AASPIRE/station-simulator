@@ -1,10 +1,10 @@
 {
-  "id_short": "StopperingStationAAS",
+  "id_short": "CappingModule",
   "description": "",
   "display_name": null,
-  "id": "https://smartproductionlab.aau.dk/aas/StopperingStationAAS",
-  "asset_type": "https://smartproductionlab.aau.dk/Resource/Module/StopperingStation",
-  "derived_from": "https://smartproductionlab.aau.dk/aas/types/StopperingStation",
+  "id": "https://smartproductionlab.aau.dk/aas/CappingModule",
+  "asset_type": "https://smartproductionlab.aau.dk/Resource/Module/CappingModule",
+  "derived_from": "https://smartproductionlab.aau.dk/aas/types/CappingModule",
   "specific_asset_ids": {},
   "nameplate": {
     "id_short": "Nameplate",
@@ -51,7 +51,7 @@
       ],
       "qualifiers": [],
       "value": {
-        "en": "Stoppering station of the AP2030 filling line"
+        "en": "Capping station of the AP2030 filling line"
       },
       "value_id": ""
     },
@@ -178,7 +178,7 @@
         "0173-1#02-AAO057#004"
       ],
       "qualifiers": [],
-      "value": "StopperingStation",
+      "value": "CappingModule",
       "value_type": "xs:string",
       "value_id": ""
     },
@@ -271,7 +271,7 @@
           "semantic_id": "https://www.w3.org/2019/wot/td#title",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "value": "Stoppering station",
+          "value": "Capping station",
           "value_type": "xs:string",
           "value_id": ""
         },
@@ -292,7 +292,7 @@
             "semantic_id": "https://www.w3.org/2019/wot/td#baseURI",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": "mqtt://mosquitto:1883/NN/Nybrovej/InnoLab/Stoppering/",
+            "value": "mqtt://mosquitto:1883/NN/Nybrovej/InnoLab/Capping/",
             "value_type": "xs:string",
             "value_id": ""
           },
@@ -2474,8 +2474,8 @@
                 },
                 "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
               },
-              "Stoppering": {
-                "id_short": "Stoppering",
+              "Capping": {
+                "id_short": "Capping",
                 "description": "An invokable function of the asset (WoT ActionAffordance).",
                 "display_name": null,
                 "semantic_id": "https://smartproductionlab.aau.dk/aid/ActionDefinition/1/0",
@@ -2490,7 +2490,7 @@
                   "semantic_id": "https://www.w3.org/2019/wot/td#title",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "Stoppering",
+                  "value": "Capping",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -2503,7 +2503,7 @@
                   "semantic_id": "https://www.w3.org/2019/wot/td#isSynchronous",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "false",
+                  "value": "true",
                   "value_type": "xs:boolean",
                   "value_id": ""
                 },
@@ -3067,7 +3067,7 @@
                     "semantic_id": "https://www.w3.org/2019/wot/hypermedia#hasTarget",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "CMD/Stoppering",
+                    "value": "CMD/Capping",
                     "value_type": "xs:string",
                     "value_id": ""
                   },
@@ -3097,7 +3097,7 @@
                     "semantic_id": "https://smartproductionlab.aau.dk/aid/MqttResponseTopic/1/0",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "DATA/Stoppering",
+                    "value": "DATA/Capping",
                     "value_type": "xs:string",
                     "value_id": ""
                   }
@@ -3486,8 +3486,8 @@
         "StateMachine": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       },
-      "Stoppering": {
-        "id_short": "Stoppering",
+      "Capping": {
+        "id_short": "Capping",
         "description": "A named skill, an element of the Skills submodel itself, recognised by its semanticId (no idShort — the skill name is user-defined).",
         "display_name": null,
         "semantic_id": "https://smartproductionlab.aau.dk/skill",
@@ -3503,7 +3503,7 @@
           "semantic_id": "",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
-          "value": "https://smartproductionlab.aau.dk/skills/Stoppering",
+          "value": "https://smartproductionlab.aau.dk/skills/Capping",
           "value_type": "xs:string",
           "value_id": ""
         },
@@ -3542,7 +3542,7 @@
                 },
                 {
                   "type_": "SubmodelElementCollection",
-                  "value": "Stoppering"
+                  "value": "Capping"
                 }
               ],
               "referred_semantic_id": ""
@@ -3660,8 +3660,8 @@
         "supplemental_semantic_ids": [],
         "qualifiers": [],
         "CapabilityContainer": {
-          "Stoppering": {
-            "id_short": "Stoppering",
+          "Capping": {
+            "id_short": "Capping",
             "description": "A Container for one capability and all its additional descriptive elements.",
             "display_name": null,
             "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityContainer/1/0",
@@ -3671,9 +3671,9 @@
               "id_short": "Capability",
               "description": "",
               "display_name": null,
-              "semantic_id": "http://www.w3id.org/aau-ra/cssx#Stoppering",
+              "semantic_id": "http://www.w3id.org/aau-ra/cssx#Capping",
               "supplemental_semantic_ids": [
-                "https://smartproductionlab.aau.dk/semantics/Stoppering"
+                "https://smartproductionlab.aau.dk/semantics/Capping"
               ],
               "qualifiers": []
             },
@@ -3687,8 +3687,8 @@
               "supplemental_semantic_ids": [],
               "qualifiers": [],
               "CapabilityRealizedBy": {
-                "RealizedBy_Stoppering": {
-                  "id_short": "RealizedBy_Stoppering",
+                "RealizedBy_Capping": {
+                  "id_short": "RealizedBy_Capping",
                   "description": "Relationship between the Capability element in the CapabilityContainer as first element and a Skill implementation, not defined in this Submodel template, as second element.",
                   "display_name": null,
                   "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRealizedBy/1/0",
@@ -3707,7 +3707,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       },
                       {
                         "type_": "Capability",
@@ -3725,7 +3725,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       }
                     ],
                     "referred_semantic_id": ""
@@ -3769,7 +3769,7 @@
                     "id_short": "ReferenceElement",
                     "description": "A unit of a product.",
                     "display_name": {
-                      "en": "Unit stoppered"
+                      "en": "Unit capped"
                     },
                     "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
                     "supplemental_semantic_ids": [],
@@ -3851,85 +3851,7 @@
                   "term": {
                     "Term_00": {
                       "id_short": "Term_00",
-                      "description": "Unit filled",
-                      "display_name": {
-                        "en": "Greater"
-                      },
-                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
-                      "supplemental_semantic_ids": [
-                        "http://www.openmath.org/cd/relation1#gt"
-                      ],
-                      "qualifiers": [],
-                      "Term_00": {
-                        "id_short": "Term_00",
-                        "description": "",
-                        "display_name": {
-                          "en": "ContentVolume"
-                        },
-                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
-                        "supplemental_semantic_ids": [
-                          "https://smartproductionlab.aau.dk/semantics/ContentVolume"
-                        ],
-                        "qualifiers": [],
-                        "Subject": {
-                          "id_short": "Subject",
-                          "description": "The subject whose property the Fluent is about: an item of Subjects.",
-                          "display_name": {
-                            "en": "Unit stoppered"
-                          },
-                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
-                          "supplemental_semantic_ids": [],
-                          "qualifiers": [],
-                          "value": {
-                            "type_": "ModelReference",
-                            "key": [
-                              {
-                                "type_": "Submodel",
-                                "value": "{aas_id}/submodels/CapabilityDescription"
-                              },
-                              {
-                                "type_": "SubmodelElementCollection",
-                                "value": "OfferedCapabilities"
-                              },
-                              {
-                                "type_": "SubmodelElementCollection",
-                                "value": "Stoppering"
-                              },
-                              {
-                                "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
-                              },
-                              {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "1"
-                              }
-                            ],
-                            "referred_semantic_id": ""
-                          }
-                        }
-                      },
-                      "Term_01": {
-                        "id_short": "Term_01",
-                        "description": "",
-                        "display_name": {
-                          "en": "0.0"
-                        },
-                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Value/1/0",
-                        "supplemental_semantic_ids": [],
-                        "qualifiers": [],
-                        "value": "0.0",
-                        "value_type": "xs:double",
-                        "value_id": ""
-                      },
-                      "modelType": "aas_model.submodel_templates.execution:StateRelation"
-                    },
-                    "Term_01": {
-                      "id_short": "Term_01",
-                      "description": "Unit open",
+                      "description": "Unit stoppered",
                       "display_name": {
                         "en": "Equals"
                       },
@@ -3953,7 +3875,7 @@
                           "id_short": "Subject",
                           "description": "The subject whose property the Fluent is about: an item of Subjects.",
                           "display_name": {
-                            "en": "Unit stoppered"
+                            "en": "Unit capped"
                           },
                           "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
                           "supplemental_semantic_ids": [],
@@ -3971,7 +3893,85 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "Stoppering"
+                                "value": "Capping"
+                              },
+                              {
+                                "type_": "SubmodelElementCollection",
+                                "value": "CapabilityRelations"
+                              },
+                              {
+                                "type_": "SubmodelElementList",
+                                "value": "Subjects"
+                              },
+                              {
+                                "type_": "ReferenceElement",
+                                "value": "1"
+                              }
+                            ],
+                            "referred_semantic_id": ""
+                          }
+                        }
+                      },
+                      "Term_01": {
+                        "id_short": "Term_01",
+                        "description": "",
+                        "display_name": {
+                          "en": "True"
+                        },
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Value/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": "true",
+                        "value_type": "xs:boolean",
+                        "value_id": ""
+                      },
+                      "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                    },
+                    "Term_01": {
+                      "id_short": "Term_01",
+                      "description": "Unit not capped",
+                      "display_name": {
+                        "en": "Equals"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                      "supplemental_semantic_ids": [
+                        "http://www.openmath.org/cd/relation1#eq"
+                      ],
+                      "qualifiers": [],
+                      "Term_00": {
+                        "id_short": "Term_00",
+                        "description": "",
+                        "display_name": {
+                          "en": "Capped"
+                        },
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                        "supplemental_semantic_ids": [
+                          "https://smartproductionlab.aau.dk/semantics/Capped"
+                        ],
+                        "qualifiers": [],
+                        "Subject": {
+                          "id_short": "Subject",
+                          "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                          "display_name": {
+                            "en": "Unit capped"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": {
+                            "type_": "ModelReference",
+                            "key": [
+                              {
+                                "type_": "Submodel",
+                                "value": "{aas_id}/submodels/CapabilityDescription"
+                              },
+                              {
+                                "type_": "SubmodelElementCollection",
+                                "value": "OfferedCapabilities"
+                              },
+                              {
+                                "type_": "SubmodelElementCollection",
+                                "value": "Capping"
                               },
                               {
                                 "type_": "SubmodelElementCollection",
@@ -4041,7 +4041,7 @@
                           "id_short": "Subject",
                           "description": "The subject whose property the Fluent is about: an item of Subjects.",
                           "display_name": {
-                            "en": "Unit stoppered"
+                            "en": "Unit capped"
                           },
                           "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
                           "supplemental_semantic_ids": [],
@@ -4059,7 +4059,7 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "Stoppering"
+                                "value": "Capping"
                               },
                               {
                                 "type_": "SubmodelElementCollection",
@@ -4100,7 +4100,7 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "Stoppering"
+                              "value": "Capping"
                             },
                             {
                               "type_": "SubmodelElementCollection",
@@ -4164,7 +4164,7 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "Stoppering"
+                                "value": "Capping"
                               },
                               {
                                 "type_": "SubmodelElementCollection",
@@ -4261,7 +4261,7 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "Stoppering"
+                                "value": "Capping"
                               },
                               {
                                 "type_": "SubmodelElementCollection",
@@ -4302,7 +4302,7 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "Stoppering"
+                              "value": "Capping"
                             },
                             {
                               "type_": "SubmodelElementCollection",
@@ -4345,7 +4345,7 @@
                   "term": {
                     "Term_00": {
                       "id_short": "Term_00",
-                      "description": "Unit stoppered",
+                      "description": "Unit capped",
                       "display_name": {
                         "en": "Assign"
                       },
@@ -4358,18 +4358,18 @@
                         "id_short": "Term_00",
                         "description": "",
                         "display_name": {
-                          "en": "Stoppered"
+                          "en": "Capped"
                         },
                         "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
                         "supplemental_semantic_ids": [
-                          "https://smartproductionlab.aau.dk/semantics/Stoppered"
+                          "https://smartproductionlab.aau.dk/semantics/Capped"
                         ],
                         "qualifiers": [],
                         "Subject": {
                           "id_short": "Subject",
                           "description": "The subject whose property the Fluent is about: an item of Subjects.",
                           "display_name": {
-                            "en": "Unit stoppered"
+                            "en": "Unit capped"
                           },
                           "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
                           "supplemental_semantic_ids": [],
@@ -4387,7 +4387,7 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "Stoppering"
+                                "value": "Capping"
                               },
                               {
                                 "type_": "SubmodelElementCollection",
@@ -4486,7 +4486,7 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "Stoppering"
+                              "value": "Capping"
                             },
                             {
                               "type_": "SubmodelElementCollection",
@@ -4525,7 +4525,7 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "Stoppering"
+                              "value": "Capping"
                             },
                             {
                               "type_": "SubmodelElementCollection",
@@ -4576,7 +4576,7 @@
                         },
                         {
                           "type_": "SubmodelElementCollection",
-                          "value": "Stoppering"
+                          "value": "Capping"
                         },
                         {
                           "type_": "SubmodelElementCollection",
@@ -6167,7 +6167,7 @@
                   "key": [
                     {
                       "type_": "Submodel",
-                      "value": "https://smartproductionlab.aau.dk/aas/planarTableAAS/submodels/Variables"
+                      "value": "https://smartproductionlab.aau.dk/aas/PlanarTable/submodels/Variables"
                     },
                     {
                       "type_": "SubmodelElementCollection",
@@ -6201,7 +6201,7 @@
                     "kind": "ConceptQualifier"
                   }
                 ],
-                "value": "0.0",
+                "value": "480.0",
                 "value_type": "xs:double",
                 "value_id": ""
               },
@@ -7194,7 +7194,7 @@
             "semantic_id": "https://smartproductionlab.aau.dk/parameters/Position/Coordinate/1/0",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": 0.0,
+            "value": 480.0,
             "value_type": "xs:float",
             "value_id": ""
           },
@@ -8520,7 +8520,7 @@
           "modelType": "aas_model.submodel_templates.aimc:DmpMappingConfiguration"
         },
         {
-          "id_short": "Stoppering",
+          "id_short": "Capping",
           "description": "A MappingConfiguration defines one logical unit of sources (inputs) and sinks (outputs) that are in relation to one another. The relation can be expressed via a transformation.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration",
@@ -8545,7 +8545,7 @@
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "content_type": "text/plain",
-            "value": "function aimc_main(sources) return { Stoppering = { Uuid = sources.Uuid } } end"
+            "value": "function aimc_main(sources) return { Capping = { Uuid = sources.Uuid } } end"
           },
           "Sources": {
             "id_short": "Sources",
@@ -8578,7 +8578,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -8626,7 +8626,7 @@
             "qualifiers": [],
             "value": [
               {
-                "id_short": "Stoppering",
+                "id_short": "Capping",
                 "description": "A data sink is defined by a Sink reference and SinkId.",
                 "display_name": null,
                 "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
@@ -8660,7 +8660,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -8677,7 +8677,7 @@
                   "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "Stoppering",
+                  "value": "Capping",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -8742,7 +8742,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -8802,7 +8802,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -8856,7 +8856,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -8910,7 +8910,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "Stoppering"
+                        "value": "Capping"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -9231,17 +9231,17 @@
       "supplemental_semantic_ids": [],
       "qualifiers": [],
       "entity_type": "SelfManagedEntity",
-      "global_asset_id": "https://smartproductionlab.aau.dk/aas/StopperingStationAAS",
+      "global_asset_id": "https://smartproductionlab.aau.dk/aas/CappingModule",
       "Node": {
-        "aauFillingLineAAS": {
-          "id_short": "aauFillingLineAAS",
+        "AAUFillingLine": {
+          "id_short": "AAUFillingLine",
           "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
           "entity_type": "SelfManagedEntity",
-          "global_asset_id": "https://smartproductionlab.aau.dk/aas/aauFillingLineAAS",
+          "global_asset_id": "https://smartproductionlab.aau.dk/aas/AAUFillingLine",
           "Node": {},
           "SameAs": {
             "SameAs": {
@@ -9264,7 +9264,7 @@
                   },
                   {
                     "type_": "Entity",
-                    "value": "aauFillingLineAAS"
+                    "value": "AAUFillingLine"
                   }
                 ],
                 "referred_semantic_id": ""
@@ -9274,7 +9274,7 @@
                 "key": [
                   {
                     "type_": "Submodel",
-                    "value": "https://smartproductionlab.aau.dk/aas/aauFillingLineAAS/submodels/HierarchicalStructures"
+                    "value": "https://smartproductionlab.aau.dk/aas/AAUFillingLine/submodels/HierarchicalStructures"
                   },
                   {
                     "type_": "Entity",
@@ -9294,8 +9294,8 @@
       },
       "SameAs": {},
       "IsPartOf": {
-        "PartOf_aauFillingLineAAS": {
-          "id_short": "PartOf_aauFillingLineAAS",
+        "PartOf_AAUFillingLine": {
+          "id_short": "PartOf_AAUFillingLine",
           "description": "Modeling of logical connections between asset and sub-asset. Either this or \"HasPart\" must be used, not both.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/IsPartOf/1/0",
@@ -9328,7 +9328,7 @@
               },
               {
                 "type_": "Entity",
-                "value": "aauFillingLineAAS"
+                "value": "AAUFillingLine"
               }
             ],
             "referred_semantic_id": ""
