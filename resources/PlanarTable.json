@@ -1,10 +1,10 @@
 {
-  "id_short": "planarTableAAS",
+  "id_short": "PlanarTable",
   "description": "",
   "display_name": null,
-  "id": "https://smartproductionlab.aau.dk/aas/planarTableAAS",
+  "id": "https://smartproductionlab.aau.dk/aas/PlanarTable",
   "asset_type": "https://smartproductionlab.aau.dk/Resource/System/PlanarTable",
-  "derived_from": "https://smartproductionlab.aau.dk/aas/templates/resource",
+  "derived_from": "https://smartproductionlab.aau.dk/aas/types/PlanarTable",
   "specific_asset_ids": {
     "serialNumber": "PM-S1-2024-001"
   },
@@ -25,7 +25,7 @@
         "0173-1#02-ABH173#003"
       ],
       "qualifiers": [],
-      "value": "https://smartproductionlab.aau.dk/aas/planarTableAAS",
+      "value": "https://smartproductionlab.aau.dk/aas/PlanarTable",
       "value_type": "xs:anyURI",
       "value_id": ""
     },
@@ -205,14 +205,15 @@
     "qualifiers": [],
     "InterfaceTemplateForHTTP": {},
     "InterfaceTemplateForMODBUS": {},
-    "InterfaceTemplateForMQTT": {
-      "interface_mqtt": {
-        "id_short": "interface_mqtt",
+    "InterfaceTemplateForMQTT": {},
+    "InterfaceTemplateForOPCUA": {
+      "interface_opcua": {
+        "id_short": "interface_opcua",
         "description": "Indicates the entry point for a particular asset interface",
         "display_name": null,
         "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/Interface",
         "supplemental_semantic_ids": [
-          "http://www.w3.org/2011/mqtt",
+          "http://opcfoundation.org/UA/WoT-Binding/",
           "https://www.w3.org/2019/wot/td"
         ],
         "qualifiers": [],
@@ -244,7 +245,7 @@
             "semantic_id": "https://www.w3.org/2019/wot/td#baseURI",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": "mqtt://mosquitto:1883/NN/Nybrovej/InnoLab/Planar/",
+            "value": "opc.tcp://host.docker.internal:4842/",
             "value_type": "xs:string",
             "value_id": ""
           },
@@ -255,7 +256,7 @@
             "semantic_id": "https://www.w3.org/2019/wot/hypermedia#forContentType",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": "application/json",
+            "value": "application/octet-stream",
             "value_type": "xs:string",
             "value_id": ""
           },
@@ -287,7 +288,9 @@
             "psk_sc": null,
             "digest_sc": null,
             "bearer_sc": null,
-            "oauth2_sc": null
+            "oauth2_sc": null,
+            "opcua_channel_sc": null,
+            "opcua_authentication_sc": null
           },
           "protocolVersion": null
         },
@@ -334,7 +337,7 @@
                   "semantic_id": "https://www.w3.org/2019/wot/td#title",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
-                  "value": "Halt",
+                  "value": "Halt (Module/Stop)",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -353,43 +356,14 @@
                 },
                 "input": {
                   "id_short": "input",
-                  "description": "An arbitrary command",
+                  "description": "Data schema of the action's input.",
                   "display_name": null,
                   "semantic_id": "https://www.w3.org/2019/wot/td#hasInputSchema",
-                  "supplemental_semantic_ids": [
-                    "https://aau-aaspire.github.io/mqtt_schemas/command.schema.json"
-                  ],
+                  "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "readOnly": null,
                   "writeOnly": null,
-                  "required": {
-                    "id_short": "required",
-                    "description": "Names of the members of this object that must be present.",
-                    "display_name": null,
-                    "semantic_id": "https://www.w3.org/2019/wot/json-schema#required",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": [
-                      {
-                        "id_short": "Uuid",
-                        "description": "",
-                        "display_name": {
-                          "en": "Uuid"
-                        },
-                        "semantic_id": "",
-                        "supplemental_semantic_ids": [],
-                        "qualifiers": [],
-                        "value": "Uuid",
-                        "value_type": "xs:string",
-                        "value_id": "",
-                        "modelType": "aas_pydantic.aas_model:Property"
-                      }
-                    ],
-                    "type_value_list_element": "Property",
-                    "value_type_list_element": "xs:string",
-                    "semantic_id_list_element": "",
-                    "order_relevant": true
-                  },
+                  "required": null,
                   "oneOf": null,
                   "exclusiveMinimum": null,
                   "exclusiveMaximum": null,
@@ -410,17 +384,7 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "title": {
-                    "id_short": "title",
-                    "description": "Provides a human-readable title of this interaction (e.g., display a text for UI representation)",
-                    "display_name": null,
-                    "semantic_id": "https://www.w3.org/2019/wot/td#title",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": "Command Schema",
-                    "value_type": "xs:string",
-                    "value_id": ""
-                  },
+                  "title": null,
                   "enum": null,
                   "const": null,
                   "default": null,
@@ -437,8 +401,122 @@
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
                     "property_name": {
-                      "Uuid": {
-                        "id_short": "Uuid",
+                      "Session": {
+                        "id_short": "Session",
+                        "description": "The occupation's session: the task's IRI (D50)",
+                        "display_name": null,
+                        "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "readOnly": null,
+                        "writeOnly": null,
+                        "required": null,
+                        "oneOf": null,
+                        "exclusiveMinimum": null,
+                        "exclusiveMaximum": null,
+                        "multipleOf": null,
+                        "pattern": null,
+                        "format": null,
+                        "contentEncoding": null,
+                        "contentMediaType": null,
+                        "key": {
+                          "id_short": "key",
+                          "description": "Optional element when the idShort of {property_name} cannot be used to reflect the desired property name due to the idShort restrictions (e.g., payload message uses “temperature-value” as key term).",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "Session",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "type": {
+                          "id_short": "type",
+                          "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "string",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "title": {
+                          "id_short": "title",
+                          "description": "Provides a human-readable title of this interaction (e.g., display a text for UI representation)",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/2019/wot/td#title",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "Session",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "enum": null,
+                        "const": null,
+                        "default": null,
+                        "unit": null,
+                        "min_max": null,
+                        "lengthRange": null,
+                        "items": null,
+                        "itemsRange": null,
+                        "properties": null,
+                        "valueSemantics": null,
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
+                      }
+                    }
+                  },
+                  "valueSemantics": null
+                },
+                "output": {
+                  "id_short": "output",
+                  "description": "Data schema of the action's output.",
+                  "display_name": null,
+                  "semantic_id": "https://www.w3.org/2019/wot/td#hasOutputSchema",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "readOnly": null,
+                  "writeOnly": null,
+                  "required": null,
+                  "oneOf": null,
+                  "exclusiveMinimum": null,
+                  "exclusiveMaximum": null,
+                  "multipleOf": null,
+                  "pattern": null,
+                  "format": null,
+                  "contentEncoding": null,
+                  "contentMediaType": null,
+                  "key": null,
+                  "type": {
+                    "id_short": "type",
+                    "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": "object",
+                    "value_type": "xs:string",
+                    "value_id": ""
+                  },
+                  "title": null,
+                  "enum": null,
+                  "const": null,
+                  "default": null,
+                  "unit": null,
+                  "min_max": null,
+                  "lengthRange": null,
+                  "items": null,
+                  "itemsRange": null,
+                  "properties": {
+                    "id_short": "properties",
+                    "description": "Nested definitions of a datapoint. Only applicable if type=object.",
+                    "display_name": null,
+                    "semantic_id": "https://www.w3.org/2019/wot/json-schema#properties",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "property_name": {
+                      "Accepted": {
+                        "id_short": "Accepted",
                         "description": "Defines a data element within an object-based datapoint.  ",
                         "display_name": null,
                         "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
@@ -462,7 +540,7 @@
                           "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
                           "supplemental_semantic_ids": [],
                           "qualifiers": [],
-                          "value": "Uuid",
+                          "value": "Accepted",
                           "value_type": "xs:string",
                           "value_id": ""
                         },
@@ -473,11 +551,21 @@
                           "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
                           "supplemental_semantic_ids": [],
                           "qualifiers": [],
-                          "value": "string",
+                          "value": "boolean",
                           "value_type": "xs:string",
                           "value_id": ""
                         },
-                        "title": null,
+                        "title": {
+                          "id_short": "title",
+                          "description": "Provides a human-readable title of this interaction (e.g., display a text for UI representation)",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/2019/wot/td#title",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "Accepted",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
                         "enum": null,
                         "const": null,
                         "default": null,
@@ -489,12 +577,87 @@
                         "properties": null,
                         "valueSemantics": null,
                         "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
+                      },
+                      "ErrorID": {
+                        "id_short": "ErrorID",
+                        "description": "Defines a data element within an object-based datapoint.  ",
+                        "display_name": null,
+                        "semantic_id": "https://www.w3.org/2019/wot/json-schema#propertyName",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "readOnly": null,
+                        "writeOnly": null,
+                        "required": null,
+                        "oneOf": null,
+                        "exclusiveMinimum": null,
+                        "exclusiveMaximum": null,
+                        "multipleOf": null,
+                        "pattern": null,
+                        "format": null,
+                        "contentEncoding": null,
+                        "contentMediaType": null,
+                        "key": {
+                          "id_short": "key",
+                          "description": "Optional element when the idShort of {property_name} cannot be used to reflect the desired property name due to the idShort restrictions (e.g., payload message uses “temperature-value” as key term).",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/key",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "ErrorID",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "type": {
+                          "id_short": "type",
+                          "description": "Indicates the abstract data type (one of object, array, string, number, integer, boolean, or null) of the described datapoint",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "integer",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "title": {
+                          "id_short": "title",
+                          "description": "Provides a human-readable title of this interaction (e.g., display a text for UI representation)",
+                          "display_name": null,
+                          "semantic_id": "https://www.w3.org/2019/wot/td#title",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": "ErrorID",
+                          "value_type": "xs:string",
+                          "value_id": ""
+                        },
+                        "enum": null,
+                        "const": null,
+                        "default": null,
+                        "unit": null,
+                        "min_max": {
+                          "id_short": "min_max",
+                          "description": "Specifies a minimum and/or maximum numeric value for the datapoint. This term is only used when type element is number or integer. When it is number, the range data type has to be float and when it is integer, the range data type has to be integer ",
+                          "display_name": null,
+                          "semantic_id": "https://admin-shell.io/idta/AssetInterfacesDescription/1/0/minMaxRange",
+                          "supplemental_semantic_ids": [
+                            "https://www.w3.org/2019/wot/json-schema#minimum",
+                            "https://www.w3.org/2019/wot/json-schema#maximum"
+                          ],
+                          "qualifiers": [],
+                          "min": 0,
+                          "max": 65535,
+                          "value_type": "xs:string"
+                        },
+                        "lengthRange": null,
+                        "items": null,
+                        "itemsRange": null,
+                        "properties": null,
+                        "valueSemantics": null,
+                        "modelType": "aas_model.submodel_templates.aid.data_schema:DmpDataSchema"
                       }
                     }
                   },
                   "valueSemantics": null
                 },
-                "output": null,
                 "uriVariables": null,
                 "forms": {
                   "id_short": "forms",
@@ -510,42 +673,49 @@
                     "semantic_id": "https://www.w3.org/2019/wot/hypermedia#hasTarget",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "CMD/Halt",
+                    "value": "/0:Objects/2:PlanarTable/2:Module/2:Stop",
                     "value_type": "xs:string",
                     "value_id": ""
                   },
                   "contentType": null,
                   "subprotocol": null,
                   "security": null,
-                  "mqv_retain": null,
-                  "mqv_controlPacket": null,
-                  "mqv_qos": {
-                    "id_short": "mqv_qos",
-                    "description": "Defined the level of guarantee for message delivery between clients.",
+                  "uav_browsePath": {
+                    "id_short": "uav_browsePath",
+                    "description": "Defines an absolute path of a datapoint, starting from the root node of an OPC UA address space. This term is only used for OPC UA interface. ",
                     "display_name": null,
-                    "semantic_id": "https://www.w3.org/2019/wot/mqtt#hasQoSFlag",
+                    "semantic_id": "http://opcfoundation.org/UA/WoT-Binding/browsePath",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
-                    "value": "2",
+                    "value": "/0:Objects/2:PlanarTable/2:Module/2:Stop",
                     "value_type": "xs:string",
                     "value_id": ""
                   },
                   "op": null,
                   "additionalResponses": null,
-                  "response": null,
-                  "mqv_responseTopic": null
+                  "response": null
                 },
-                "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttAction"
+                "uav_componentOf": {
+                  "id_short": "uav_componentOf",
+                  "description": "NodeId of the UA Object the method is defined in (the objectId of the UA Call service).",
+                  "display_name": null,
+                  "semantic_id": "http://opcfoundation.org/UA/WoT-Binding/componentOf",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "/0:Objects/2:PlanarTable/2:Module",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aid.bindings.opcua:OpcuaAction"
               }
             }
           },
           "events": null
         },
         "ExternalDescriptor": null,
-        "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttInterface"
+        "modelType": "aas_model.submodel_templates.aid.bindings.opcua:DmpOpcuaInterface"
       }
     },
-    "InterfaceTemplateForOPCUA": {},
     "InterfaceTemplateForBacnet": {},
     "InterfaceTemplateForIOLINK_OVER_PROFINET_REST": {},
     "InterfaceTemplateForSNMP": {},
@@ -604,7 +774,7 @@
                 },
                 {
                   "type_": "SubmodelElementCollection",
-                  "value": "interface_mqtt"
+                  "value": "interface_opcua"
                 },
                 {
                   "type_": "SubmodelElementCollection",
@@ -666,7 +836,8 @@
         "InterfaceReference": null,
         "SkillOperation": {},
         "Conditions": null,
-        "Completion": null,
+        "Duration": null,
+        "Timeout": null,
         "StateMachine": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       }
@@ -701,7 +872,160 @@
     "supplemental_semantic_ids": [],
     "qualifiers": [],
     "State": null,
-    "Measurements": null,
+    "Measurements": {
+      "id_short": "Measurements",
+      "description": "",
+      "display_name": null,
+      "semantic_id": "https://smartproductionlab.aau.dk/variables/Measurements/1/0",
+      "supplemental_semantic_ids": [],
+      "qualifiers": [],
+      "value": {
+        "Coordinates": {
+          "id_short": "Coordinates",
+          "description": "Where the asset and its points are: one coordinate each, relative to another by reference.",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/variables/Coordinates/1/0",
+          "supplemental_semantic_ids": [],
+          "qualifiers": [],
+          "coordinate": {
+            "TableBase": {
+              "id_short": "TableBase",
+              "description": "The table's base, the corner its shuttles' positions are measured from: the root of the line's coordinates.",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/variables/Coordinate/1/0",
+              "supplemental_semantic_ids": [
+                "https://smartproductionlab.aau.dk/semantics/TableBase"
+              ],
+              "qualifiers": [],
+              "RelativeTo": null,
+              "X": {
+                "id_short": "X",
+                "description": "The translation along the parent's X axis, in mm.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/cds/xframe/1",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [
+                  {
+                    "type_": "Unit",
+                    "value": "mm",
+                    "value_type": "xs:string",
+                    "value_id": "",
+                    "semantic_id": "",
+                    "kind": "ConceptQualifier"
+                  }
+                ],
+                "value": "0.0",
+                "value_type": "xs:double",
+                "value_id": ""
+              },
+              "Y": {
+                "id_short": "Y",
+                "description": "The translation along the parent's Y axis, in mm.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/cds/yframe/1",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [
+                  {
+                    "type_": "Unit",
+                    "value": "mm",
+                    "value_type": "xs:string",
+                    "value_id": "",
+                    "semantic_id": "",
+                    "kind": "ConceptQualifier"
+                  }
+                ],
+                "value": "0.0",
+                "value_type": "xs:double",
+                "value_id": ""
+              },
+              "Z": {
+                "id_short": "Z",
+                "description": "The translation along the parent's Z axis, in mm.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/cds/zframe/1",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [
+                  {
+                    "type_": "Unit",
+                    "value": "mm",
+                    "value_type": "xs:string",
+                    "value_id": "",
+                    "semantic_id": "",
+                    "kind": "ConceptQualifier"
+                  }
+                ],
+                "value": "0.0",
+                "value_type": "xs:double",
+                "value_id": ""
+              },
+              "Roll": {
+                "id_short": "Roll",
+                "description": "The rotation about the parent's X axis, applied first, in degrees.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/cds/rxframe/1",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [
+                  {
+                    "type_": "Unit",
+                    "value": "deg",
+                    "value_type": "xs:string",
+                    "value_id": "",
+                    "semantic_id": "",
+                    "kind": "ConceptQualifier"
+                  }
+                ],
+                "value": "0.0",
+                "value_type": "xs:double",
+                "value_id": ""
+              },
+              "Pitch": {
+                "id_short": "Pitch",
+                "description": "The rotation about the parent's Y axis, applied second, in degrees.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/cds/ryframe/1",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [
+                  {
+                    "type_": "Unit",
+                    "value": "deg",
+                    "value_type": "xs:string",
+                    "value_id": "",
+                    "semantic_id": "",
+                    "kind": "ConceptQualifier"
+                  }
+                ],
+                "value": "0.0",
+                "value_type": "xs:double",
+                "value_id": ""
+              },
+              "Yaw": {
+                "id_short": "Yaw",
+                "description": "The rotation about the parent's Z axis, applied last, in degrees.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/cds/rzframe/1",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [
+                  {
+                    "type_": "Unit",
+                    "value": "deg",
+                    "value_type": "xs:string",
+                    "value_id": "",
+                    "semantic_id": "",
+                    "kind": "ConceptQualifier"
+                  }
+                ],
+                "value": "0.0",
+                "value_type": "xs:double",
+                "value_id": ""
+              },
+              "source": {},
+              "modelType": "aas_model.submodel_templates.coordinates:RelativeCoordinate"
+            }
+          },
+          "modelType": "aas_model.submodel_templates.coordinates:Coordinates"
+        }
+      }
+    },
     "Log": null,
     "Knowledge": null
   },
@@ -757,7 +1081,7 @@
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "content_type": "text/plain",
-            "value": "function aimc_main(sources) return { Halt = { Uuid = sources.Uuid } } end"
+            "value": "function aimc_main(sources) return { Halt = { Session = sources.Uuid } } end"
           },
           "Sources": {
             "id_short": "Sources",
@@ -860,7 +1184,7 @@
                       },
                       {
                         "type_": "SubmodelElementCollection",
-                        "value": "interface_mqtt"
+                        "value": "interface_opcua"
                       },
                       {
                         "type_": "SubmodelElementCollection",
@@ -930,17 +1254,17 @@
       "supplemental_semantic_ids": [],
       "qualifiers": [],
       "entity_type": "SelfManagedEntity",
-      "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableAAS",
+      "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarTable",
       "Node": {
-        "planarTableShuttle1AAS": {
-          "id_short": "planarTableShuttle1AAS",
+        "PlanarShuttle1": {
+          "id_short": "PlanarShuttle1",
           "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
           "entity_type": "SelfManagedEntity",
-          "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableShuttle1AAS",
+          "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarShuttle1",
           "Node": {},
           "SameAs": {
             "SameAs": {
@@ -963,7 +1287,7 @@
                   },
                   {
                     "type_": "Entity",
-                    "value": "planarTableShuttle1AAS"
+                    "value": "PlanarShuttle1"
                   }
                 ],
                 "referred_semantic_id": ""
@@ -973,7 +1297,7 @@
                 "key": [
                   {
                     "type_": "Submodel",
-                    "value": "https://smartproductionlab.aau.dk/aas/planarTableShuttle1AAS/submodels/HierarchicalStructures"
+                    "value": "https://smartproductionlab.aau.dk/aas/PlanarShuttle1/submodels/HierarchicalStructures"
                   },
                   {
                     "type_": "Entity",
@@ -990,15 +1314,15 @@
           "BulkCount": null,
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         },
-        "planarTableShuttle2AAS": {
-          "id_short": "planarTableShuttle2AAS",
+        "PlanarShuttle2": {
+          "id_short": "PlanarShuttle2",
           "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
           "entity_type": "SelfManagedEntity",
-          "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableShuttle2AAS",
+          "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarShuttle2",
           "Node": {},
           "SameAs": {
             "SameAs": {
@@ -1021,7 +1345,7 @@
                   },
                   {
                     "type_": "Entity",
-                    "value": "planarTableShuttle2AAS"
+                    "value": "PlanarShuttle2"
                   }
                 ],
                 "referred_semantic_id": ""
@@ -1031,7 +1355,7 @@
                 "key": [
                   {
                     "type_": "Submodel",
-                    "value": "https://smartproductionlab.aau.dk/aas/planarTableShuttle2AAS/submodels/HierarchicalStructures"
+                    "value": "https://smartproductionlab.aau.dk/aas/PlanarShuttle2/submodels/HierarchicalStructures"
                   },
                   {
                     "type_": "Entity",
@@ -1048,15 +1372,15 @@
           "BulkCount": null,
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:Node"
         },
-        "planarTableShuttle3AAS": {
-          "id_short": "planarTableShuttle3AAS",
+        "PlanarShuttle3": {
+          "id_short": "PlanarShuttle3",
           "description": "Can be a Co-managed or Self-managed entity. A Node reflects an element in the hierarchical model is set into relation with one or more defined relations. The name of a node can be picked freely but it must be unique in its hierarchical (sub-)level.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
           "supplemental_semantic_ids": [],
           "qualifiers": [],
           "entity_type": "SelfManagedEntity",
-          "global_asset_id": "https://smartproductionlab.aau.dk/aas/planarTableShuttle3AAS",
+          "global_asset_id": "https://smartproductionlab.aau.dk/aas/PlanarShuttle3",
           "Node": {},
           "SameAs": {
             "SameAs": {
@@ -1079,7 +1403,7 @@
                   },
                   {
                     "type_": "Entity",
-                    "value": "planarTableShuttle3AAS"
+                    "value": "PlanarShuttle3"
                   }
                 ],
                 "referred_semantic_id": ""
@@ -1089,7 +1413,7 @@
                 "key": [
                   {
                     "type_": "Submodel",
-                    "value": "https://smartproductionlab.aau.dk/aas/planarTableShuttle3AAS/submodels/HierarchicalStructures"
+                    "value": "https://smartproductionlab.aau.dk/aas/PlanarShuttle3/submodels/HierarchicalStructures"
                   },
                   {
                     "type_": "Entity",
@@ -1110,8 +1434,8 @@
       "SameAs": {},
       "IsPartOf": {},
       "HasPart": {
-        "HasPart_planarTableShuttle1AAS": {
-          "id_short": "HasPart_planarTableShuttle1AAS",
+        "HasPart_PlanarShuttle1": {
+          "id_short": "HasPart_PlanarShuttle1",
           "description": "Modeling of logical connections between components and sub-components. Either this or \"IsPartOf\" must be used, not both.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/HasPart/1/0",
@@ -1144,15 +1468,15 @@
               },
               {
                 "type_": "Entity",
-                "value": "planarTableShuttle1AAS"
+                "value": "PlanarShuttle1"
               }
             ],
             "referred_semantic_id": ""
           },
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:HasPart"
         },
-        "HasPart_planarTableShuttle2AAS": {
-          "id_short": "HasPart_planarTableShuttle2AAS",
+        "HasPart_PlanarShuttle2": {
+          "id_short": "HasPart_PlanarShuttle2",
           "description": "Modeling of logical connections between components and sub-components. Either this or \"IsPartOf\" must be used, not both.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/HasPart/1/0",
@@ -1185,15 +1509,15 @@
               },
               {
                 "type_": "Entity",
-                "value": "planarTableShuttle2AAS"
+                "value": "PlanarShuttle2"
               }
             ],
             "referred_semantic_id": ""
           },
           "modelType": "aas_pydantic.submodel_templates.hierarchical_structures:HasPart"
         },
-        "HasPart_planarTableShuttle3AAS": {
-          "id_short": "HasPart_planarTableShuttle3AAS",
+        "HasPart_PlanarShuttle3": {
+          "id_short": "HasPart_PlanarShuttle3",
           "description": "Modeling of logical connections between components and sub-components. Either this or \"IsPartOf\" must be used, not both.",
           "display_name": null,
           "semantic_id": "https://admin-shell.io/idta/HierarchicalStructures/HasPart/1/0",
@@ -1226,7 +1550,7 @@
               },
               {
                 "type_": "Entity",
-                "value": "planarTableShuttle3AAS"
+                "value": "PlanarShuttle3"
               }
             ],
             "referred_semantic_id": ""

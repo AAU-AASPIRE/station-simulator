@@ -8,7 +8,7 @@ units it serves (Occupy, Release) and registers its AAS on start. The AASs are a
 | Where | What |
 | --- | --- |
 | `packml_runtime/` | The PackML state machine, MQTT proxy, OPC UA server and AAS client the stations share |
-| `services/stations/` | One service per station: loading, dispensing (filling, over OPC UA), stoppering, capping, inspection (camera), unloading, the planar table and its shuttles |
+| `services/stations/` | One service per station: loading, stoppering, capping, inspection (camera), unloading, the planar table and its shuttles |
 | `resources/` | The stations' Resource exports, regenerated from aas-model (`resources/export.py`) |
 | `deployment/` | The images and the compose file of the simulated stations |
 
@@ -20,7 +20,7 @@ docker compose -f deployment/compose/stations-compose.yml up -d   # --profile ca
 In a line's stack they are included by deploy (`aas.py up --stations`) and join its network; the broker is
 `mosquitto` there, as the stations' AASs name it.
 
-`deployment/docker/planarTable.dockerfile` builds the Planar Motors simulator under Wine; it needs its installers
+`deployment/docker/PlanarTable.dockerfile` builds the Planar Motors simulator under Wine; it needs its installers
 (`Simulation Installer.msi`, `setup.exe`) in `deployment/docker/`, which are not in this repository.
 
 Moved from AP2030-UNS (`simulated_stations/` and `packml_runtime/`, with their history) on 26 Nov 2026. The

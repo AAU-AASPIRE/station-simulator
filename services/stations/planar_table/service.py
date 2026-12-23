@@ -21,7 +21,7 @@ def main():
         BASE_TOPIC,
         proxy,
         None,
-        mqtt_resource("planarTableAAS", BASE_TOPIC),
+        mqtt_resource("PlanarTable", BASE_TOPIC),
         enable_occupation=False,
         auto_execute=True,
     )

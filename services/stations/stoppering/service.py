@@ -67,7 +67,7 @@ def main():
         [stoppering_topic],
     )
 
-    state_machine = PackMLStateMachine(BASE_TOPIC, proxy, None, mqtt_resource("StopperingStationAAS", BASE_TOPIC))
+    state_machine = PackMLStateMachine(BASE_TOPIC, proxy, None, mqtt_resource("StopperingModule", BASE_TOPIC))
 
     proxy.on_ready(state_machine.register_asset)
     proxy.loop_forever()

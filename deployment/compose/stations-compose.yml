@@ -27,25 +27,6 @@ services:
     container_name: stoppering_station
     command: ["-m", "services.stations.stoppering.service"]
 
-  # OPC UA only (MQTT just for registration)
-  filling_station:
-    <<: *simulated-station-common
-    container_name: filling_station
-    environment:
-      <<: *simulated-station-env
-      OPCUA_ENDPOINT: opc.tcp://0.0.0.0:4840/dispensing/
-      # the AID base the DMP connects to
-      OPCUA_ADVERTISED_ENDPOINT: opc.tcp://dispensing-station:4840/dispensing/
-    ports:
-      - "4840:4840"  # OPC UA clients on the host (UaExpert, stationctl device)
-    # DNS-safe alias for the AID base: the container_name carries an
-    # underscore, which java.net.URI/milo reject in OPC UA endpoint URLs
-    networks:
-      default:
-        aliases:
-          - dispensing-station
-    command: ["-m", "services.stations.filling.service"]
-
   load_station:
     <<: *simulated-station-common
     container_name: load_station
@@ -86,8 +67,8 @@ services:
     environment:
       <<: *simulated-station-env
       PLANAR_SHUTTLE_BASE_TOPIC: NN/Nybrovej/InnoLab/Planar/Xbot1
-      PLANAR_SHUTTLE_NAME: planarShuttle1
-      PLANAR_SHUTTLE_RESOURCE: planarTableShuttle1AAS
+      PLANAR_SHUTTLE_NAME: PlanarShuttle1
+      PLANAR_SHUTTLE_RESOURCE: PlanarShuttle1
       PLANAR_SHUTTLE_INITIAL_X: "0.0"
       PLANAR_SHUTTLE_INITIAL_Y: "0.0"
       PLANAR_SHUTTLE_INITIAL_YAW: "0.0"
@@ -99,8 +80,8 @@ services:
     environment:
       <<: *simulated-station-env
       PLANAR_SHUTTLE_BASE_TOPIC: NN/Nybrovej/InnoLab/Planar/Xbot2
-      PLANAR_SHUTTLE_NAME: planarShuttle2
-      PLANAR_SHUTTLE_RESOURCE: planarTableShuttle2AAS
+      PLANAR_SHUTTLE_NAME: PlanarShuttle2
+      PLANAR_SHUTTLE_RESOURCE: PlanarShuttle2
       PLANAR_SHUTTLE_INITIAL_X: "240.0"
       PLANAR_SHUTTLE_INITIAL_Y: "0.0"
       PLANAR_SHUTTLE_INITIAL_YAW: "0.0"
@@ -112,8 +93,8 @@ services:
     environment:
       <<: *simulated-station-env
       PLANAR_SHUTTLE_BASE_TOPIC: NN/Nybrovej/InnoLab/Planar/Xbot3
-      PLANAR_SHUTTLE_NAME: planarShuttle3
-      PLANAR_SHUTTLE_RESOURCE: planarTableShuttle3AAS
+      PLANAR_SHUTTLE_NAME: PlanarShuttle3
+      PLANAR_SHUTTLE_RESOURCE: PlanarShuttle3
       PLANAR_SHUTTLE_INITIAL_X: "480.0"
       PLANAR_SHUTTLE_INITIAL_Y: "0.0"
       PLANAR_SHUTTLE_INITIAL_YAW: "0.0"

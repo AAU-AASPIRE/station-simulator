@@ -42,14 +42,14 @@ def main():
     unloading_topic.callback_method = make_callback(unloading_topic, unload_process, "Unloading")
 
     scrap_topic = ResponseAsync(
-        f"{BASE_TOPIC}/DATA/Scrap",
-        f"{BASE_TOPIC}/CMD/Scrap",
+        f"{BASE_TOPIC}/DATA/Rejecting",
+        f"{BASE_TOPIC}/CMD/Rejecting",
         "./MQTTSchemas/commandResponse.schema.json",
         "./MQTTSchemas/command.schema.json",
         2,
         None,
     )
-    scrap_topic.callback_method = make_callback(scrap_topic, scrap_process, "Scrap")
+    scrap_topic.callback_method = make_callback(scrap_topic, scrap_process, "Rejecting")
 
     proxy = Proxy(
         BROKER_ADDRESS,
@@ -62,7 +62,7 @@ def main():
         BASE_TOPIC,
         proxy,
         None,
-        mqtt_resource("UnloadingStationAAS", BASE_TOPIC),
+        mqtt_resource("UnloadingModule", BASE_TOPIC),
     )
 
     proxy.on_ready(state_machine.register_asset)
