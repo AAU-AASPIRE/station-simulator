@@ -8,7 +8,7 @@ units it serves (Occupy, Release) and registers its AAS on start. The AASs are a
 | Where | What |
 | --- | --- |
 | `packml_runtime/` | The PackML state machine, MQTT proxy, OPC UA server and AAS client the stations share |
-| `services/stations/` | One service per station: loading, stoppering, capping, inspection (camera), unloading, the planar table and its shuttles |
+| `services/stations/` | One service per station: loading, stoppering, capping, inspection (camera), unloading. The table and its shuttles are planar-controller's |
 | `resources/` | The stations' Resource exports, regenerated from aas-model (`resources/export.py`) |
 | `deployment/` | The images and the compose file of the simulated stations |
 
