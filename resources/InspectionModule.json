@@ -8659,7 +8659,7 @@
                     "kind": "ConceptQualifier"
                   }
                 ],
-                "value": "720.0",
+                "value": "480.0",
                 "value_type": "xs:double",
                 "value_id": ""
               },
@@ -9845,7 +9845,7 @@
             "semantic_id": "https://smartproductionlab.aau.dk/parameters/Position/Coordinate/1/0",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": 720.0,
+            "value": 480.0,
             "value_type": "xs:float",
             "value_id": ""
           },
