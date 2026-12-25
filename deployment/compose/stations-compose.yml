@@ -20,13 +20,9 @@ x-simulated-station-common: &simulated-station-common
     - ../../:/app  # this repository: the services, packml_runtime, resources/
     - ../../../aas-model/MQTTSchemas:/app/MQTTSchemas  # the schemas, aas-model's submodule beside this repository
 
+# Filling, stoppering, capping and inspection are simulated by their own FORTE programs (aseptic-line cell/sim/run_module.py).
 services:
   # MQTT only
-  stoppering_station:
-    <<: *simulated-station-common
-    container_name: stoppering_station
-    command: ["-m", "services.stations.stoppering.service"]
-
   load_station:
     <<: *simulated-station-common
     container_name: load_station
@@ -55,8 +51,3 @@ services:
     devices:
       - /dev/video0:/dev/video0
     command: ["-m", "services.stations.camera.service"]
-
-  capping_station:
-    <<: *simulated-station-common
-    container_name: capping_station
-    command: ["-m", "services.stations.capping.service"]
