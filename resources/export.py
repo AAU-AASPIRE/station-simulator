@@ -14,10 +14,7 @@ from pathlib import Path
 from aas_model import Resource
 from aas_model.resource_instances import RESOURCE_FACTORIES
 
-STATIONS = (
-    "stopperingStation", "loadingStation", "cappingStation",
-    "unloadingStation", "rejectingStation", "inspectionStation",
-)
+STATIONS = ("loadingStation", "unloadingStation", "rejectingStation", "inspectionStation")
 
 
 def main() -> None:
