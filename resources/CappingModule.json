@@ -11,90 +11,81 @@
     "description": "Contains the nameplate information attached to the product",
     "display_name": null,
     "id": "Nameplate",
-    "semantic_id": "https://admin-shell.io/idta/nameplate/3/0/Nameplate",
+    "semantic_id": "https://admin-shell.io/idta/cds/nameplate/4",
     "supplemental_semantic_ids": [],
     "qualifiers": [],
-    "URIOfTheProduct": {
-      "id_short": "URIOfTheProduct",
-      "description": "",
+    "UniqueProductIdentifier": {
+      "id_short": "UniqueProductIdentifier",
+      "description": "unique string of characters for the identification of a product, that also enables a web link to the digital product passport",
       "display_name": null,
-      "semantic_id": "0112/2///61987#ABN590#002",
-      "supplemental_semantic_ids": [
-        "0173-1#02-ABH173#003"
-      ],
+      "semantic_id": "0112//2///61360_7#CBA055#001",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
       "value": "{aas_id}",
       "value_type": "xs:anyURI",
       "value_id": ""
     },
+    "ProductBatchOrLotId": null,
+    "ProductTypeId": null,
     "ManufacturerName": {
       "id_short": "ManufacturerName",
-      "description": "",
+      "description": "designation of the entity, company or organization responsible for the manufacturing of the product",
       "display_name": null,
-      "semantic_id": "0112/2///61987#ABA565#009",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAO677#004"
-      ],
+      "semantic_id": "0112//2///61360_7#CBA031#001",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
       "value": {
         "en": "AP2030 Project"
       },
       "value_id": ""
     },
-    "ManufacturerProductDesignation": {
-      "id_short": "ManufacturerProductDesignation",
-      "description": "",
-      "display_name": null,
-      "semantic_id": "0112/2///61987#ABA567#009",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAW338#003"
-      ],
-      "qualifiers": [],
-      "value": {
-        "en": "Capping station of the AP2030 filling line"
-      },
-      "value_id": ""
-    },
+    "ManufacturerId": null,
     "AddressInformation": {
       "id_short": "AddressInformation",
-      "description": "Note: this set of information is defined by SMT drop-in \"Address Information\"",
+      "description": "properties providing the manufacturer contact information\n\nNOTE: The manufacturer contact information of the type plate, if defined by regulations.",
       "display_name": null,
-      "semantic_id": "https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/AddressInformation",
-      "supplemental_semantic_ids": [
-        "https://admin-shell.io/smt-dropin/smt-dropin-use/1/0",
-        "0112/2///61360_7#AAS002#001",
-        "0173-1#02-AAQ837#008/0173-1#01-ADR448#008"
-      ],
+      "semantic_id": "0112//2///61360_7#AAS002#002",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
-      "Street": {
-        "id_short": "Street",
-        "description": "",
+      "StreetName": {
+        "id_short": "StreetName",
+        "description": "street name of the building where an organization is located",
         "display_name": null,
-        "semantic_id": "0173-1#02-AAO128#002",
+        "semantic_id": "0112//2///61360_7#CBA072#001",
         "supplemental_semantic_ids": [],
         "qualifiers": [],
         "value": {
-          "en": "Fibigerstræde 14"
+          "en": "Fibigerstræde"
         },
         "value_id": ""
       },
-      "Zipcode": {
-        "id_short": "Zipcode",
-        "description": "",
+      "StreetNo": {
+        "id_short": "StreetNo",
+        "description": "identification number of an entrance to a building related to a domain defined by the street as issued by the local authorities\n\nsynonym: house number",
         "display_name": null,
-        "semantic_id": "0173-1#02-AAO129#002",
+        "semantic_id": "0112//2///61360_7#CBA093#001",
         "supplemental_semantic_ids": [],
         "qualifiers": [],
-        "value": {
-          "en": "9220"
-        },
+        "value": "14",
+        "value_type": "xs:string",
         "value_id": ""
       },
-      "CityTown": {
-        "id_short": "CityTown",
-        "description": "",
+      "PostalCode": {
+        "id_short": "PostalCode",
+        "description": "zip/postal code of the area in which an organization is located",
         "display_name": null,
-        "semantic_id": "0173-1#02-AAO132#002",
+        "semantic_id": "0112//2///61360_7#CBA073#001",
+        "supplemental_semantic_ids": [],
+        "qualifiers": [],
+        "value": "9220",
+        "value_type": "xs:string",
+        "value_id": ""
+      },
+      "CityName": {
+        "id_short": "CityName",
+        "description": "city or town where the company or organization is located",
+        "display_name": null,
+        "semantic_id": "0112//2///61360_7#CBA076#001",
         "supplemental_semantic_ids": [],
         "qualifiers": [],
         "value": {
@@ -102,19 +93,17 @@
         },
         "value_id": ""
       },
-      "NationalCode": {
-        "id_short": "NationalCode",
-        "description": "",
+      "CountryCode": {
+        "id_short": "CountryCode",
+        "description": "two-letter country code (ISO 3166-1 alpha-2 code)\n\nNOTE: a value list with all country codes is available in IEC CDD, IRDI 0112//2///61360_7#CEA008#001",
         "display_name": null,
-        "semantic_id": "0173-1#02-AAO134#002",
+        "semantic_id": "0112//2///61360_7#CBA015#001",
         "supplemental_semantic_ids": [],
         "qualifiers": [],
-        "value": {
-          "en": "DK"
-        },
+        "value": "DK",
+        "value_type": "xs:string",
         "value_id": ""
       },
-      "AddressOfAdditionalLink": null,
       "Company": {
         "id_short": "Company",
         "description": "",
@@ -141,107 +130,83 @@
       },
       "modelType": "aas_model.resource_template.modules.submodels:LabAddressInformation"
     },
-    "ManufacturerProductRoot": {
-      "id_short": "ManufacturerProductRoot",
-      "description": "",
+    "TypeNameOfProduct": {
+      "id_short": "TypeNameOfProduct",
+      "description": "first level of a product description hierarchy as defined by the manufacturer, characterizing the article or product based on its usage, operation principle and its fabricated form\n\nsynonym: ManufacturerProductRoot",
       "display_name": null,
-      "semantic_id": "0112/2///61360_7#AAS011#001",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAU732#003"
-      ],
+      "semantic_id": "0112//2///61360_7#CBA037#001",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
       "value": {
         "en": "Resource"
       },
       "value_id": ""
     },
-    "ManufacturerProductFamily": {
-      "id_short": "ManufacturerProductFamily",
-      "description": "",
+    "FamilyNameOfProduct": {
+      "id_short": "FamilyNameOfProduct",
+      "description": "second level of a product description hierarchy as defined by the manufacturer, classifying the article or product based on a manufacturer-specific nomenclature \n\nsynonym: ManufacturerProductFamily",
       "display_name": null,
-      "semantic_id": "0112/2///61987#ABP464#002",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAU731#003"
-      ],
+      "semantic_id": "0112//2///61360_7#CBA038#001",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
       "value": {
         "en": "Module"
       },
       "value_id": ""
     },
-    "ManufacturerProductType": {
-      "id_short": "ManufacturerProductType",
-      "description": "",
+    "ModelNameOfProduct": {
+      "id_short": "ModelNameOfProduct",
+      "description": "third level of a product description hierarchy as defined by the manufacturer, being the article or product designation under which the article or product is marketed\n\nNOTE: If there are more or fewer levels in the product description hierarchy, this property is used for the lowest level.\n\nsynonym: ManufacturerProductDesignation",
       "display_name": null,
-      "semantic_id": "0112/2///61987#ABA300#008",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAO057#004"
-      ],
+      "semantic_id": "0112//2///61360_7#CBA039#001",
+      "supplemental_semantic_ids": [],
+      "qualifiers": [],
+      "value": {
+        "en": "Capping station of the AP2030 filling line"
+      },
+      "value_id": ""
+    },
+    "CodeOfProduct": {
+      "id_short": "CodeOfProduct",
+      "description": "combination of numbers and letters used to identify the type of product (product type)\n\nNOTE: CodeOfProduct may complement the property ModelNameOfProduct\n\nExample: Descriptive type code containing the exact specifications of the product",
+      "display_name": null,
+      "semantic_id": "0112//2///61360_7#CBA040#001",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
       "value": "CappingModule",
       "value_type": "xs:string",
       "value_id": ""
     },
-    "OrderCodeOfManufacturer": {
-      "id_short": "OrderCodeOfManufacturer",
-      "description": "",
-      "display_name": null,
-      "semantic_id": "0112/2///61987#ABA950#008",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAO227#004"
-      ],
-      "qualifiers": [],
-      "value": "",
-      "value_type": "xs:string",
-      "value_id": ""
-    },
-    "ProductArticleNumberOfManufacturer": null,
+    "OrderCodeOfProduct": null,
+    "ArticleNumber": null,
     "SerialNumber": null,
-    "YearOfConstruction": {
-      "id_short": "YearOfConstruction",
-      "description": "",
-      "display_name": null,
-      "semantic_id": "0112/2///61987#ABP000#002",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAP906#003"
-      ],
-      "qualifiers": [],
-      "value": "2026",
-      "value_type": "xs:string",
-      "value_id": ""
-    },
     "DateOfManufacture": null,
     "HardwareVersion": null,
     "FirmwareVersion": null,
     "SoftwareVersion": null,
     "CountryOfOrigin": {
       "id_short": "CountryOfOrigin",
-      "description": "Note: Country codes defined accord. to DIN EN ISO 3166-1 alpha-2 codes",
+      "description": "country where the product was manufactured\n\nNOTE: two-letter country code in accordance with ISO 3166-1 (alpha-2 code) to be used; a value list with all country codes is available in IEC CDD, IRDI 0112//2///61360_7#CEA008#001",
       "display_name": null,
-      "semantic_id": "0112/2///61987#ABP462#001",
-      "supplemental_semantic_ids": [
-        "0173-1#02-AAO259#007"
-      ],
+      "semantic_id": "0112//2///61360_7#CBA034#001",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
       "value": "DK",
       "value_type": "xs:string",
       "value_id": ""
     },
-    "UniqueFacilityIdentifier": null,
+    "FacilityId": null,
     "CompanyLogo": {
       "id_short": "CompanyLogo",
-      "description": "",
+      "description": "graphical symbol used to represent a manufacturer, a company, an organisation or a product\n\nNOTE: The use of common image file formats (e.g. JPG, PNG) is recommended.",
       "display_name": null,
-      "semantic_id": "0112/2///61987#ABP463#001",
-      "supplemental_semantic_ids": [
-        "0173-1#02-ABI776#002"
-      ],
+      "semantic_id": "0112//2///61360_7#CBA033#001",
+      "supplemental_semantic_ids": [],
       "qualifiers": [],
-      "content_type": "image/png",
+      "content_type": "",
       "value": "AP2030-logo.png"
     },
-    "Markings": null,
-    "AssetSpecificProperties": null
+    "Markings": null
   },
   "asset_interfaces_description": {
     "id_short": "AssetInterfacesDescription",
@@ -488,8 +453,8 @@
                   "value_type": "xs:boolean",
                   "value_id": ""
                 },
-                "enum": null,
                 "const": null,
+                "enum": null,
                 "default": null,
                 "unit": null,
                 "min_max": null,
@@ -555,8 +520,8 @@
                         "value_id": ""
                       },
                       "title": null,
-                      "enum": null,
                       "const": null,
+                      "enum": null,
                       "default": null,
                       "unit": null,
                       "min_max": null,
@@ -608,6 +573,7 @@
                         "value_id": ""
                       },
                       "title": null,
+                      "const": null,
                       "enum": {
                         "id_short": "enum",
                         "description": "Provides a list of restricted set of values that the asset can provide as datapoint value.",
@@ -626,7 +592,7 @@
                             "value": "IDLE",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "STARTING",
@@ -638,7 +604,7 @@
                             "value": "STARTING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "EXECUTE",
@@ -650,7 +616,7 @@
                             "value": "EXECUTE",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "COMPLETING",
@@ -662,7 +628,7 @@
                             "value": "COMPLETING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "COMPLETE",
@@ -674,7 +640,7 @@
                             "value": "COMPLETE",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "RESETTING",
@@ -686,7 +652,7 @@
                             "value": "RESETTING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "HOLDING",
@@ -698,7 +664,7 @@
                             "value": "HOLDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "HELD",
@@ -710,7 +676,7 @@
                             "value": "HELD",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "UNHOLDING",
@@ -722,7 +688,7 @@
                             "value": "UNHOLDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "SUSPENDING",
@@ -734,7 +700,7 @@
                             "value": "SUSPENDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "SUSPENDED",
@@ -746,7 +712,7 @@
                             "value": "SUSPENDED",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "UNSUSPENDING",
@@ -758,7 +724,7 @@
                             "value": "UNSUSPENDING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "ABORTING",
@@ -770,7 +736,7 @@
                             "value": "ABORTING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "ABORTED",
@@ -782,7 +748,7 @@
                             "value": "ABORTED",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "CLEARING",
@@ -794,7 +760,7 @@
                             "value": "CLEARING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "STOPPING",
@@ -806,7 +772,7 @@
                             "value": "STOPPING",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           },
                           {
                             "id_short": "STOPPED",
@@ -818,7 +784,7 @@
                             "value": "STOPPED",
                             "value_type": "xs:string",
                             "value_id": "",
-                            "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                            "modelType": "aas_pydantic.aas_model:Property"
                           }
                         ],
                         "type_value_list_element": "Property",
@@ -826,7 +792,6 @@
                         "semantic_id_list_element": "",
                         "order_relevant": true
                       },
-                      "const": null,
                       "default": null,
                       "unit": null,
                       "min_max": null,
@@ -878,8 +843,8 @@
                         "value_id": ""
                       },
                       "title": null,
-                      "enum": null,
                       "const": null,
+                      "enum": null,
                       "default": null,
                       "unit": null,
                       "min_max": null,
@@ -915,8 +880,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -982,6 +947,7 @@
                   "additionalResponses": null,
                   "modelType": "aas_model.submodel_templates.aid.bindings.mqtt:MqttForm"
                 },
+                "uriVariables": null,
                 "modelType": "aas_model.submodel_templates.aid.affordances:DmpProperty"
               }
             }
@@ -1098,8 +1064,8 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "enum": null,
                   "const": null,
+                  "enum": null,
                   "default": null,
                   "unit": null,
                   "min_max": null,
@@ -1155,8 +1121,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -1317,8 +1283,8 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "enum": null,
                   "const": null,
+                  "enum": null,
                   "default": null,
                   "unit": null,
                   "min_max": null,
@@ -1374,8 +1340,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -1488,8 +1454,8 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "enum": null,
                   "const": null,
+                  "enum": null,
                   "default": null,
                   "unit": null,
                   "min_max": null,
@@ -1555,8 +1521,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -1608,8 +1574,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -1661,6 +1627,7 @@
                           "value_id": ""
                         },
                         "title": null,
+                        "const": null,
                         "enum": {
                           "id_short": "enum",
                           "description": "Provides a list of restricted set of values that the asset can provide as datapoint value.",
@@ -1679,7 +1646,7 @@
                               "value": "RUNNING",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             },
                             {
                               "id_short": "SUCCESS",
@@ -1691,7 +1658,7 @@
                               "value": "SUCCESS",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             },
                             {
                               "id_short": "FAILURE",
@@ -1703,7 +1670,7 @@
                               "value": "FAILURE",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             }
                           ],
                           "type_value_list_element": "Property",
@@ -1711,7 +1678,6 @@
                           "semantic_id_list_element": "",
                           "order_relevant": true
                         },
-                        "const": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -1763,8 +1729,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": {
@@ -1947,8 +1913,8 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "enum": null,
                   "const": null,
+                  "enum": null,
                   "default": null,
                   "unit": null,
                   "min_max": null,
@@ -2004,8 +1970,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -2118,8 +2084,8 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "enum": null,
                   "const": null,
+                  "enum": null,
                   "default": null,
                   "unit": null,
                   "min_max": null,
@@ -2185,8 +2151,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -2238,8 +2204,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -2291,6 +2257,7 @@
                           "value_id": ""
                         },
                         "title": null,
+                        "const": null,
                         "enum": {
                           "id_short": "enum",
                           "description": "Provides a list of restricted set of values that the asset can provide as datapoint value.",
@@ -2309,7 +2276,7 @@
                               "value": "RUNNING",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             },
                             {
                               "id_short": "SUCCESS",
@@ -2321,7 +2288,7 @@
                               "value": "SUCCESS",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             },
                             {
                               "id_short": "FAILURE",
@@ -2333,7 +2300,7 @@
                               "value": "FAILURE",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             }
                           ],
                           "type_value_list_element": "Property",
@@ -2341,7 +2308,6 @@
                           "semantic_id_list_element": "",
                           "order_relevant": true
                         },
-                        "const": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -2393,8 +2359,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": {
@@ -2577,8 +2543,8 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "enum": null,
                   "const": null,
+                  "enum": null,
                   "default": null,
                   "unit": null,
                   "min_max": null,
@@ -2634,8 +2600,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -2748,8 +2714,8 @@
                     "value_type": "xs:string",
                     "value_id": ""
                   },
-                  "enum": null,
                   "const": null,
+                  "enum": null,
                   "default": null,
                   "unit": null,
                   "min_max": null,
@@ -2815,8 +2781,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -2868,8 +2834,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -2921,6 +2887,7 @@
                           "value_id": ""
                         },
                         "title": null,
+                        "const": null,
                         "enum": {
                           "id_short": "enum",
                           "description": "Provides a list of restricted set of values that the asset can provide as datapoint value.",
@@ -2939,7 +2906,7 @@
                               "value": "RUNNING",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             },
                             {
                               "id_short": "SUCCESS",
@@ -2951,7 +2918,7 @@
                               "value": "SUCCESS",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             },
                             {
                               "id_short": "FAILURE",
@@ -2963,7 +2930,7 @@
                               "value": "FAILURE",
                               "value_type": "xs:string",
                               "value_id": "",
-                              "modelType": "aas_pydantic.submodel_templates.asset_interfaces_description:enumItem"
+                              "modelType": "aas_pydantic.aas_model:Property"
                             }
                           ],
                           "type_value_list_element": "Property",
@@ -2971,7 +2938,6 @@
                           "semantic_id_list_element": "",
                           "order_relevant": true
                         },
-                        "const": null,
                         "default": null,
                         "unit": null,
                         "min_max": null,
@@ -3023,8 +2989,8 @@
                           "value_id": ""
                         },
                         "title": null,
-                        "enum": null,
                         "const": null,
+                        "enum": null,
                         "default": null,
                         "unit": null,
                         "min_max": {
@@ -3236,6 +3202,7 @@
         "Duration": null,
         "Timeout": null,
         "StateMachine": null,
+        "ExpectedDuration": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       },
       "Occupy": {
@@ -3360,6 +3327,7 @@
         "Duration": null,
         "Timeout": null,
         "StateMachine": null,
+        "ExpectedDuration": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       },
       "Release": {
@@ -3484,6 +3452,7 @@
         "Duration": null,
         "Timeout": null,
         "StateMachine": null,
+        "ExpectedDuration": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       },
       "Capping": {
@@ -3629,6 +3598,7 @@
         "Duration": null,
         "Timeout": null,
         "StateMachine": null,
+        "ExpectedDuration": null,
         "modelType": "aas_model.submodel_templates.skills:ModuleSkill"
       }
     },
@@ -3675,10 +3645,142 @@
               "supplemental_semantic_ids": [
                 "https://smartproductionlab.aau.dk/semantics/Capping"
               ],
-              "qualifiers": []
+              "qualifiers": [
+                {
+                  "type_": "CapabilityRoleQualifier/Offered",
+                  "value": "true",
+                  "value_type": "xs:boolean",
+                  "value_id": "",
+                  "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/CapabilityRoleQualifier/Offered/1/0",
+                  "kind": "ConceptQualifier"
+                }
+              ]
             },
             "CapabilityComment": null,
-            "PropertySet": {},
+            "PropertySet": {
+              "PropertySet": {
+                "id_short": "PropertySet",
+                "description": "Set of properties describing the capability in more detail, if existing.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/PropertySet/1/0",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "PropertyContainer": {
+                  "ContainerType": {
+                    "id_short": "ContainerType",
+                    "description": "Information for a certain property as defined by CapabilityPropertyType and its descriptive elements.",
+                    "display_name": null,
+                    "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/PropertyContainer/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "PropertyRealizedBy": {},
+                    "SameProperty": {},
+                    "PropertyRange": {},
+                    "PropertyProperty": {
+                      "Value": {
+                        "id_short": "Value",
+                        "description": "Property with a value describing an information data point. A valueId shall be set to define the semantic for the value.",
+                        "display_name": null,
+                        "semantic_id": "https://admin-shell.io/idta/CapabilityPropertyType/Property/1/0",
+                        "supplemental_semantic_ids": [
+                          "https://smartproductionlab.aau.dk/semantics/ContainerType"
+                        ],
+                        "qualifiers": [],
+                        "value": "vial",
+                        "value_type": "xs:string",
+                        "value_id": "",
+                        "modelType": "aas_pydantic.submodel_templates.capability_description:PropertyProperty"
+                      }
+                    },
+                    "PropertyMultiLanguageProperty": {},
+                    "PropertySubmodelList": {},
+                    "PropertyComment": null,
+                    "modelType": "aas_model.submodel_templates.capability_description:StatedProperty"
+                  },
+                  "GraspDiameter": {
+                    "id_short": "GraspDiameter",
+                    "description": "Information for a certain property as defined by CapabilityPropertyType and its descriptive elements.",
+                    "display_name": null,
+                    "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/PropertyContainer/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "PropertyRealizedBy": {},
+                    "SameProperty": {},
+                    "PropertyRange": {},
+                    "PropertyProperty": {
+                      "Value": {
+                        "id_short": "Value",
+                        "description": "Property with a value describing an information data point. A valueId shall be set to define the semantic for the value.",
+                        "display_name": null,
+                        "semantic_id": "https://admin-shell.io/idta/CapabilityPropertyType/Property/1/0",
+                        "supplemental_semantic_ids": [
+                          "https://smartproductionlab.aau.dk/semantics/GraspDiameter"
+                        ],
+                        "qualifiers": [
+                          {
+                            "type_": "Unit",
+                            "value": "mm",
+                            "value_type": "xs:string",
+                            "value_id": "",
+                            "semantic_id": "",
+                            "kind": "ConceptQualifier"
+                          }
+                        ],
+                        "value": "16.0",
+                        "value_type": "xs:double",
+                        "value_id": "",
+                        "modelType": "aas_pydantic.submodel_templates.capability_description:PropertyProperty"
+                      }
+                    },
+                    "PropertyMultiLanguageProperty": {},
+                    "PropertySubmodelList": {},
+                    "PropertyComment": null,
+                    "modelType": "aas_model.submodel_templates.capability_description:StatedProperty"
+                  },
+                  "CapDiameter": {
+                    "id_short": "CapDiameter",
+                    "description": "Information for a certain property as defined by CapabilityPropertyType and its descriptive elements.",
+                    "display_name": null,
+                    "semantic_id": "https://admin-shell.io/idta/CapabilityDescription/PropertyContainer/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "PropertyRealizedBy": {},
+                    "SameProperty": {},
+                    "PropertyRange": {},
+                    "PropertyProperty": {
+                      "Value": {
+                        "id_short": "Value",
+                        "description": "Property with a value describing an information data point. A valueId shall be set to define the semantic for the value.",
+                        "display_name": null,
+                        "semantic_id": "https://admin-shell.io/idta/CapabilityPropertyType/Property/1/0",
+                        "supplemental_semantic_ids": [
+                          "https://smartproductionlab.aau.dk/semantics/CapDiameter"
+                        ],
+                        "qualifiers": [
+                          {
+                            "type_": "Unit",
+                            "value": "mm",
+                            "value_type": "xs:string",
+                            "value_id": "",
+                            "semantic_id": "",
+                            "kind": "ConceptQualifier"
+                          }
+                        ],
+                        "value": "13.0",
+                        "value_type": "xs:double",
+                        "value_id": "",
+                        "modelType": "aas_pydantic.submodel_templates.capability_description:PropertyProperty"
+                      }
+                    },
+                    "PropertyMultiLanguageProperty": {},
+                    "PropertySubmodelList": {},
+                    "PropertyComment": null,
+                    "modelType": "aas_model.submodel_templates.capability_description:StatedProperty"
+                  }
+                },
+                "modelType": "aas_model.submodel_templates.capability_description:StatedPropertySet"
+              }
+            },
             "CapabilityRelations": {
               "id_short": "CapabilityRelations",
               "description": "Collection of relationships for the capability, if existing.",
@@ -3736,104 +3838,7 @@
               "ComposedOfSet": null,
               "GeneralizedBySet": {},
               "ConstraintSet": {},
-              "Subjects": {
-                "id_short": "Subjects",
-                "description": "Who takes part, in order.",
-                "display_name": null,
-                "semantic_id": "https://smartproductionlab.aau.dk/execution/Subjects/1/0",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": [
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "The resource offering the capability.",
-                    "display_name": {
-                      "en": "This station"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ModelReference",
-                      "key": [
-                        {
-                          "type_": "AssetAdministrationShell",
-                          "value": "{aas_id}"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:SelfSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "A unit of a product.",
-                    "display_name": {
-                      "en": "Unit capped"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/aas/types/LiquidProduct"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:UnitSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "The task occupying the resource.",
-                    "display_name": {
-                      "en": "Task served"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/semantics/Task"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:OccupantSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "A carrier.",
-                    "display_name": {
-                      "en": "Shuttle holding it"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/aas/types/Shuttle"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:CarrierSubject"
-                  }
-                ],
-                "type_value_list_element": "ReferenceElement",
-                "value_type_list_element": null,
-                "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                "order_relevant": true
-              },
+              "Subjects": null,
               "ConditionSet": {
                 "id_short": "ConditionSet",
                 "description": "What must hold of the subjects: at the start, throughout, at the end.",
@@ -3897,15 +3902,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "1"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Unit"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -3975,15 +3976,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "1"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Unit"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -4063,15 +4060,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "1"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Unit"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -4104,15 +4097,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "3"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Shuttle"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -4168,15 +4157,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "3"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Shuttle"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -4265,15 +4250,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "0"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Resource"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -4306,15 +4287,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "2"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Task"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -4391,15 +4368,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "1"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Unit"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -4448,18 +4421,18 @@
                 "Formula": null
               },
               "Cost": null,
-              "Call": {
-                "id_short": "Call",
+              "SkillInvocation": {
+                "id_short": "SkillInvocation",
                 "description": "How the behaviour tree calls the realizing skill and reads its answer.",
                 "display_name": null,
-                "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/1/0",
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/1/0",
                 "supplemental_semantic_ids": [],
                 "qualifiers": [],
                 "Inputs": {
                   "id_short": "Inputs",
                   "description": "",
                   "display_name": null,
-                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Inputs/1/0",
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Inputs/1/0",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "value": [
@@ -4467,14 +4440,14 @@
                       "id_short": "SubmodelElementCollection",
                       "description": "",
                       "display_name": null,
-                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Input/1/0",
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/1/0",
                       "supplemental_semantic_ids": [],
                       "qualifiers": [],
                       "Variable": {
                         "id_short": "Variable",
                         "description": "",
                         "display_name": null,
-                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Input/Variable/1/0",
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/Variable/1/0",
                         "supplemental_semantic_ids": [],
                         "qualifiers": [],
                         "value": {
@@ -4529,15 +4502,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "2"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Task"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -4550,21 +4519,21 @@
                   ],
                   "type_value_list_element": "SubmodelElementCollection",
                   "value_type_list_element": null,
-                  "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Call/Input/1/0",
+                  "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/1/0",
                   "order_relevant": true
                 },
                 "Success": {
                   "id_short": "Success",
                   "description": "",
                   "display_name": null,
-                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Success/1/0",
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Success/1/0",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "Output": {
                     "id_short": "Output",
                     "description": "",
                     "display_name": null,
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Output/1/0",
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Output/1/0",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
                     "value": {
@@ -4607,6 +4576,132 @@
                   }
                 },
                 "ErrorCode": null
+              }
+            },
+            "SubjectSet": {
+              "id_short": "SubjectSet",
+              "description": "Who takes part in the capability.",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectSet/1/0",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [],
+              "SubjectContainer": {
+                "Resource": {
+                  "id_short": "Resource",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "This station"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "The resource offering the capability.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ModelReference",
+                      "key": [
+                        {
+                          "type_": "AssetAdministrationShell",
+                          "value": "{aas_id}"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Unit": {
+                  "id_short": "Unit",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Unit capped"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "A unit of a product.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/aas/types/LiquidProduct"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Task": {
+                  "id_short": "Task",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Task served"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "The task occupying the resource.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/semantics/Task"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Shuttle": {
+                  "id_short": "Shuttle",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Shuttle holding it"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "A carrier.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/aas/types/Shuttle"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                }
               }
             },
             "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
@@ -4698,104 +4793,7 @@
               "ComposedOfSet": null,
               "GeneralizedBySet": {},
               "ConstraintSet": {},
-              "Subjects": {
-                "id_short": "Subjects",
-                "description": "Who takes part, in order.",
-                "display_name": null,
-                "semantic_id": "https://smartproductionlab.aau.dk/execution/Subjects/1/0",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": [
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "The resource offering the capability.",
-                    "display_name": {
-                      "en": "This device"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ModelReference",
-                      "key": [
-                        {
-                          "type_": "AssetAdministrationShell",
-                          "value": "{aas_id}"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:SelfSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "A carrier.",
-                    "display_name": {
-                      "en": "Delivering shuttle"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/aas/types/Shuttle"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:CarrierSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "A unit of a product.",
-                    "display_name": {
-                      "en": "Unit served"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/aas/types/Product"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:UnitSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "The task occupying the resource.",
-                    "display_name": {
-                      "en": "Task served"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/semantics/Task"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:OccupantSubject"
-                  }
-                ],
-                "type_value_list_element": "ReferenceElement",
-                "value_type_list_element": null,
-                "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                "order_relevant": true
-              },
+              "Subjects": null,
               "ConditionSet": {
                 "id_short": "ConditionSet",
                 "description": "What must hold of the subjects: at the start, throughout, at the end.",
@@ -4859,15 +4857,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "2"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Unit"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -4900,15 +4894,836 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Shuttle"
+                            }
+                          ],
+                          "referred_semantic_id": ""
+                        }
+                      },
+                      "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                    },
+                    "Term_01": {
+                      "id_short": "Term_01",
+                      "description": "Ready: in its PackML production cycle",
+                      "display_name": {
+                        "en": "Or"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Or/1/0",
+                      "supplemental_semantic_ids": [
+                        "http://www.openmath.org/cd/logic1#or"
+                      ],
+                      "qualifiers": [],
+                      "term": {
+                        "Term_00": {
+                          "id_short": "Term_00",
+                          "description": "Idle",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
                             },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLIdle"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLIdle"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_01": {
+                          "id_short": "Term_01",
+                          "description": "Starting",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLStarting"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLStarting"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_02": {
+                          "id_short": "Term_02",
+                          "description": "Execute",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLExecute"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLExecute"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_03": {
+                          "id_short": "Term_03",
+                          "description": "Completing",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLCompleting"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLCompleting"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_04": {
+                          "id_short": "Term_04",
+                          "description": "Complete",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLComplete"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLComplete"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_05": {
+                          "id_short": "Term_05",
+                          "description": "Resetting",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLResetting"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLResetting"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_06": {
+                          "id_short": "Term_06",
+                          "description": "Suspending",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLSuspending"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLSuspending"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_07": {
+                          "id_short": "Term_07",
+                          "description": "Suspended",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLSuspended"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLSuspended"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        },
+                        "Term_08": {
+                          "id_short": "Term_08",
+                          "description": "Unsuspending",
+                          "display_name": {
+                            "en": "Equals"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                          "supplemental_semantic_ids": [
+                            "http://www.openmath.org/cd/relation1#eq"
+                          ],
+                          "qualifiers": [],
+                          "Term_00": {
+                            "id_short": "Term_00",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLState"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                            "supplemental_semantic_ids": [
+                              "https://smartproductionlab.aau.dk/semantics/PackMLState"
+                            ],
+                            "qualifiers": [],
+                            "Subject": {
+                              "id_short": "Subject",
+                              "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                              "display_name": {
+                                "en": "This device"
+                              },
+                              "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                              "supplemental_semantic_ids": [],
+                              "qualifiers": [],
+                              "value": {
+                                "type_": "ModelReference",
+                                "key": [
+                                  {
+                                    "type_": "Submodel",
+                                    "value": "{aas_id}/submodels/CapabilityDescription"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "ModuleControl"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Occupying"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "SubjectSet"
+                                  },
+                                  {
+                                    "type_": "SubmodelElementCollection",
+                                    "value": "Resource"
+                                  }
+                                ],
+                                "referred_semantic_id": ""
+                              }
+                            }
+                          },
+                          "Term_01": {
+                            "id_short": "Term_01",
+                            "description": "",
+                            "display_name": {
+                              "en": "PackMLUnsuspending"
+                            },
+                            "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                            "supplemental_semantic_ids": [],
+                            "qualifiers": [],
+                            "value": {
+                              "type_": "ExternalReference",
+                              "key": [
+                                {
+                                  "type_": "GlobalReference",
+                                  "value": "https://smartproductionlab.aau.dk/semantics/PackMLUnsuspending"
+                                }
+                              ],
+                              "referred_semantic_id": ""
+                            }
+                          },
+                          "modelType": "aas_model.submodel_templates.execution:StateRelation"
+                        }
+                      },
+                      "modelType": "aas_model.submodel_templates.execution:Or"
+                    },
+                    "Term_02": {
+                      "id_short": "Term_02",
+                      "description": "In Production",
+                      "display_name": {
+                        "en": "Equals"
+                      },
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Relation/1/0",
+                      "supplemental_semantic_ids": [
+                        "http://www.openmath.org/cd/relation1#eq"
+                      ],
+                      "qualifiers": [],
+                      "Term_00": {
+                        "id_short": "Term_00",
+                        "description": "",
+                        "display_name": {
+                          "en": "UnitMode"
+                        },
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Fluent/1/0",
+                        "supplemental_semantic_ids": [
+                          "https://smartproductionlab.aau.dk/semantics/UnitMode"
+                        ],
+                        "qualifiers": [],
+                        "Subject": {
+                          "id_short": "Subject",
+                          "description": "The subject whose property the Fluent is about: an item of Subjects.",
+                          "display_name": {
+                            "en": "This device"
+                          },
+                          "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/Subject/1/0",
+                          "supplemental_semantic_ids": [],
+                          "qualifiers": [],
+                          "value": {
+                            "type_": "ModelReference",
+                            "key": [
+                              {
+                                "type_": "Submodel",
+                                "value": "{aas_id}/submodels/CapabilityDescription"
+                              },
+                              {
+                                "type_": "SubmodelElementCollection",
+                                "value": "ModuleControl"
+                              },
+                              {
+                                "type_": "SubmodelElementCollection",
+                                "value": "Occupying"
+                              },
+                              {
+                                "type_": "SubmodelElementCollection",
+                                "value": "SubjectSet"
+                              },
+                              {
+                                "type_": "SubmodelElementCollection",
+                                "value": "Resource"
+                              }
+                            ],
+                            "referred_semantic_id": ""
+                          }
+                        }
+                      },
+                      "Term_01": {
+                        "id_short": "Term_01",
+                        "description": "",
+                        "display_name": {
+                          "en": "ProductionMode"
+                        },
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Term/ValueReference/1/0",
+                        "supplemental_semantic_ids": [],
+                        "qualifiers": [],
+                        "value": {
+                          "type_": "ExternalReference",
+                          "key": [
                             {
-                              "type_": "ReferenceElement",
-                              "value": "1"
+                              "type_": "GlobalReference",
+                              "value": "https://smartproductionlab.aau.dk/semantics/ProductionMode"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -4986,15 +5801,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "0"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Resource"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -5027,15 +5838,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "3"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Task"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -5070,18 +5877,18 @@
                 "Formula": null
               },
               "Cost": null,
-              "Call": {
-                "id_short": "Call",
+              "SkillInvocation": {
+                "id_short": "SkillInvocation",
                 "description": "How the behaviour tree calls the realizing skill and reads its answer.",
                 "display_name": null,
-                "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/1/0",
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/1/0",
                 "supplemental_semantic_ids": [],
                 "qualifiers": [],
                 "Inputs": {
                   "id_short": "Inputs",
                   "description": "",
                   "display_name": null,
-                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Inputs/1/0",
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Inputs/1/0",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "value": [
@@ -5089,14 +5896,14 @@
                       "id_short": "SubmodelElementCollection",
                       "description": "",
                       "display_name": null,
-                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Input/1/0",
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/1/0",
                       "supplemental_semantic_ids": [],
                       "qualifiers": [],
                       "Variable": {
                         "id_short": "Variable",
                         "description": "",
                         "display_name": null,
-                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Input/Variable/1/0",
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/Variable/1/0",
                         "supplemental_semantic_ids": [],
                         "qualifiers": [],
                         "value": {
@@ -5151,15 +5958,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "3"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Task"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -5172,21 +5975,21 @@
                   ],
                   "type_value_list_element": "SubmodelElementCollection",
                   "value_type_list_element": null,
-                  "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Call/Input/1/0",
+                  "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/1/0",
                   "order_relevant": true
                 },
                 "Success": {
                   "id_short": "Success",
                   "description": "",
                   "display_name": null,
-                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Success/1/0",
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Success/1/0",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "Output": {
                     "id_short": "Output",
                     "description": "",
                     "display_name": null,
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Output/1/0",
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Output/1/0",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
                     "value": {
@@ -5229,6 +6032,132 @@
                   }
                 },
                 "ErrorCode": null
+              }
+            },
+            "SubjectSet": {
+              "id_short": "SubjectSet",
+              "description": "Who takes part in the capability.",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectSet/1/0",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [],
+              "SubjectContainer": {
+                "Resource": {
+                  "id_short": "Resource",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "This device"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "The resource offering the capability.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ModelReference",
+                      "key": [
+                        {
+                          "type_": "AssetAdministrationShell",
+                          "value": "{aas_id}"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Shuttle": {
+                  "id_short": "Shuttle",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Delivering shuttle"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "A carrier.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/aas/types/Shuttle"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Unit": {
+                  "id_short": "Unit",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Unit served"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "A unit of a product.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/aas/types/Product"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Task": {
+                  "id_short": "Task",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Task served"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "The task occupying the resource.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/semantics/Task"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                }
               }
             },
             "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
@@ -5309,104 +6238,7 @@
               "ComposedOfSet": null,
               "GeneralizedBySet": {},
               "ConstraintSet": {},
-              "Subjects": {
-                "id_short": "Subjects",
-                "description": "Who takes part, in order.",
-                "display_name": null,
-                "semantic_id": "https://smartproductionlab.aau.dk/execution/Subjects/1/0",
-                "supplemental_semantic_ids": [],
-                "qualifiers": [],
-                "value": [
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "The resource offering the capability.",
-                    "display_name": {
-                      "en": "This device"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ModelReference",
-                      "key": [
-                        {
-                          "type_": "AssetAdministrationShell",
-                          "value": "{aas_id}"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:SelfSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "A carrier.",
-                    "display_name": {
-                      "en": "Collecting shuttle"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/aas/types/Shuttle"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:CarrierSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "A unit of a product.",
-                    "display_name": {
-                      "en": "Unit released"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/aas/types/Product"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:UnitSubject"
-                  },
-                  {
-                    "id_short": "ReferenceElement",
-                    "description": "The task occupying the resource.",
-                    "display_name": {
-                      "en": "Task served"
-                    },
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                    "supplemental_semantic_ids": [],
-                    "qualifiers": [],
-                    "value": {
-                      "type_": "ExternalReference",
-                      "key": [
-                        {
-                          "type_": "GlobalReference",
-                          "value": "https://smartproductionlab.aau.dk/semantics/Task"
-                        }
-                      ],
-                      "referred_semantic_id": ""
-                    },
-                    "modelType": "aas_model.submodel_templates.execution:OccupantSubject"
-                  }
-                ],
-                "type_value_list_element": "ReferenceElement",
-                "value_type_list_element": null,
-                "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
-                "order_relevant": true
-              },
+              "Subjects": null,
               "ConditionSet": {
                 "id_short": "ConditionSet",
                 "description": "What must hold of the subjects: at the start, throughout, at the end.",
@@ -5470,15 +6302,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "2"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Unit"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -5511,15 +6339,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "1"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Shuttle"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -5575,15 +6399,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "0"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Resource"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -5616,15 +6436,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "3"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Task"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -5702,15 +6518,11 @@
                               },
                               {
                                 "type_": "SubmodelElementCollection",
-                                "value": "CapabilityRelations"
+                                "value": "SubjectSet"
                               },
                               {
-                                "type_": "SubmodelElementList",
-                                "value": "Subjects"
-                              },
-                              {
-                                "type_": "ReferenceElement",
-                                "value": "0"
+                                "type_": "SubmodelElementCollection",
+                                "value": "Resource"
                               }
                             ],
                             "referred_semantic_id": ""
@@ -5747,18 +6559,18 @@
                 "Formula": null
               },
               "Cost": null,
-              "Call": {
-                "id_short": "Call",
+              "SkillInvocation": {
+                "id_short": "SkillInvocation",
                 "description": "How the behaviour tree calls the realizing skill and reads its answer.",
                 "display_name": null,
-                "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/1/0",
+                "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/1/0",
                 "supplemental_semantic_ids": [],
                 "qualifiers": [],
                 "Inputs": {
                   "id_short": "Inputs",
                   "description": "",
                   "display_name": null,
-                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Inputs/1/0",
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Inputs/1/0",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "value": [
@@ -5766,14 +6578,14 @@
                       "id_short": "SubmodelElementCollection",
                       "description": "",
                       "display_name": null,
-                      "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Input/1/0",
+                      "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/1/0",
                       "supplemental_semantic_ids": [],
                       "qualifiers": [],
                       "Variable": {
                         "id_short": "Variable",
                         "description": "",
                         "display_name": null,
-                        "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Input/Variable/1/0",
+                        "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/Variable/1/0",
                         "supplemental_semantic_ids": [],
                         "qualifiers": [],
                         "value": {
@@ -5828,15 +6640,11 @@
                             },
                             {
                               "type_": "SubmodelElementCollection",
-                              "value": "CapabilityRelations"
+                              "value": "SubjectSet"
                             },
                             {
-                              "type_": "SubmodelElementList",
-                              "value": "Subjects"
-                            },
-                            {
-                              "type_": "ReferenceElement",
-                              "value": "3"
+                              "type_": "SubmodelElementCollection",
+                              "value": "Task"
                             }
                           ],
                           "referred_semantic_id": ""
@@ -5849,21 +6657,21 @@
                   ],
                   "type_value_list_element": "SubmodelElementCollection",
                   "value_type_list_element": null,
-                  "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/Call/Input/1/0",
+                  "semantic_id_list_element": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Input/1/0",
                   "order_relevant": true
                 },
                 "Success": {
                   "id_short": "Success",
                   "description": "",
                   "display_name": null,
-                  "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Success/1/0",
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Success/1/0",
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "Output": {
                     "id_short": "Output",
                     "description": "",
                     "display_name": null,
-                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Call/Output/1/0",
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/SkillInvocation/Output/1/0",
                     "supplemental_semantic_ids": [],
                     "qualifiers": [],
                     "value": {
@@ -5906,6 +6714,132 @@
                   }
                 },
                 "ErrorCode": null
+              }
+            },
+            "SubjectSet": {
+              "id_short": "SubjectSet",
+              "description": "Who takes part in the capability.",
+              "display_name": null,
+              "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectSet/1/0",
+              "supplemental_semantic_ids": [],
+              "qualifiers": [],
+              "SubjectContainer": {
+                "Resource": {
+                  "id_short": "Resource",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "This device"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "The resource offering the capability.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ModelReference",
+                      "key": [
+                        {
+                          "type_": "AssetAdministrationShell",
+                          "value": "{aas_id}"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Shuttle": {
+                  "id_short": "Shuttle",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Collecting shuttle"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "A carrier.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/aas/types/Shuttle"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Unit": {
+                  "id_short": "Unit",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Unit released"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "A unit of a product.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/aas/types/Product"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                },
+                "Task": {
+                  "id_short": "Task",
+                  "description": "One subject of the capability.",
+                  "display_name": {
+                    "en": "Task served"
+                  },
+                  "semantic_id": "https://smartproductionlab.aau.dk/execution/SubjectContainer/1/0",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "Subject": {
+                    "id_short": "Subject",
+                    "description": "The task occupying the resource.",
+                    "display_name": null,
+                    "semantic_id": "https://smartproductionlab.aau.dk/execution/Subject/1/0",
+                    "supplemental_semantic_ids": [],
+                    "qualifiers": [],
+                    "value": {
+                      "type_": "ExternalReference",
+                      "key": [
+                        {
+                          "type_": "GlobalReference",
+                          "value": "https://smartproductionlab.aau.dk/semantics/Task"
+                        }
+                      ],
+                      "referred_semantic_id": ""
+                    }
+                  },
+                  "modelType": "aas_model.submodel_templates.execution:SubjectContainer"
+                }
               }
             },
             "modelType": "aas_model.submodel_templates.capability_description:ModuleCapabilityContainer"
@@ -6201,7 +7135,7 @@
                     "kind": "ConceptQualifier"
                   }
                 ],
-                "value": "480.0",
+                "value": "240.0",
                 "value_type": "xs:double",
                 "value_id": ""
               },
@@ -6312,7 +7246,7 @@
               "id_short": "Process",
               "description": "A pose relative to the coordinate RelativeTo names: X, Y, Z in mm and Roll, Pitch, Yaw in degrees about the parent's fixed X, then Y, then Z axis.",
               "display_name": {
-                "en": "Where a shuttle stands for the station's process"
+                "en": "Where the unit is for the station's process"
               },
               "semantic_id": "https://smartproductionlab.aau.dk/variables/Coordinate/1/0",
               "supplemental_semantic_ids": [
@@ -6365,7 +7299,7 @@
                     "kind": "ConceptQualifier"
                   }
                 ],
-                "value": "300.0",
+                "value": "270.0",
                 "value_type": "xs:double",
                 "value_id": ""
               },
@@ -6465,7 +7399,7 @@
                     "kind": "ConceptQualifier"
                   }
                 ],
-                "value": "0.0",
+                "value": "180.0",
                 "value_type": "xs:double",
                 "value_id": ""
               },
@@ -6996,6 +7930,132 @@
           "Derivation": null,
           "modelType": "aas_model.submodel_templates.knowledge:StateVariable"
         },
+        "PackMLState": {
+          "id_short": "PackMLState",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/1/0",
+          "supplemental_semantic_ids": [
+            "https://smartproductionlab.aau.dk/semantics/PackMLState"
+          ],
+          "qualifiers": [],
+          "Subject": {
+            "id_short": "Subject",
+            "description": "Who the variable is about: the resource's own AAS, or an element of it (a place). A product type's variables are about each of its units and have none.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Subject/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": {
+              "type_": "ModelReference",
+              "key": [
+                {
+                  "type_": "AssetAdministrationShell",
+                  "value": "{aas_id}"
+                }
+              ],
+              "referred_semantic_id": ""
+            }
+          },
+          "ValueType": {
+            "id_short": "ValueType",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/ValueType/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "reference",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Cardinality": {
+            "id_short": "Cardinality",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Cardinality/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "single",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Initial": {
+            "id_short": "Initial",
+            "description": "The value a new subject starts with; without it the variable starts unknown.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Initial/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "https://smartproductionlab.aau.dk/semantics/PackMLExecute",
+            "value_type": "xs:anyURI",
+            "value_id": ""
+          },
+          "Derivation": null,
+          "modelType": "aas_model.submodel_templates.knowledge:StateVariable"
+        },
+        "UnitMode": {
+          "id_short": "UnitMode",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/1/0",
+          "supplemental_semantic_ids": [
+            "https://smartproductionlab.aau.dk/semantics/UnitMode"
+          ],
+          "qualifiers": [],
+          "Subject": {
+            "id_short": "Subject",
+            "description": "Who the variable is about: the resource's own AAS, or an element of it (a place). A product type's variables are about each of its units and have none.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Subject/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": {
+              "type_": "ModelReference",
+              "key": [
+                {
+                  "type_": "AssetAdministrationShell",
+                  "value": "{aas_id}"
+                }
+              ],
+              "referred_semantic_id": ""
+            }
+          },
+          "ValueType": {
+            "id_short": "ValueType",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/ValueType/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "reference",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Cardinality": {
+            "id_short": "Cardinality",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Cardinality/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "single",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Initial": {
+            "id_short": "Initial",
+            "description": "The value a new subject starts with; without it the variable starts unknown.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Initial/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "https://smartproductionlab.aau.dk/semantics/ProductionMode",
+            "value_type": "xs:anyURI",
+            "value_id": ""
+          },
+          "Derivation": null,
+          "modelType": "aas_model.submodel_templates.knowledge:StateVariable"
+        },
         "ProcessX": {
           "id_short": "ProcessX",
           "description": "",
@@ -7125,6 +8185,71 @@
           "Initial": null,
           "Derivation": null,
           "modelType": "aas_model.submodel_templates.knowledge:StateVariable"
+        },
+        "ProcessYaw": {
+          "id_short": "ProcessYaw",
+          "description": "",
+          "display_name": null,
+          "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/1/0",
+          "supplemental_semantic_ids": [
+            "https://smartproductionlab.aau.dk/semantics/AbsoluteYaw"
+          ],
+          "qualifiers": [],
+          "Subject": {
+            "id_short": "Subject",
+            "description": "Who the variable is about: the resource's own AAS, or an element of it (a place). A product type's variables are about each of its units and have none.",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Subject/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": {
+              "type_": "ModelReference",
+              "key": [
+                {
+                  "type_": "Submodel",
+                  "value": "{aas_id}/submodels/Variables"
+                },
+                {
+                  "type_": "SubmodelElementCollection",
+                  "value": "Measurements"
+                },
+                {
+                  "type_": "SubmodelElementCollection",
+                  "value": "Coordinates"
+                },
+                {
+                  "type_": "SubmodelElementCollection",
+                  "value": "Process"
+                }
+              ],
+              "referred_semantic_id": ""
+            }
+          },
+          "ValueType": {
+            "id_short": "ValueType",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/ValueType/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "number",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Cardinality": {
+            "id_short": "Cardinality",
+            "description": "",
+            "display_name": null,
+            "semantic_id": "https://smartproductionlab.aau.dk/state/StateVariable/Cardinality/1/0",
+            "supplemental_semantic_ids": [],
+            "qualifiers": [],
+            "value": "single",
+            "value_type": "xs:string",
+            "value_id": ""
+          },
+          "Initial": null,
+          "Derivation": null,
+          "modelType": "aas_model.submodel_templates.knowledge:StateVariable"
         }
       },
       "Processes": null,
@@ -7159,7 +8284,8 @@
           "value_id": ""
         }
       }
-    }
+    },
+    "LearnedVariables": null
   },
   "parameters": {
     "id_short": "Parameters",
@@ -7194,7 +8320,7 @@
             "semantic_id": "https://smartproductionlab.aau.dk/parameters/Position/Coordinate/1/0",
             "supplemental_semantic_ids": [],
             "qualifiers": [],
-            "value": 480.0,
+            "value": 240.0,
             "value_type": "xs:float",
             "value_id": ""
           },
@@ -7289,7 +8415,7 @@
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "content_type": "text/plain",
-            "value": "function aimc_main(sources)\n    local queue = sources.StationState.ProcessQueue or {}\n    return {\n        Live = {\n            PackMLState = sources.StationState.State,\n            OccupationState = (#queue == 0) and \"[]\" or json.encode(queue),\n        },\n        OccupiedBy = queue[1],\n    }\nend\n"
+            "value": "local PACKML = { [0] = \"Undefined\", \"Clearing\", \"Stopped\", \"Starting\", \"Idle\", \"Suspended\", \"Execute\", \"Stopping\",\n    \"Aborting\", \"Aborted\", \"Holding\", \"Held\", \"Unholding\", \"Suspending\", \"Unsuspending\", \"Resetting\", \"Completing\",\n    \"Complete\" }\nlocal LAB = \"https://smartproductionlab.aau.dk/semantics/\"\nlocal function capitalised(text)\n    return string.upper(string.sub(text, 1, 1)) .. string.lower(string.sub(text, 2))\nend\nlocal function packml_state(value)\n    local number = tonumber(value)\n    local name = number and PACKML[number] or nil\n    if name == nil and type(value) == \"string\" and value ~= \"\" then name = capitalised(value) end\n    if name == nil then return nil end\n    return LAB .. \"PackML\" .. name\nend\nlocal MODES = { [1] = \"Production\", [2] = \"Maintenance\", [3] = \"Manual\" }\nlocal function unit_mode(value)\n    local number = tonumber(value)\n    if number then return LAB .. (MODES[number] or \"Production\") .. \"Mode\" end\n    if type(value) ~= \"string\" or value == \"\" then return LAB .. \"ProductionMode\" end\n    return LAB .. capitalised(value) .. \"Mode\"\nend\nfunction aimc_main(sources)\n    local queue = sources.StationState.ProcessQueue or {}\n    return {\n        Live = {\n            PackMLState = sources.StationState.State,\n            OccupationState = (#queue == 0) and \"[]\" or json.encode(queue),\n        },\n        OccupiedBy = queue[1],\n        PackMLState = packml_state(sources.StationState.State),\n        UnitMode = unit_mode(sources.StationState.UnitMode),\n    }\nend\n"
           },
           "Sources": {
             "id_short": "Sources",
@@ -7464,6 +8590,98 @@
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "value": "OccupiedBy",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
+              },
+              {
+                "id_short": "PackMLState",
+                "description": "A data sink is defined by a Sink reference and SinkId.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "This holds a reference to the respective SubmodelElement used as data sink for live-data.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/Sink",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Variables"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Knowledge"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "PackMLState"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "PackMLState",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
+              },
+              {
+                "id_short": "UnitMode",
+                "description": "A data sink is defined by a Sink reference and SinkId.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "This holds a reference to the respective SubmodelElement used as data sink for live-data.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/Sink",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Variables"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Knowledge"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "UnitMode"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "UnitMode",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
@@ -8976,7 +10194,7 @@
             "supplemental_semantic_ids": [],
             "qualifiers": [],
             "content_type": "text/plain",
-            "value": "function aimc_main(sources)\n  local base, point = sources.ModuleBase, sources.Process\n  local yaw = math.rad(tonumber(base.Yaw) or 0)\n  local x, y = tonumber(point.X) or 0, tonumber(point.Y) or 0\n  return {\n    ProcessX = (tonumber(base.X) or 0) + x * math.cos(yaw) - y * math.sin(yaw),\n    ProcessY = (tonumber(base.Y) or 0) + x * math.sin(yaw) + y * math.cos(yaw),\n  }\nend\n"
+            "value": "function aimc_main(sources)\n  local base, point = sources.ModuleBase, sources.Process\n  local yaw = math.rad(tonumber(base.Yaw) or 0)\n  local x, y = tonumber(point.X) or 0, tonumber(point.Y) or 0\n  local turned = (tonumber(base.Yaw) or 0) + (tonumber(point.Yaw) or 0)\n  return {\n    ProcessX = (tonumber(base.X) or 0) + x * math.cos(yaw) - y * math.sin(yaw),\n    ProcessY = (tonumber(base.Y) or 0) + x * math.sin(yaw) + y * math.cos(yaw),\n    ProcessYaw = 180 - (180 - turned) % 360,\n  }\nend\n"
           },
           "Sources": {
             "id_short": "Sources",
@@ -9191,6 +10409,52 @@
                   "supplemental_semantic_ids": [],
                   "qualifiers": [],
                   "value": "ProcessY",
+                  "value_type": "xs:string",
+                  "value_id": ""
+                },
+                "modelType": "aas_model.submodel_templates.aimc:DmpSink"
+              },
+              {
+                "id_short": "ProcessYaw",
+                "description": "A data sink is defined by a Sink reference and SinkId.",
+                "display_name": null,
+                "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
+                "supplemental_semantic_ids": [],
+                "qualifiers": [],
+                "Sink": {
+                  "id_short": "Sink",
+                  "description": "This holds a reference to the respective SubmodelElement used as data sink for live-data.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/Sink",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": {
+                    "type_": "ModelReference",
+                    "key": [
+                      {
+                        "type_": "Submodel",
+                        "value": "{aas_id}/submodels/Variables"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "Knowledge"
+                      },
+                      {
+                        "type_": "SubmodelElementCollection",
+                        "value": "ProcessYaw"
+                      }
+                    ],
+                    "referred_semantic_id": ""
+                  }
+                },
+                "SinkId": {
+                  "id_short": "SinkId",
+                  "description": "This is a unique and non-empty identifier that facilitates data writing in the Lua transformation or establishes a relationship to a corresponding source when no transformation is given. It must only be unique with respect to the Sinks-list of the containing MappingConfiguration and not globally.",
+                  "display_name": null,
+                  "semantic_id": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId",
+                  "supplemental_semantic_ids": [],
+                  "qualifiers": [],
+                  "value": "ProcessYaw",
                   "value_type": "xs:string",
                   "value_id": ""
                 },
