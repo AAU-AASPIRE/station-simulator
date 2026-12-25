@@ -40,6 +40,11 @@ services:
     container_name: unload_station
     command: ["-m", "services.stations.unloading.service"]
 
+  reject_station:
+    <<: *simulated-station-common
+    container_name: reject_station
+    command: ["-m", "services.stations.rejecting.service"]
+
   camera_station:
     <<: *simulated-station-common
     container_name: camera_station
